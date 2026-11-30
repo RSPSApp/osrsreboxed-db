@@ -6341,5 +6341,20 @@
         ]
       }
     ]
+  },
+  "Zembo": {
+    "revision": 15034078,
+    "reason": "The empty box the Wiki gives after Zembo's greeting: live shows none and goes from the greeting straight to his menu, so the line is dropped.",
+    "sources": [
+      "Bandit-HaxUnit's local rsprox recording 1002303 (revision 242, ticks 287-293: Talk-to Zembo, his greeting, then the menu \"Yes please.\" / \"No, thank you.\" with nothing between), reported in RSPSApp/tsps#6935",
+      "Transcript:Zembo revision 15034078 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 5,
+        "sha256": "1d06d9b95328cd32a11e3e1756e9b3c087420d92cb9d1dbdabedee19d055a97d",
+        "text": ""
+      }
+    ]
   }
 }
