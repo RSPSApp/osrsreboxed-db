@@ -414,6 +414,14 @@
       }
     }
   },
+  "Malcolm": {
+    "navigation": {
+      "Transcript:Malcolm#standard-dialogue/node:ddb3bb15e203ddc2": {
+        "expected": "above",
+        "at": "Transcript:Malcolm#standard-dialogue/node:36eb407763e630c1"
+      }
+    }
+  },
   "Lucia": {
     "navigation": {
       "Transcript:Lucia#standard-dialogue-initial-dialogue/node:11c8f65d7674e600": {

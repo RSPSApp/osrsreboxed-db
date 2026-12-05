@@ -3243,3 +3243,32 @@ def test_animal_magnetism_follows_the_revision_243_capture():
             apply_capture_lines(
                 name, "\n" + cached["wikitext"], sources[name], cached["revision"]
             )
+
+
+def test_malcolm_two_chickens_without_tokens_is_refused():
+    # "Could I buy 2 chickens?" without 20 ecto-tokens ends in a bare "{{tact|above}}" written
+    # directly below the one-chicken refusal (Transcript:Malcolm). Unresolved, the consumer
+    # replayed the whole one-chicken option and sold a bird (RSPSApp/tsps#7384 review).
+    exported = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())
+    record = exported["Malcolm"]
+
+    def options(nodes, found):
+        for node in nodes:
+            for option in node.get("options", []):
+                found[option.get("text")] = option.get("steps", [])
+                options(option.get("steps", []), found)
+            options(node.get("steps", []), found)
+        return found
+
+    two = options(record["variants"]["standard-dialogue"], {})["Could I buy 2 chickens?"]
+    short = [
+        node
+        for node in two
+        if node.get("type") == "condition" and "does not have 20" in node["text"]
+    ]
+    assert len(short) == 1
+    (jump,) = short[0]["steps"]
+    assert jump["type"] == "jump" and "reference" not in jump
+    branch = record["branches"][jump["steps"][0]["branch"]]
+    assert [node.get("type") for node in branch] == [None, "end"]
+    assert branch[0]["npc"].startswith("I'm not a charity here, ya know.")
