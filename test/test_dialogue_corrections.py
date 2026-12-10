@@ -3604,3 +3604,194 @@ def test_regicide_follows_the_revision_243_capture():
     ]
     temple = words(dump["Koftik"]["variants"]["after-underground-pass-after-underground-pass-inside-iban-s-temple"])
     assert temple[1] == "Hello [player name]. How's things?"
+
+
+def test_one_small_favour_follows_the_revision_243_capture():
+    def words(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                for key in ("player", "npc", "text"):
+                    if isinstance(step.get(key), str):
+                        found.append(step[key])
+                for nested in [
+                    step.get("steps") or [],
+                    *[o.get("steps") or [] for o in step.get("options") or []],
+                ]:
+                    found.extend(words(nested))
+        return found
+
+    def menu(steps):
+        return next(
+            [o["text"] for o in step["options"]]
+            for step in steps
+            if step.get("type") == "choice"
+        )
+
+    def jumps(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict):
+                if step.get("type") == "jump" and "reference" in step:
+                    found.append(step["reference"])
+                for nested in [
+                    step.get("steps") or [],
+                    *[o.get("steps") or [] for o in step.get("options") or []],
+                ]:
+                    found.extend(jumps(nested))
+        return found
+
+    dump = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text())
+    variants = dump["One Small Favour"]["variants"]
+    sources = json.loads(
+        (config.DATA_PATH / "dialogues" / "capture-sources.json").read_text()
+    )
+    assert sources["One Small Favour"]["revision"] == 15270998
+
+    # Each NPC's own options round the quest option, as live shows them (ticks 1652, 1975, 2128, 3363).
+    assert menu(variants["the-various-favours-are-asked-asking-fred-for-chickens"]) == [
+        "I'm looking for something to kill.",
+        "I'm lost.",
+        "I need to talk to you about Jimmy.",
+    ]
+    assert menu(
+        variants["the-various-favours-are-asked-asking-horvik-about-chicken-cages"]
+    ) == [
+        "Do you want to trade?",
+        "Hi, I need to talk to you about chicken cages!",
+        "No thanks. I'm just looking around.",
+    ]
+    assert menu(
+        variants["the-various-favours-are-asked-asking-the-apothecary-for-medicine"]
+    ) == [
+        "Can you make potions for me?",
+        "Talk about One Small Favour.",
+        "Talk about something else.",
+    ]
+    assert menu(
+        variants["heading-back-to-complete-the-favours-arheim-with-the-weather-report"]
+    )[2] == ("What did you want me to do again?")
+    # An answer inside a submenu shows the same submenu again (Brian, ticks 700-900); no "previous",
+    # "above" or "below" jump is left for the server to guess.
+    assert set(
+        jumps(variants["the-various-favours-are-asked-asking-brian-to-sharpen-the-axe"])
+    ) == {"other"}
+    for name in (
+        "the-various-favours-are-asked-asking-johanhus-about-jimmy-s-release",
+        "the-various-favours-are-asked-helping-gnormadium-with-the-gnome-glider-before-repairing-the-lights",
+        "the-various-favours-are-asked-helping-gnormadium-with-the-gnome-glider-after-fixing-the-lights",
+        "heading-back-to-complete-the-favours-farsight-after-freeing-petra",
+        "heading-back-to-complete-the-favours-farsight-before-fixing-the-weather-vane",
+    ):
+        assert not {"previous", "above", "below"} & set(jumps(variants[name])), name
+    # Branches live has and the Wiki lacks.
+    horvik = words(
+        variants[
+            "heading-back-to-complete-the-favours-horkiv-giving-the-items-to-horkiv-with-the-tincture-and-breathing-salts"
+        ]
+    )
+    assert horvik[1:3] == [
+        "I have the tincture and the breathing salts.",
+        "Great! Let's have a look at them then!",
+    ]
+    assert (
+        "Didn't you say you had to take those chicken cages to Seth Groats for some reason?"
+        in words(
+            variants[
+                "heading-back-to-complete-the-favours-horkiv-with-all-the-chicken-cages"
+            ]
+        )
+    )
+    parts = words(
+        variants[
+            "heading-back-to-complete-the-favours-farsight-weather-vane-talking-to-farsight-after-losing-the-parts"
+        ]
+    )
+    assert "Ok, I'll pay for them!" in parts and "Here you go then!" in parts
+    assert words(
+        variants[
+            "heading-back-to-complete-the-favours-hammerspike-after-he-changes-his-mind"
+        ]
+    )[0] == ("My men are going to deal with you!")
+    assert "My men are going to deal with you!" not in words(
+        variants[
+            "heading-back-to-complete-the-favours-hammerspike-reporting-to-hammerspike"
+        ]
+    )
+    assert words(
+        variants[
+            "heading-back-to-complete-the-favours-jungle-forester-with-the-red-mahogany"
+        ]
+    )[1:3] == [
+        "Hello again, thanks for the red mahogany.",
+        "No problem, one good turn deserves another as far as I'm concerned!",
+    ]
+    # Live's wording.
+    aggie = words(
+        variants["the-various-favours-are-asked-asking-aggie-to-be-a-character-witness"]
+    )
+    assert "Oh, okay, I'll see if I can find Jimmy." in aggie
+    assert "Hey you're a witch aren't you?" not in aggie
+    assert "Hmmm, Seth eh!" in " ".join(
+        words(
+            variants["the-various-favours-are-asked-asking-horvik-about-chicken-cages"]
+        )
+    )
+    # Gnormadium's gem sale is a box (ticks 4629-4762), not unparsed prose that ends the conversation.
+    gems = json.dumps(
+        variants[
+            "the-various-favours-are-asked-helping-gnormadium-with-the-gnome-glider-obtaining-more-uncut-gems"
+        ]
+    )
+    assert '"type": "unavailable"' not in gems
+    assert "You hand over 500 coins for the [opal/jade/red topaz]." in words(
+        variants[
+            "the-various-favours-are-asked-helping-gnormadium-with-the-gnome-glider-obtaining-more-uncut-gems"
+        ]
+    )
+
+    def menus(steps):
+        found = []
+        for step in steps:
+            if isinstance(step, dict) and step.get("type") == "choice":
+                found.append([o["text"] for o in step["options"]])
+                for option in step["options"]:
+                    found.extend(menus(option.get("steps") or []))
+        return found
+
+    # Arhein's T.R.A.S.H. menu in live's order (tick 3505).
+    assert menus(variants["the-various-favours-are-asked-talking-t-r-a-s-h-to-arhein"])[
+        1
+    ] == [
+        "Yes, Ok, I'll do it!",
+        "No way...I've had enough of this wild goose chase.",
+    ]
+    # Sanfew's own menu has the quest's first option (tick 3178); after its answer the quest submenu shows (tick 3190).
+    sanfew = menus(
+        variants[
+            "the-various-favours-are-asked-asking-sanfew-to-take-hammerspike-as-an-initiate-"
+            "returning-to-sanfew-without-completing-the-favour"
+        ]
+    )
+    assert sanfew == [
+        [
+            "Ask questions relating to Eadgar.",
+            "Ask about Sanfew Serum.",
+            "What did you need me to do again?",
+        ],
+        [
+            "What did you need me to do again?",
+            "How do I make the tea again?",
+            "Ok, thanks.",
+        ],
+    ]
+    # Brian's "But...what?" (tick 677) and the forester's "Kharazi Jungle" (tick 8270).
+    brian = words(
+        variants["the-various-favours-are-asked-asking-brian-to-sharpen-the-axe"]
+    )
+    assert "But...what?" in brian and "But... what?" not in brian
+    assert "How do I get into the Kharazi Jungle?" in menu(
+        variants[
+            "heading-back-to-complete-the-favours-jungle-forester-with-the-sharpened-axe"
+        ]
+    )

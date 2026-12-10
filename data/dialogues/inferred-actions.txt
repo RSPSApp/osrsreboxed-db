@@ -13,7 +13,7 @@ a pattern is too tight.
 Template-derived slugs (opens/opens2/receives/gives) are exact and are not
 listed here.
 
-1131 inferred steps, 3374 left as prose.
+1143 inferred steps, 3371 left as prose.
 
 
 INFERRED condition  (228 steps, 90 distinct)
@@ -746,16 +746,16 @@ INFERRED quest_start  (6 steps, 4 distinct)
   [  1] Gertrude's Cat is started.
         npcs:   Gertrude's Cat
 
-INFERRED receive  (118 steps, 43 distinct)
+INFERRED receive  (130 steps, 43 distinct)
 ------------------------------------------------------------------------
   [ 16] You are given [a/some] [reward item(s)] as a tip.
         npcs:   Ambassador Ferrnook, Ambassador Gimblewap, Ambassador Spanfipple, +13 more
-  [ 10] The player receives red dye.
-        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue, +1 more
-  [ 10] The player receives yellow dye.
-        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue, +1 more
-  [ 10] The player receives blue dye.
-        npcs:   Aggie, Land of the Goblins, Prince Ali Rescue, +1 more
+  [ 14] The player receives red dye.
+        npcs:   Aggie, Land of the Goblins, One Small Favour, +2 more
+  [ 14] The player receives yellow dye.
+        npcs:   Aggie, Land of the Goblins, One Small Favour, +2 more
+  [ 14] The player receives blue dye.
+        npcs:   Aggie, Land of the Goblins, One Small Favour, +2 more
   [  5] Player receives the Wampum belt, or it drops to the floor if the player has no inventory space.
         npcs:   Shilo Village
   [  3] Player receives an easy clue scroll.
@@ -1230,7 +1230,7 @@ INFERRED teleport  (308 steps, 161 distinct)
         npcs:   Witch's House
 
 
-UNMATCHED  (3374 steps, 2084 distinct) -- still prose, no action key
+UNMATCHED  (3371 steps, 2083 distinct) -- still prose, no action key
 ------------------------------------------------------------------------
   [159] Congratulations! Quest complete!
         npcs:   A Kingdom Divided, A Porcine of Interest, A Ruff Situation, +139 more
@@ -1962,10 +1962,6 @@ UNMATCHED  (3374 steps, 2084 distinct) -- still prose, no action key
         npcs:   My Arm's Big Adventure
   [  2] Murcaily walks to the player.
         npcs:   My Arm's Big Adventure
-  [  2] (Blunt axe is removed from the player's inventory.)
-        npcs:   One Small Favour
-  [  2] Continues with regular options
-        npcs:   One Small Favour
   [  2] The player, Will, and Anne go to the ship.
         npcs:   Pandemonium
   [  2] (Frank takes the bottle from your inventory, but returns it shortly.)
@@ -4190,6 +4186,8 @@ UNMATCHED  (3374 steps, 2084 distinct) -- still prose, no action key
         npcs:   Observatory Quest
   [  1] A close up of the player and professor at the telescope as the professor fixes it
         npcs:   Observatory Quest
+  [  1] (Blunt axe is removed from the player's inventory.)
+        npcs:   One Small Favour
   [  1] Horvik takes the steel bars.
         npcs:   One Small Favour
   [  1] (Guthix rest tea is removed from the inventory.)

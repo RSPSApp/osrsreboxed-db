@@ -7982,5 +7982,1482 @@
         "text": "* '''Koftik:''' Hello [player name]. How's things?"
       }
     ]
+  },
+  "One Small Favour": {
+    "revision": 15270998,
+    "reason": "One Small Favour as the user's revision 243 capture plays it: live's wording where it differs from the Wiki's, each NPC's everyday options round the quest option as live shows them (Fred, Horvik, the Apothecary, Sanfew, Aggie, Arhein, Captain Bleemadge), the same menu shown again after an answer where the Wiki says 'previous options', the Wiki's 'same as above/below' jumps written out, the branches live has and the Wiki lacks (Horvik taking the medicine and holding all five chicken cages, Phantuwti selling a lost set of weather vane parts, the jungle forester after the red mahogany), Arhein's quest option as 'What did you want me to do again?' both times, and Hammerspike's betrayal ending the chat with his men attacking on the next talk. The Wiki's own wording is kept everywhere else.",
+    "sources": [
+      "RSProx capture OneSmallFavour.bin (revision 243.1, SHA-256 1f21067540a6edc33d1023c0f5416cceab5561e2d2569f5bbd12dc9a6cefafb3, the whole quest, onesmallfavour 0 -> 285 except stage 15): Yanni at ticks 197-306 and 8403-8497, the jungle forester at 373-522 and 8269-8298, Brian at 650-932, Aggie at 1000-1194, Johanhus at 1304-1446, Fred at 1649-1721, Horvik at 1974-2081 and 7566-7610, the Apothecary at 2124-2231 and 7476-7496, Hammerspike at 2640-2792 and 6767-6914, Sanfew at 2951-3190 and 6568-6586, Captain Bleemadge at 3287-3395, Arhein at 3479-3533 and 6316-6334, Phantuwti at 3607-3721, 5666-5824 and 6039-6056, Gnormadium at 4427-5010",
+      "Transcript:One Small Favour revision 15270998 as cached; all other lines are parsed unchanged. Captain Shanks's refusal (stage 15) was not recorded. Arhein's first meeting (his introduction, tick 3481-3485) is his own page's; the quest section keeps his 'Hello again!'. The recorded account had finished Eadgar's Ruse and Zogre Flesh Eaters and had not started Current Affairs, which is what the conditions on Sanfew's and Arhein's own options say."
+    ],
+    "lines": [
+      {
+        "line": 49,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 53,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 59,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 176,
+        "sha256": "c74d4690511a58a68e6ae700582cec9ff3b085d188bcdf526645b43231d73b82",
+        "text": "*** '''Player:''' But...what?"
+      },
+      {
+        "line": 181,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 187,
+        "sha256": "b832db53fa5ad7c02aeb97e0921c49a9c2127d1ab26217a8cbe3bcb329d22d3a",
+        "text": "*** '''Brian:''' I know, you wouldn't think it would you! Could you ask her if she'll act as a character witness for my friend?"
+      },
+      {
+        "line": 192,
+        "sha256": "6527b30b574b176f3fee3fbddfe311679cb17413a06776e5c794fdcc246f708d",
+        "text": "**** '''Player:''' But...what?"
+      },
+      {
+        "line": 193,
+        "sha256": "adf24f59db128f5d29ac82a489887d9176a7a00bcadc12a9a8a1e5fb421c5961",
+        "insert_before": [
+          "**** '''Brian:''' But I'm a bit preoccupied at the moment. I'm worried that my friend is going to spend the rest of the year behind bars!",
+          "**** '''Player:''' It sounds serious!",
+          "**** '''Brian:''' Yeah, it is, but it shouldn't be. It was only a harmless pub brawl but he got caught up in it and they just jailed everyone.",
+          "**** '''Brian:''' Except he says he's going to run away to the wilderness if he's found guilty and you know what blood-hungry scum inhabit those realms.",
+          "**** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 194,
+        "sha256": "6527b30b574b176f3fee3fbddfe311679cb17413a06776e5c794fdcc246f708d",
+        "text": "**** '''Player:''' Look, can you sharpen this cursed axe or what?"
+      },
+      {
+        "line": 195,
+        "sha256": "1cfa9832acafd1adc7a58b4dbb0b3bafb6b0b40ecfd3a495469b39a6d2cfdfc6",
+        "insert_before": [
+          "**** '''Brian:''' Well, I'd like to. I really would, but I wouldn't be able to concentrate while worrying about my friend so much. I tell you what. If you could do me just one small favour, I promise to help you!",
+          "**** '''Player:''' Oh, so you want a favour doing as well?",
+          "**** '''Brian:''' Well, yes, if you wouldn't mind? Aggie the witch is a family friend and she's a pillar of the local community.",
+          "**** '''Brian:''' I know, you wouldn't think it would you! Could you ask her if she'll act as a character witness for my friend?",
+          "**** '''Player:''' What?",
+          "**** '''Brian:''' Oh, please. It would mean such a lot to me! Just ask Aggie if she'll be a character witness for my friend. She only lives in Draynor Village. It'll only take you a few minutes!",
+          "**** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 196,
+        "sha256": "0ba4235e4cd5cb06d4b93f43d8ffa5c2f0e0c736301cd2daf6cbccefcfa671f4",
+        "text": "**** '''Player:''' Is there anyone else who can sharpen this axe?"
+      },
+      {
+        "line": 197,
+        "sha256": "88848387feb5e4a9503361fae46c964a8857c635f59932a1702428299813e48a",
+        "insert_before": [
+          "**** '''Brian:''' Hmm, well you could try your luck in Lumbridge at Bob's Axes, though I've no clue if he offers this kind of service.",
+          "**** '''Brian:''' He always seemed very focused on selling axes to blood-hungry killers keen to explore the wilderness.",
+          "**** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 204,
+        "sha256": "0ba4235e4cd5cb06d4b93f43d8ffa5c2f0e0c736301cd2daf6cbccefcfa671f4",
+        "text": "**** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 205,
+        "sha256": "6382e0f024a74cd287ae813d7f9cad5f729449fc17f5124e57e16ddb90dc256a",
+        "insert_before": [
+          "**** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 209,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 232,
+        "sha256": "8ef75b5cd87e94cf1841a51b07f31a1e5021154da80f8acb1ce4a33094eca77f",
+        "text": ""
+      },
+      {
+        "line": 233,
+        "sha256": "ecd30e8fcda2172cebe6aac4691e9b934db97a7ff85435dac3731552640ae72c",
+        "text": ""
+      },
+      {
+        "line": 234,
+        "sha256": "5cea7d102fb60c98e06ed6cd76d054b26a91104f286c0e1e635609914c8786d5",
+        "text": ""
+      },
+      {
+        "line": 235,
+        "sha256": "e7dbbbfd451a18203e352fc7391f985552dae37dc983c7f6dc996ff516f26747",
+        "text": ""
+      },
+      {
+        "line": 238,
+        "sha256": "e484be6322cb0fc4bfc05ab2aeffe209cc0169671f8af0321772fe1a70191daa",
+        "text": "** '''Aggie:''' Not at the minute, I'm afraid. I'm really worried - my new apprentice 'Jimmy the Chisel' has gone missing!"
+      },
+      {
+        "line": 242,
+        "sha256": "fd4df10882df6596083b0c5dc15c23268eb30804566098136d4274d169e05cf8",
+        "text": "*** '''Aggie:''' It's sort of like a 'street name'... it's a new fad, [player name] - perhaps you've seen it around? Anyway, it's not his name I'm concerned with, it's his whereabouts that worries me!"
+      },
+      {
+        "line": 243,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 246,
+        "sha256": "88dccb57760857f3acb4b50ae558bae490a68c94278119040a3ff954577a8edd",
+        "text": "*** '''Aggie:''' Well, I sent him to Lumbridge to get some supplies and he hasn't come back! He left about two days ago and I've seen neither hide nor hair of him in all that time."
+      },
+      {
+        "line": 249,
+        "sha256": "f4750819aab74198cd278d126c28142a3cae2468aff5429aebb2aa43156ce681",
+        "text": "*** '''Aggie:''' It's probably nothing... but it would aid my mind a lot to know that he was safe. I can't leave here until he returns. What if he's had an accident and needs some emergency magical attention?"
+      },
+      {
+        "line": 250,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 253,
+        "sha256": "63709b3763de2561bc5dcc944930f97b50751a32ae2fb483355eeb5e66a9fca8",
+        "text": "*** '''Aggie:''' Would you my dear, it would only be a small favour... one small favour, that's all I ask."
+      },
+      {
+        "line": 255,
+        "sha256": "9a3896d52881187731ba47881b6a114e00419ba087aca96895e740616341d7d7",
+        "text": "*** '''Aggie:''' Could you go and check out that abandoned building and see if there's anything odd going on. Just check to see if there's any sign of young Jimmy."
+      },
+      {
+        "line": 257,
+        "sha256": "0c80df87e1c9e6515e1bc6bcf3092d5e289f135d03c24767cb38bb691b999747",
+        "text": "*** {{topt|No way... I've had enough of doing favours for people.}}"
+      },
+      {
+        "line": 258,
+        "sha256": "24cad14d06c5fe256ef9ce01055c68a7428ccc15960fa196250086143c10dfca",
+        "text": "**** '''Player:''' No way... I've had enough of doing favours for people."
+      },
+      {
+        "line": 261,
+        "sha256": "959c24d4def94aa3611ac9d216871d13589ccd769049d0276ee96f002b494603",
+        "text": "*** {{topt|Oh, okay, I'll see if I can find Jimmy.}}"
+      },
+      {
+        "line": 262,
+        "sha256": "1c26723767a267f7b2a17f6e23953b7c6db0342590f3a27c796d010d385823ef",
+        "text": "**** '''Player:''' Oh, okay, I'll see if I can find Jimmy."
+      },
+      {
+        "line": 263,
+        "sha256": "083b9aa33efed4e5b1af3c835572bf8ed82235115c3eb766cc97b276120acc39",
+        "text": "**** '''Aggie:''' Oh, thanks ever so much... I do appreciate it! Good luck!"
+      },
+      {
+        "line": 268,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|cond=If Aggie is in her one-option form:|quest=no|What could you make for me?}}",
+          "* {{topt|cond=If Aggie is in her two-option form:|quest=no|Can you make dyes for me, please?}}",
+          "* {{topt|quest=no|You mad old witch, you can't help me.}}",
+          "* {{topt|quest=no|I'm okay, thanks.}}"
+        ]
+      },
+      {
+        "line": 272,
+        "sha256": "8ef75b5cd87e94cf1841a51b07f31a1e5021154da80f8acb1ce4a33094eca77f",
+        "text": ""
+      },
+      {
+        "line": 273,
+        "sha256": "934bb6cff30271db1d652a8e5eea46107b17d00463fa373cc9d3914c88f1c6a6",
+        "text": ""
+      },
+      {
+        "line": 276,
+        "sha256": "7b603411c0fec0a3a8f7949a9583dde23908f984441b8acd0f266e0307d04db9",
+        "text": "** '''Aggie:''' Well, I had hoped that you would go and look for 'Jimmy the Chisel'... but it looks like you've had other 'more important' things to do!"
+      },
+      {
+        "line": 279,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** '''Player:''' What am I supposed to be doing?"
+      },
+      {
+        "line": 280,
+        "sha256": "0a742748b5d9f89ac0df424d5f18b2c1288fa8d3376f61c24de6e6a43371a924",
+        "insert_before": [
+          "*** '''Aggie:''' Well, I had hoped that you would go and look for 'Jimmy the Chisel'... but it looks like you've had other 'more important' things to do!",
+          "*** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 283,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 286,
+        "sha256": "d326aa994ac089d6fa7131ec3251226ce6f6718ec1643a9317724283ce3161ff",
+        "text": "*** '''Aggie:''' Oh, I don't know, you mumbled something about 'witnesses', I just can't think straight worrying so much about poor little Jimmy."
+      },
+      {
+        "line": 287,
+        "sha256": "528b538ea92c785a3bf57c5434b7ee4a0f1ac2863309e176ef304fcf2d92b49d",
+        "text": "*** '''Aggie:''' He could be lying somewhere in a pool of his blood, crying out for help... oooh, it's too much for me to bear."
+      },
+      {
+        "line": 288,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 292,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|cond=If Aggie is in her one-option form:|quest=no|What could you make for me?}}",
+          "* {{topt|cond=If Aggie is in her two-option form:|quest=no|Can you make dyes for me, please?}}",
+          "* {{topt|quest=no|You mad old witch, you can't help me.}}",
+          "* {{topt|quest=no|I'm okay, thanks.}}"
+        ]
+      },
+      {
+        "line": 301,
+        "sha256": "10ac6b5bffad7a621d9d28fa9c49c739a86d75897da4697813af7f340a4c5b2e",
+        "text": "** '''Player:''' Huh, it sounds like you're forcing him to join you!"
+      },
+      {
+        "line": 306,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": ""
+      },
+      {
+        "line": 308,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": ""
+      },
+      {
+        "line": 325,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 326,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 334,
+        "sha256": "27b89be768d06f3684ec4786081f1f11cbf7fd1c75c060b6825312c11190e933",
+        "text": "** '''Johanhus Ulsbrecht:''' Welcome back, [Brother/Sister] [player name]. How are your negotiations going with Brother Fred?"
+      },
+      {
+        "line": 338,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 345,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 349,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 356,
+        "sha256": "e87a26c61b1ddbca6787af33539b649ad85dd773e127c9346294664119858327",
+        "insert_before": [
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=no|I'm looking for something to kill.}}",
+          "* {{topt|quest=no|I'm lost.}}"
+        ]
+      },
+      {
+        "line": 374,
+        "sha256": "0de3bcea1c0655b2356a2cbd01509b84c5c28aa4f602ec8a2427c9f9ecd107cc",
+        "insert_before": [
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=no|I'm looking for something to kill.}}",
+          "* {{topt|quest=no|I'm lost.}}"
+        ]
+      },
+      {
+        "line": 376,
+        "sha256": "fc455ff6bfc6be4d1b22f167a9997e405038f80f3e9208f6fe8817a357501ca9",
+        "text": "** '''Fred the Farmer:''' Have you been to see Seth Groats yet? He's over at the other farm on the way to Varrock!"
+      },
+      {
+        "line": 417,
+        "sha256": "9e17a02ed880723949a4fadc316ed5f62cb2409c73ab1d20103a8710c23341fa",
+        "insert_before": [
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=no|Do you want to trade?}}"
+        ]
+      },
+      {
+        "line": 419,
+        "sha256": "96db172908d4e269ced55ee0ab0363cf2c7b7daba2fac6329fa1fc823f6d429e",
+        "text": "** '''Horvik:''' Hmmm, Seth eh! He's a good friend, but he still owes me three steel bars for a plough I fixed. I'm sorry but I need to have that paid off first before I can do any more work for him."
+      },
+      {
+        "line": 426,
+        "sha256": "67a2afd9c3724a42ff330fcc8ef153f02460b94c927379f90fea67ee38008521",
+        "text": "*** '''Horvik:''' Ok then! Great... tell me a little more about these chicken cages... Cough Cough Cough!"
+      },
+      {
+        "line": 430,
+        "sha256": "3a845bc164e78cf73026d69943d74d689235b3ad1598112ca6b946066968ea37",
+        "text": "*** '''Horvik:''' I'm sorry, but the most I can manage today is simple trading... however, if I was to get some medicine, say, I could be persuaded to do you a small favour!"
+      },
+      {
+        "line": 431,
+        "sha256": "283c7e52785fc95f8e4d395df2da8613215c4c658732a093bf2d916275b703e1",
+        "text": "*** '''Player:''' Oh, I see, you need me to do you a favour?"
+      },
+      {
+        "line": 432,
+        "sha256": "75076b7ac95922a88d547f6a256fd06d50942d381962566b55793d529c5ce1ac",
+        "text": "*** '''Horvik:''' Well, just one small favour... and then I'll do you a small favour."
+      },
+      {
+        "line": 433,
+        "sha256": "58ded4e67debbc3a9963e09feaa73b86e1fae864250367cafba99634fc3edfe4",
+        "text": "*** {{topt|Oh, no, not another favour! I just can't do another one!}}"
+      },
+      {
+        "line": 434,
+        "sha256": "54ff2dd609907cfdcc69a64079c5d0155917bdc21849a7231c04594d4c84ce37",
+        "text": "**** '''Player:''' Oh, no, not another favour! I just can't do another one!"
+      },
+      {
+        "line": 435,
+        "sha256": "48d3671e04a56a71dd48297d739062804b5e4920b7d8c533f3d0dd27c0846bcc",
+        "text": "**** '''Horvik:''' Well, I'm sorry about that... but I just can't work when I'm feeling so ill."
+      },
+      {
+        "line": 446,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|quest=no|No thanks. I'm just looking around.}}"
+        ]
+      },
+      {
+        "line": 449,
+        "sha256": "c03e9d1634f3da5def1c12d68cee640804ca1be1bb29396b3b6c4747ce00cd99",
+        "insert_before": [
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=no|Do you want to trade?}}"
+        ]
+      },
+      {
+        "line": 454,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|quest=no|No thanks. I'm just looking around.}}"
+        ]
+      },
+      {
+        "line": 456,
+        "sha256": "7294380711d97de6b9ce51767913fadb7360aedc2a7f4fef41e54f071430431d",
+        "insert_before": [
+          "* '''Apothecary:''' I am the Apothecary. I brew potions. Do you need anything specific?",
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=No|Can you make potions for me?}}"
+        ]
+      },
+      {
+        "line": 461,
+        "sha256": "6871ef2d68a5ca8bc06d81de597424b0fa098e602032e3cee5d90354728516b8",
+        "text": "** '''Apothecary:''' There you go! There's your herbal tincture!"
+      },
+      {
+        "line": 462,
+        "sha256": "7ef0208f6f327bf07c2f3db976b9650fc4231c180d8d5311dceaa73bd4edb4cc",
+        "text": "** '''Player:''' Wow that was surprisingly easy! Fantastic, thanks very much."
+      },
+      {
+        "line": 489,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|quest=No|Talk about something else.}}"
+        ]
+      },
+      {
+        "line": 491,
+        "sha256": "7294380711d97de6b9ce51767913fadb7360aedc2a7f4fef41e54f071430431d",
+        "insert_before": [
+          "* '''Apothecary:''' I am the Apothecary. I brew potions. Do you need anything specific?",
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=No|Can you make potions for me?}}"
+        ]
+      },
+      {
+        "line": 495,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": ""
+      },
+      {
+        "line": 496,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Apothecary:''' I've no idea really, this pot was a family heirloom. I guess you'd have to get a new one made?",
+          "** '''Player:''' Where could I do that?",
+          "** '''Apothecary:''' You could try Tassie Slipcast over at the Barbarian Village. She's a potter there and may be able to make one. But mind, it has to be air tight.",
+          "** {{topt|Oh, no way am I going to the Barbarian Village.}}",
+          "*** '''Player:''' Oh, no way am I going to the Barbarian Village.",
+          "*** '''Apothecary:''' I understand...they're all barbarians over there.",
+          "*** {{tact|end}}",
+          "** {{topt|I guess I can go to the Barbarian Village.}}",
+          "*** '''Player:''' I guess I can go to the Barbarian Village.",
+          "*** '''Apothecary:''' Wonderful, I'd really appreciate it!",
+          "*** {{tact|end}}",
+          "* {{topt|quest=No|Talk about something else.}}"
+        ]
+      },
+      {
+        "line": 498,
+        "sha256": "7294380711d97de6b9ce51767913fadb7360aedc2a7f4fef41e54f071430431d",
+        "insert_before": [
+          "* '''Apothecary:''' I am the Apothecary. I brew potions. Do you need anything specific?",
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=No|Can you make potions for me?}}"
+        ]
+      },
+      {
+        "line": 503,
+        "sha256": "b8d61c087ceacf4629228ddff7e5cebd1e6200ccbf7eb901f6cd1162394040f0",
+        "text": "** '''Apothecary:''' Go and see Tassie Slipcast in the Barbarian Village about making an airtight pot for me to store my breathing salts in, then you can take some for Horvik."
+      },
+      {
+        "line": 506,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|quest=No|Talk about something else.}}"
+        ]
+      },
+      {
+        "line": 510,
+        "sha256": "a83b4fea00c8e97b8d06177c18101f4b63bf18d2c6d2779e7d77d9d5be2a6de9",
+        "text": "* '''Player:''' It's a matter of some urgency that I have an airtight container just as soon as possible!"
+      },
+      {
+        "line": 549,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 557,
+        "sha256": "dd7942186bf13861f4234903df7201fc7771b09a0546060164f6c0ee412bb6eb",
+        "text": "* '''Hammerspike Stoutbeard:''' And what if it is? Tassie got into an arrangment that is mutually beneficial, as far as I understood it, she was happy with the deal."
+      },
+      {
+        "line": 561,
+        "sha256": "41cbd32ee388c77ded2d64b138999af9e4be7fb4d37a30499284f134854d45f7",
+        "text": "** '''Player:''' Er...er...not exactly...why can't you just leave her alone? I mean, make a nice gesture, I'm asking you as a favour...please?"
+      },
+      {
+        "line": 562,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 565,
+        "sha256": "0cf52e0d42ae89cdc38577458b2661262ae6e0e7f28b062f78f5c481c7354dce",
+        "text": "** '''Hammerspike Stoutbeard:''' Where would I be if I just left all of my 'customers' alone? Some people just need a little extra 'encouragement' to make the best out of life...I'm just helping them along."
+      },
+      {
+        "line": 566,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 574,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 602,
+        "sha256": "0c0fc6c8da150dc16af804796af57aeec5e1ae216da9162b6e364bd5cdcfd75d",
+        "insert_before": [
+          "* '''Sanfew:''' What can I do for you young 'un?",
+          "* {{tselect|Select an Option}}",
+          "* {{topt|cond=If Eadgar's Ruse has been completed:|quest=No|Ask questions relating to Eadgar.}}",
+          "* {{topt|cond=If Zogre Flesh Eaters has been partially completed:|quest=No|Ask about Sanfew Serum.}}"
+        ]
+      },
+      {
+        "line": 603,
+        "sha256": "ebb9af63d8ae6a34d89f349b2cba65be9c656357ec9a4a1210355664c405d74e",
+        "text": "** '''Player:''' Are you taking any new initiates?"
+      },
+      {
+        "line": 605,
+        "sha256": "b289cefdd28a43bdee1cf35cb28e0c851155882eb31688b20e680b0932d44e28",
+        "text": "** {{topt|How does someone become an initiate?}}"
+      },
+      {
+        "line": 606,
+        "sha256": "014dc03efe58aeee726a60f79ab74967df2f0e5d1508abbc7e48ce733a42db24",
+        "text": "*** '''Player:''' How does someone become an initiate?"
+      },
+      {
+        "line": 610,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 614,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 651,
+        "sha256": "9a9d4e139a78517baaa32fdcaacdc14b3ece02ee5814afafd7db5e5d63b27281",
+        "insert_before": [
+          "* '''Sanfew:''' What can I do for you young 'un?",
+          "* {{tselect|Select an Option}}",
+          "* {{topt|cond=If Eadgar's Ruse has been completed:|quest=No|Ask questions relating to Eadgar.}}",
+          "* {{topt|cond=If Zogre Flesh Eaters has been partially completed:|quest=No|Ask about Sanfew Serum.}}",
+          "* {{topt|What did you need me to do again?}}",
+          "*** '''Player:''' What did you need me to do again?",
+          "*** '''Sanfew:''' Make a herbal tea for the gnome and persuade him to take me to the ogre area, down to the south!",
+          "*** '''Player:''' Oh yes, right, thanks!",
+          "** {{tselect|Select an Option}}"
+        ],
+        "text": "** {{topt|What did you need me to do again?}}"
+      },
+      {
+        "line": 652,
+        "sha256": "3800362b2b04963002d8ff9de4326769bf8ed9bb12c894ab54418eb9df89fb9b",
+        "text": "*** '''Player:''' What did you need me to do again?"
+      },
+      {
+        "line": 653,
+        "sha256": "c323f9df833a6137b14925d59b6083aad9b338125c952da0a5659b10e1424e51",
+        "text": "*** '''Sanfew:''' Make a herbal tea for the gnome and persuade him to take me to the ogre area, down to the south!"
+      },
+      {
+        "line": 654,
+        "sha256": "e0c78ea63301c14c72d5c47f65f5e87d0259ab897af1551851e3e09ff81a58ab",
+        "text": "*** '''Player:''' Oh yes, right, thanks!"
+      },
+      {
+        "line": 655,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 656,
+        "sha256": "c828eee634a75cf5e1c0a9a1694aec606f5bd15ac55e2be8b962e00c1e746281",
+        "text": "** {{topt|How do I make the tea again?}}"
+      },
+      {
+        "line": 657,
+        "sha256": "4f189a9375ddacbf149447bf48783914a99b3f503397781e635b67fcd5cc05e4",
+        "text": "*** '''Player:''' How do I make the tea again?"
+      },
+      {
+        "line": 658,
+        "sha256": "ebfdc108588b4f277b6b5134557a8d9d41650c3fb122d942e596ba6e5d0c7ac5",
+        "text": "*** '''Sanfew:''' Ok, you need to heat some water up in a bowl, then pour it into an empty teacup. Add 1 harralander, 2 guam and 1 marrentill...it'll warm that poor fellow up a treat!"
+      },
+      {
+        "line": 659,
+        "sha256": "e0c78ea63301c14c72d5c47f65f5e87d0259ab897af1551851e3e09ff81a58ab",
+        "text": "*** '''Player:''' Oh yes, right, thanks!"
+      },
+      {
+        "line": 660,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 661,
+        "sha256": "86ada9021f798809a67804bc015d36518a3bbc1931638f5534b5b98c617b80be",
+        "text": "** {{topt|Ok, thanks.}}"
+      },
+      {
+        "line": 662,
+        "sha256": "4dc22752cde3c1a279b7df22ec40b5e7301983e9c9cf959c7b2a21e3d4d9aac2",
+        "text": "*** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 663,
+        "sha256": "931bf4506b683e52aac35536b3453f0b35e9bc31eb2328fb96c58fa0c09690d1",
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 669,
+        "sha256": "5b018305344e7f23a8ba8d4c8bcb1a187da3af3c508e0e8ac19dbbdad7d4c0a4",
+        "text": "** '''Player:''' Sanfew asked me to come and talk to you."
+      },
+      {
+        "line": 670,
+        "sha256": "7b88b8f1b1a43dbaea11b960745dcb0037f9e8064aa72660d84115751d7e5497",
+        "text": "** '''Captain Bleemadge:''' Brrr, blimey it's cold up here! Wish I had something nice to drink to chase away these chills!"
+      },
+      {
+        "line": 671,
+        "sha256": "be2dde9d39be26a80672febb9987788fbaf125212de06923ed889e42d04bad9d",
+        "text": "** {{tact|end}}"
+      },
+      {
+        "line": 679,
+        "sha256": "c741278bc9febc03375ddb718ab2c77a17aea1db8622b8d0290e41f2c7f52156",
+        "text": "** {{tbox|pic=Guthix rest(3) detail.png|You hand over the cup of herbal tea.}}"
+      },
+      {
+        "line": 701,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 704,
+        "sha256": "7fefa380649b2cb7705977f200b0ebf052562c078b0938d778308588bc338ae3",
+        "text": "*** '''Captain Bleemadge:''' T.R.A.S.H is a short way of saying, 'Triple Redundant Aero Super Hawser', it's a technical term that we gnomes like to use when specifying lightweight rope."
+      },
+      {
+        "line": 705,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 710,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 727,
+        "sha256": "3ab08b844e67b3af06ac48b66bd309257dbecf4aacd2b9c71e6b69eb95f8e196",
+        "text": ""
+      },
+      {
+        "line": 728,
+        "sha256": "55e4341560a33dc4130387a7342f5c8ee81d75ed000d313b7af054c4aa6817d2",
+        "text": ""
+      },
+      {
+        "line": 729,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** '''Captain Bleemadge:''' Blimey, it was certainly jolly decent of that old stick Sanfew to get you to make me a cup of herbal tea. Wow! It really does chase away the chills!",
+          "** '''Player:''' Yes, he's quite considerate that way...you know, thinking of people. In fact, he was thinking that you may be able to help him with another little 'helping' situation that involves ogres.",
+          "** '''Captain Bleemadge:''' Ogres!",
+          "** '''Captain Bleemadge:''' Hmmm, well I guess they're just like overgrown gnomes when you think about it!",
+          "** '''Player:''' More like 'super-over-grown-gnomes' if you ask me! Or 'overgrown humans'!",
+          "** '''Captain Bleemadge:''' Quite! Anyway, go on! What was Sanfew after?",
+          "** '''Player:''' Sanfew wants to bring the word of Guthix to those ogres, though I've no idea if ogres have the mental ability to grasp druidic concepts.",
+          "** '''Captain Bleemadge:''' Yes, quite, but who amongst us does? I know I'm often confused by that beardy bunch of yakking druids.",
+          "** '''Player:''' Well, he wants to know if he can organise a glider ride down there.",
+          "** '''Captain Bleemadge:''' Hmm, interesting! I know that the elders want to extend the network of glider routes, and I did hear that the Feldip Hills were being considered. I don't know why it hasn't opened up yet though.",
+          "** '''Captain Bleemadge:''' If I'm going to transport that yakking druid down to the ogres I'll want to make it in record time so I'll need some lighter kit.",
+          "** '''Player:''' Ok, good luck with that.",
+          "** '''Captain Bleemadge:''' There's a chap called Arhein in Catherby and I've heard that his special interest in ships has helped him to produce lightweight but strengthened ropes. I'm in need of some T.R.A.S.H.! And I need you to get it for me.",
+          "** '''Player:''' TRASH? What the demonikin are you talking about? Why do I have to get it?",
+          "** '''Captain Bleemadge:''' I'm talking about the next generation of lightweight ropes. Triple Redundant Aero Super Hawser...T.R.A.S.H.! I'll transport your yakking druid if you can get me some T.R.A.S.H!",
+          "** '''Captain Bleemadge:''' And you have to get it because I have to stay here with this glider. Is it a deal?",
+          "** {{topt|What do you want me to do?}}",
+          "*** '''Player:''' What do you want me to do?",
+          "*** '''Captain Bleemadge:''' Go to Arhein and ask him for some T.R.A.S.H....",
+          "*** {{tact|other}}",
+          "** {{topt|What is T.R.A.S.H?}}",
+          "*** '''Player:''' What is T.R.A.S.H?",
+          "*** '''Captain Bleemadge:''' T.R.A.S.H is a short way of saying, 'Triple Redundant Aero Super Hawser', it's a technical term that we gnomes like to use when specifying lightweight rope.",
+          "*** {{tact|other}}",
+          "** {{topt|Where can I get this from?}}",
+          "*** '''Player:''' Where can I get this from?",
+          "*** '''Captain Bleemadge:''' Go and talk to a chap called Arhein in Catherby, he's developed it so he'll know exactly what you're talking about.",
+          "*** '''Player:''' Great! So I get to talk T.R.A.S.H with shopkeepers!",
+          "*** {{tact|other}}",
+          "** {{topt|Ok, I'll go and get you some T.R.A.S.H.}}",
+          "*** '''Player:''' Ok, I'll go and get you some T.R.A.S.H.",
+          "*** '''Captain Bleemadge:''' Wonderful my friend, wonderful!",
+          "*** {{tact|end}}",
+          "** {{topt|No, sorry, I can't do it right now.}}",
+          "*** '''Player:''' No, sorry, I can't do it right now.",
+          "*** '''Captain Bleemadge:''' Well, that's a bit of a shame...I was looking forward to upgrading my glider!",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 731,
+        "sha256": "ba81f1e56dbba9a0b0f9e0028585ad98a3c7819005e52922f0701b32acfb3980",
+        "insert_before": [
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=no|Chat about Gliders}}"
+        ]
+      },
+      {
+        "line": 737,
+        "sha256": "98b0580698429bef457ec9f63e6ee6f5ab3172dc3459b3789d119d3a98fd1519",
+        "text": "* '''Arhein:''' Hello again!"
+      },
+      {
+        "line": 739,
+        "sha256": "9b7188b28c18a58dbc300946e691f00938a68075a88e625a06a285e9f1d0a86a",
+        "text": "* {{topt|quest=no|What do you have for sale?}}"
+      },
+      {
+        "line": 740,
+        "sha256": "7d114e25b90b6352e1678a5399bea167c0d8f98932d1320d81dadc8fd2289e4a",
+        "text": "* {{topt|cond=If Current Affairs has not been started:|quest=no|What's with the duck?}}"
+      },
+      {
+        "line": 741,
+        "sha256": "b2c3881f1f9a09e3f5928e8c756c778522d9f4e8afa5fcf2cc57c9c1c1286b00",
+        "text": ""
+      },
+      {
+        "line": 746,
+        "sha256": "5cc9a6c70e3d4692c658f050f74680baf8bcaecac755acfa5d308f7b2379b37e",
+        "text": "** '''Arhein:''' Well, I've done a lot of research into Triple Redundant Aero Super Hawsers and it seems to have paid off, but answer me this one question. Why are you asking me about this rather than the Gnome?"
+      },
+      {
+        "line": 750,
+        "sha256": "391a43ff41821f7826bd19f35a2d5ea786d9ff6d0fad5ac47248fd80596eed7c",
+        "text": "** '''Arhein:''' No, this really is a quick thing and shouldn't take you longer than a few minutes."
+      },
+      {
+        "line": 756,
+        "sha256": "cdffa07a23968f47b7cbb9bf6810b5d36d2333d657169509ce05fed3fb6ffe7e",
+        "insert_before": [
+          "** {{topt|Yes, Ok, I'll do it!}}",
+          "<!--VarPlayer 416 changed: 88 -> 90-->",
+          "*** '''Player:''' Yes, Ok, I'll do it!",
+          "*** '''Arhein:''' That's great, many thanks.",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 759,
+        "sha256": "dcb8d8cb88d762d85faee5f4ea685ba97a9b9192d35b7699e5ef77b65a4aef10",
+        "text": ""
+      },
+      {
+        "line": 760,
+        "sha256": "f9f676ea263164385a6efaf993b145c00ec01f9a42013a0491e35ef9fc2a8bda",
+        "text": ""
+      },
+      {
+        "line": 761,
+        "sha256": "9b2c309885c7bcefd3ec2e108e042a386072ba02e42ecf65bb319f03007297ae",
+        "text": ""
+      },
+      {
+        "line": 762,
+        "sha256": "074fc44324ab1bafcc2a226cf65a9633cc8e2d82d732bce84f01c545dd4ba776",
+        "text": ""
+      },
+      {
+        "line": 763,
+        "sha256": "391eafbf8acc133926d98989b14bc186d262be111047edd84e5fc8253ff45ecc",
+        "text": ""
+      },
+      {
+        "line": 764,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|quest=no|Where abouts do you make deliveries to?}}",
+          "* {{topt|quest=no|I'd best be off.}}"
+        ]
+      },
+      {
+        "line": 773,
+        "sha256": "7cc7bd81352b0db5a04172795d77ca3349bd7ac581e93012d828085659911f03",
+        "text": "** '''Player:''' Great! So can I assume you've been really pro-active and compiled an up-to-date one for me?"
+      },
+      {
+        "line": 782,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 789,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 793,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 796,
+        "sha256": "21cd2a50696cc73894c185fa09d5bd44295dddea86202c1f9ec7d14e25c0af43",
+        "text": "*** '''Phantuwti Fanstuwi Farsight:''' Well, that's a bit of shame, I have to say...we all miss our Petra!"
+      },
+      {
+        "line": 955,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 959,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 963,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 967,
+        "sha256": "f8845a77a5ab617df22c56883da639c51f687a563ff50e09a2639334fd7aa6b9",
+        "text": "*** '''Rantz:''' Dat would be da good fing...den me's help wiv da flufsies sack."
+      },
+      {
+        "line": 986,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 990,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 991,
+        "sha256": "2674faf077f2cdfdb92ea945a2e30205d8319450d49e10470a30a6b91daafe5e",
+        "text": "* {{topt|Is there anything I can do?}}"
+      },
+      {
+        "line": 992,
+        "sha256": "afccc701c87594738a7109262d2b9c6ca13ba05b12076992efa2a7c5c37009e2",
+        "text": "** '''Player:''' Is there anything I can do?"
+      },
+      {
+        "line": 994,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 1014,
+        "sha256": "f35fda1fd44169b90a81ea791a12fc313d4059e83083a8a88ddc91eee252d728",
+        "insert_before": [
+          "* '''Gnormadium Avlafrim:''' Hello! Don't get in the way around here, we've got a lot of work to do!",
+          "* {{tselect|Select an Option}}",
+          "* {{topt|Hello there, what are you working on?}}",
+          "** '''Player:''' Hello there, what are you working on?",
+          "** '''Gnormadium Avlafrim:''' Well, it's quite exciting... we're extending the glider network to include the Feldip Hills so that people can come and look at these curious ogres.",
+          "** '''Gnormadium Avlafrim:''' They are impressive creatures aren't they - quite mystified they are by the technology we gnomes have invented.",
+          "** {{tact|other}}",
+          "* {{topt|What are you working on?}}",
+          "** '''Player:''' What are you working on?",
+          "** '''Gnormadium Avlafrim:''' Well, people will be able to visit this area, once construction has finished, by using the most advanced network of glider routes in the whole of Gielinor... in fact, the only network of glider routes!",
+          "** {{tact|other}}",
+          "* {{topt|Is there anything I can do?}}",
+          "** '''Player:''' Is there anything I can do?",
+          "** '''Gnormadium Avlafrim:''' Not really, I'm afraid, it's probably all far too technical for someone like you.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1019,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{topt|Okay, thanks.}}",
+          "** '''Player:''' Okay, thanks.",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1034,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Hello there, what are you working on?"
+      },
+      {
+        "line": 1035,
+        "sha256": "1854ae0779ee2d9dd1b99dd12ce871df7594863b26f3418f5c8867788c964e65",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, it's quite exciting... we're extending the glider network to include the Feldip Hills so that people can come and look at these curious ogres.",
+          "** '''Gnormadium Avlafrim:''' They are impressive creatures aren't they - quite mystified they are by the technology we gnomes have invented.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1036,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' What are you working on?"
+      },
+      {
+        "line": 1037,
+        "sha256": "2119d3f5b3f223d014f3db46f69429fbd65d1b69e31bdd44f1649ab309371396",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, people will be able to visit this area, once construction has finished, by using the most advanced network of glider routes in the whole of Gielinor... in fact, the only network of glider routes!",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1038,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Is there anything I can do?"
+      },
+      {
+        "line": 1039,
+        "sha256": "d74ea5943e1639d67137b47dfa5855e99c6a2a2b918b48e4e64dc2623a181b02",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Not really, I'm afraid, it's probably all far too technical for someone like you.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1058,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1059,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1061,
+        "sha256": "51e25262af7bb5fbeeb9764abcba9fd654cd25d5c459621e29c6680452f28105",
+        "insert_before": [
+          "* '''Gnormadium Avlafrim:''' Hello! Don't get in the way around here, we've got a lot of work to do!"
+        ]
+      },
+      {
+        "line": 1063,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Hello there, what are you working on?"
+      },
+      {
+        "line": 1064,
+        "sha256": "1854ae0779ee2d9dd1b99dd12ce871df7594863b26f3418f5c8867788c964e65",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, it's quite exciting... we're extending the glider network to include the Feldip Hills so that people can come and look at these curious ogres.",
+          "** '''Gnormadium Avlafrim:''' They are impressive creatures aren't they - quite mystified they are by the technology we gnomes have invented.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1065,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' What are you working on?"
+      },
+      {
+        "line": 1066,
+        "sha256": "2119d3f5b3f223d014f3db46f69429fbd65d1b69e31bdd44f1649ab309371396",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, people will be able to visit this area, once construction has finished, by using the most advanced network of glider routes in the whole of Gielinor... in fact, the only network of glider routes!",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1067,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Is there anything I can do?"
+      },
+      {
+        "line": 1068,
+        "sha256": "0567a361340e2b7ac66560de39a7d1c6abb8eb7fe3acdf83c269fc62312bb559",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Not really, I'm afraid, it's probably all far too technical for someone like you.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1078,
+        "sha256": "c059c14a8bf914d0d604ef559f0653533ad19f322dee18239be3a673c4bc0de4",
+        "text": "**** {{tbox|pic=Coins 250 detail.png|pic2=Uncut opal detail.png|You hand over 500 coins for the [opal/jade/red topaz].}}"
+      },
+      {
+        "line": 1084,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1085,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1107,
+        "sha256": "51e25262af7bb5fbeeb9764abcba9fd654cd25d5c459621e29c6680452f28105",
+        "insert_before": [
+          "* '''Gnormadium Avlafrim:''' Hello! Don't get in the way around here, we've got a lot of work to do!"
+        ]
+      },
+      {
+        "line": 1109,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Hello there, what are you working on?"
+      },
+      {
+        "line": 1110,
+        "sha256": "1854ae0779ee2d9dd1b99dd12ce871df7594863b26f3418f5c8867788c964e65",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, it's quite exciting... we're extending the glider network to include the Feldip Hills so that people can come and look at these curious ogres.",
+          "** '''Gnormadium Avlafrim:''' They are impressive creatures aren't they - quite mystified they are by the technology we gnomes have invented.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1111,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' What are you working on?"
+      },
+      {
+        "line": 1112,
+        "sha256": "2119d3f5b3f223d014f3db46f69429fbd65d1b69e31bdd44f1649ab309371396",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, people will be able to visit this area, once construction has finished, by using the most advanced network of glider routes in the whole of Gielinor... in fact, the only network of glider routes!",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1113,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Is there anything I can do?"
+      },
+      {
+        "line": 1114,
+        "sha256": "12211b18b23a424f920677ac6fb965bfe0d7763df3f2486b58ab3eec9d3cdcb0",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Not really, I'm afraid, it's probably all far too technical for someone like you.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1121,
+        "sha256": "dba8255f8b587ed0556afb78b2a2d63dec6aab2c954932bfb9f1ec2f47e5dca2",
+        "text": "** '''Player:''' I know one Ogre who'll be very pleased about that!"
+      },
+      {
+        "line": 1124,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1125,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1130,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' Hello there, what are you working on?"
+      },
+      {
+        "line": 1131,
+        "sha256": "1854ae0779ee2d9dd1b99dd12ce871df7594863b26f3418f5c8867788c964e65",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, it's quite exciting... we're extending the glider network to include the Feldip Hills so that people can come and look at these curious ogres.",
+          "** '''Gnormadium Avlafrim:''' They are impressive creatures aren't they - quite mystified they are by the technology we gnomes have invented.",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1132,
+        "sha256": "b52bb5d100ee6282ed6365db2c951124d0784898daa165f59701c1d17f02d08b",
+        "text": "** '''Player:''' What are you working on?"
+      },
+      {
+        "line": 1133,
+        "sha256": "2119d3f5b3f223d014f3db46f69429fbd65d1b69e31bdd44f1649ab309371396",
+        "insert_before": [
+          "** '''Gnormadium Avlafrim:''' Well, people will be able to visit this area, once construction has finished, by using the most advanced network of glider routes in the whole of Gielinor... in fact, the only network of glider routes!",
+          "** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1136,
+        "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
+        "text": "** {{tact|other}}"
+      },
+      {
+        "line": 1326,
+        "sha256": "dae14d5c9e3b0c4fbd8cace6cfd5c31fd20c9bfce6d22ffa1e8c436520f2d893",
+        "text": "* '''Player:''' Well, actually, I think that some of the people at the Seers Village are worried about you. That's how I came to find you here, Phantuwti sent me."
+      },
+      {
+        "line": 1345,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 1349,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 1353,
+        "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
+        "text": "*** {{tact|other}}"
+      },
+      {
+        "line": 1360,
+        "sha256": "2a16e45ab6b312d6bea6a83e2aad842dcc79a46afcd585fb0090038893930c26",
+        "text": "**** '''Phantuwti Fanstuwi Farsight:''' I'm not making you angry, you're doing that all on your own! I just don't have a weather report to give you!"
+      },
+      {
+        "line": 1362,
+        "sha256": "f92335d567162b1d6ab3ad99dff89839c5197b17a4f9f36d0c41eea63e3ed0f1",
+        "text": "**** {{tact|other}}"
+      },
+      {
+        "line": 1367,
+        "sha256": "5db6ec9382af4233a4dc4f5a5dba847ef8001dd2d8b71e632c1962c8eea7bc0d",
+        "text": "***** '''Player:''' You're making me angry! I did you a favour, now pay up!"
+      },
+      {
+        "line": 1368,
+        "sha256": "6f90c7b9c27b303d8bb5a3bf6f822355c520b0bb879b8640ad8d5c23d77ca52e",
+        "insert_before": [
+          "***** '''Phantuwti Fanstuwi Farsight:''' I'm not making you angry, you're doing that all on your own! I just don't have a weather report to give you!",
+          "***** '''Phantuwti Fanstuwi Farsight:''' I can't help that, you should be more understanding and less forceful, then I might be persuaded to give you the weather report.",
+          "***** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1391,
+        "sha256": "de118e97c2232785c730f257212e4cb7b0baea902f3fdddac6e35b5665ab32c9",
+        "text": "****** {{tact|other}}"
+      },
+      {
+        "line": 1395,
+        "sha256": "de118e97c2232785c730f257212e4cb7b0baea902f3fdddac6e35b5665ab32c9",
+        "text": "****** {{tact|other}}"
+      },
+      {
+        "line": 1400,
+        "sha256": "de118e97c2232785c730f257212e4cb7b0baea902f3fdddac6e35b5665ab32c9",
+        "text": "****** {{tact|other}}"
+      },
+      {
+        "line": 1402,
+        "sha256": "d64a41111e877d2d80654c8155c182e56b95879f59d1f6e8a75deccb26604634",
+        "text": "****** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1403,
+        "sha256": "da6a66c397759a0fdf48b495858775520b32ce1d4783999dd999c86ebf7b46a1",
+        "insert_before": [
+          "****** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1404,
+        "sha256": "380b08a45e81ad6c5e9ddc773e368dccd34044678a404bde55ab9d8db7cfd65c",
+        "text": ""
+      },
+      {
+        "line": 1405,
+        "sha256": "4c3f9058dd3a2d7f6e69d208b5ad896ad71c43e10b50c598a82280580f8b5470",
+        "insert_before": [
+          "***** '''Player:''' You're just a fake...you can't predict the weather!",
+          "***** '''Phantuwti Fanstuwi Farsight:''' Why...how dare you...I've never been so insulted in my life.",
+          "***** '''Player:''' You should get out more!",
+          "***** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1406,
+        "sha256": "380b08a45e81ad6c5e9ddc773e368dccd34044678a404bde55ab9d8db7cfd65c",
+        "text": ""
+      },
+      {
+        "line": 1407,
+        "sha256": "f9d6a03759d5da665d7ccc64e48735bc34b7d7c49068c68b62c85dee335c7700",
+        "insert_before": [
+          "***** '''Player:''' What's it going to take for you to give me that weather report.",
+          "***** '''Phantuwti Fanstuwi Farsight:''' Well, nothing in fact, as I can't give you a weather report. I'm sorry, but that's just the way it is.",
+          "***** {{tact|other}}"
+        ]
+      },
+      {
+        "line": 1408,
+        "sha256": "5db6ec9382af4233a4dc4f5a5dba847ef8001dd2d8b71e632c1962c8eea7bc0d",
+        "text": "***** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1409,
+        "sha256": "19b9a926bb1fc68cedb770556ef3dca4f526efc0e43dbdda6ecf6333cbc64372",
+        "insert_before": [
+          "***** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1417,
+        "sha256": "f92335d567162b1d6ab3ad99dff89839c5197b17a4f9f36d0c41eea63e3ed0f1",
+        "text": "**** {{tact|other}}"
+      },
+      {
+        "line": 1419,
+        "sha256": "6527b30b574b176f3fee3fbddfe311679cb17413a06776e5c794fdcc246f708d",
+        "text": "**** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1420,
+        "sha256": "a73785333f490106e5e62685a3e535bf6a6e892afd23ef4ca1240e3779591e88",
+        "insert_before": [
+          "**** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1421,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "text": "*** '''Player:''' Okay, thanks."
+      },
+      {
+        "line": 1422,
+        "sha256": "0e38a0bbf6e8f56016723670c07764f744af2fd64285510d2c0ced5bc7dd30da",
+        "insert_before": [
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1430,
+        "sha256": "8242219477f9b8d5488b482de521ebfba4699509dfc26a50065608f58ff62ece",
+        "text": "** '''Player:''' Ok, show me where this weather vane is...I want to look at it."
+      },
+      {
+        "line": 1431,
+        "sha256": "9661a515adbf8b78cb0f1facbd7c101c70be9bd9e426d0cb99e9b13b8cf0f767",
+        "text": ""
+      },
+      {
+        "line": 1432,
+        "sha256": "0e38a0bbf6e8f56016723670c07764f744af2fd64285510d2c0ced5bc7dd30da",
+        "insert_before": [
+          "** '''Phantuwti Fanstuwi Farsight:''' What for?",
+          "** '''Player:''' I may be able to fix it and then you can give me a weather report...come on, let's go!",
+          "** '''Phantuwti Fanstuwi Farsight:''' Oh, very well..but you'll need to be a specialist to fix this weather vane, it was made by some of the most experienced....",
+          "** '''Player:''' Just show me it!",
+          "** '''Phantuwti Fanstuwi Farsight:''' Ok, ok, it's up on the roof...",
+          "** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1469,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "",
+          "=====Talking to Farsight after losing the parts=====",
+          "* {{tselect|Select an Option}}",
+          "* {{topt|quest=No|Hello, what is this place?}}",
+          "* {{topt|quest=No|What do you do here?}}",
+          "* {{topt|quest=No|Do you have any quests?}}",
+          "* {{topt|I need to find spare parts for the weather vane.}}",
+          "** '''Player:''' I need to find spare parts for the weather vane.",
+          "** '''Phantuwti Fanstuwi Farsight:''' Hmm, yes, I tried to get replacement parts made but they're just ones made from memory so they're not very good. However, I had to pay a pretty penny for them so I'm passing that cost on to you.",
+          "** '''Phantuwti Fanstuwi Farsight:''' If you want these spare parts, it's going to cost you 1000 gold pieces - perhaps this will ensure that you don't lose them again.",
+          "** {{tselect|Select an Option}}",
+          "** {{topt|Ok, I'll pay for them!}}",
+          "*** '''Player:''' Ok, I'll pay for them!",
+          "*** '''Phantuwti Fanstuwi Farsight:''' Here you go then!",
+          "*** {{tact|end}}",
+          "** {{topt|I'm not going to pay for them!}}",
+          "*** '''Player:''' I'm not going to pay for them!",
+          "*** '''Phantuwti Fanstuwi Farsight:''' Well, you can't have them then...I'll find someone responsible to get these repaired.",
+          "*** {{tact|end}}",
+          "* {{topt|quest=No|Ok, thanks.}}"
+        ]
+      },
+      {
+        "line": 1531,
+        "sha256": "9553d2f639db1bd949b87883292e02fc2c9cbd7dc4b35245663ba9f383b4eb01",
+        "text": "* {{topt|What did you want me to do again?}}",
+        "insert_before": [
+          "* {{topt|cond=If Current Affairs has not been started:|quest=no|What's with the duck?}}"
+        ]
+      },
+      {
+        "line": 1539,
+        "sha256": "944bdba5fe2ac37cec730aa29e14a8be918c6b45729cbc355ad3b950fa74f8ff",
+        "text": "* {{topt|quest=no|Where abouts do you make deliveries to?}}"
+      },
+      {
+        "line": 1540,
+        "sha256": "1f50bfb2b935786498a20d70442923a93d336cd6fa02799ec830ff52ff0efae2",
+        "text": "* {{topt|quest=no|I'd best be off.}}"
+      },
+      {
+        "line": 1547,
+        "sha256": "a8246e2fdab078a3f0f5cf84da7866c779fc7e3d32c56837bd59b2207827ccf3",
+        "text": "* {{topt|What did you want me to do again?}}",
+        "insert_before": [
+          "* {{topt|cond=If Current Affairs has not been started:|quest=no|What's with the duck?}}"
+        ]
+      },
+      {
+        "line": 1552,
+        "sha256": "944bdba5fe2ac37cec730aa29e14a8be918c6b45729cbc355ad3b950fa74f8ff",
+        "text": "* {{topt|quest=no|Where abouts do you make deliveries to?}}"
+      },
+      {
+        "line": 1553,
+        "sha256": "1f50bfb2b935786498a20d70442923a93d336cd6fa02799ec830ff52ff0efae2",
+        "text": "* {{topt|quest=no|I'd best be off.}}"
+      },
+      {
+        "line": 1557,
+        "sha256": "2afb79ff89ebf9e9d80f52d6eca4fc474bb74c4e3adf47c297c87429c554ff9c",
+        "text": "* {{topt|quest=no|Chat about Gliders}}"
+      },
+      {
+        "line": 1560,
+        "sha256": "858af83a1f837f0875cd7cbe9b2b7e8b74dc9ff83aaf78c206db7748bdd4f8a7",
+        "text": "** '''Captain Bleemadge:''' Oh yes, thanks...I've already installed it. I should go like the wind now! Tell Sanfew, that yakking old druid, I'll be happy to take him to the ogre area now...and yourself of course if you should like to go."
+      },
+      {
+        "line": 1580,
+        "sha256": "8ab9521797ed1f749dce9354b9c28922bfa6fc1dbc0d5ee666508ad4d69c35e7",
+        "text": ""
+      },
+      {
+        "line": 1581,
+        "sha256": "f419dbb64fbea3e14843db42403031691e9c66f80bdea4128f5535b6a20e57d9",
+        "text": ""
+      },
+      {
+        "line": 1583,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "",
+          "====After he changes his mind====",
+          "* '''Hammerspike Stoutbeard:''' My men are going to deal with you!",
+          "* {{tact|(Hammerspike's men attack the player.)}}",
+          "* {{tact|end}}"
+        ]
+      },
+      {
+        "line": 1684,
+        "sha256": "ecd6acf2c8245fa45528473c1c27cd9a1298d7b8fe452ba298109d240b0bf8f7",
+        "insert_before": [
+          "** '''Player:''' I have the tincture and the breathing salts.",
+          "** '''Horvik:''' Great! Let's have a look at them then!"
+        ]
+      },
+      {
+        "line": 1715,
+        "sha256": "f50f44be50315bfde01f6b9c4db300c840cda785ae737b64f6bf05e396421db9",
+        "text": "** '''Horvik:''' Great stuff... let's have them here then! Ah, I can turn my hand to a bit of woodworking on these, great, I do it as a hobby."
+      },
+      {
+        "line": 1753,
+        "sha256": "476a669bc4ce19f4ce7ca972f66998a04df670253dedc4f407ac96a50f385ad8",
+        "text": "* '''Horvik:''' Hello, do you need any help?"
+      },
+      {
+        "line": 1754,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "insert_before": [
+          "* {{tselect|Select an option}}",
+          "* {{topt|quest=No|Do you want to trade?}}",
+          "* {{topt|What should I do now?}}",
+          "** '''Player:''' What should I do now?",
+          "** '''Horvik:''' Didn't you say you had to take those chicken cages to Seth Groats for some reason?",
+          "** '''Player:''' Oh, yes... I remember now.",
+          "** {{tact|end}}",
+          "* {{topt|quest=No|No thanks. I'm just looking around.}}"
+        ]
+      },
+      {
+        "line": 1816,
+        "sha256": "9b4832e14ea544b185fd6360d4113bdc3610ea2e188150fb505a41a68c406391",
+        "text": ""
+      },
+      {
+        "line": 1817,
+        "sha256": "642a4a3093cfb45d5273ee2b5a141a06cb4f6462a7d5fd1205523212096c0c49",
+        "insert_before": [
+          "* {{topt|cond=If Aggie is in her one-option form:|quest=no|What could you make for me?}}",
+          "* {{topt|cond=If Aggie is in her two-option form:|quest=no|Can you make dyes for me, please?}}"
+        ]
+      },
+      {
+        "line": 1861,
+        "sha256": "1b5a4de9c751847382e27ccbe58644d346f644db1ed5999de3404369fd5a54a3",
+        "insert_before": [
+          "* '''Jungle forester:''' Hello friend. You're a long way from Lumbridge!",
+          "* {{tselect|Select an Option}}"
+        ]
+      },
+      {
+        "line": 1874,
+        "sha256": "50ca134c575640d04c5bf49c97f098f329b7b452e74323855ae0267b00892fe8",
+        "text": "* {{topt|quest=No|How do I get into the Kharazi Jungle?}}"
+      },
+      {
+        "line": 1878,
+        "sha256": "aefb8d048685886a76d68fb6096e18785ae043f8ca15de1b462db6f965e8ac0c",
+        "insert_before": [
+          "====With the red mahogany====",
+          "* '''Jungle forester:''' Hello friend. You're a long way from Lumbridge!",
+          "* {{tselect|Select an Option}}",
+          "* {{topt|Hello again, thanks for the red mahogany.}}",
+          "** '''Player:''' Hello again, thanks for the red mahogany.",
+          "** '''Jungle forester:''' No problem, one good turn deserves another as far as I'm concerned!",
+          "** {{tact|end}}",
+          "* {{topt|quest=No|What do you do here?}}",
+          "* {{topt|quest=No|How do I get into the Kharazi Jungle?}}",
+          "* {{topt|quest=No|Who are you?}}",
+          "* {{topt|quest=No|I have a question about my Achievement Diary.}}",
+          ""
+        ]
+      },
+      {
+        "line": 1898,
+        "sha256": "f5c85c68199ae0d7f2c182f9956d11c1a6533abe44fbc312fb58bf8faba23181",
+        "text": "* {{topt|quest=No|What do you do here?}}"
+      },
+      {
+        "line": 1899,
+        "sha256": "edfb7a299e9d832697afb73f1593d2e9aa36e7812d6b2a76fcc2042acfca634a",
+        "text": "* {{topt|quest=No|How do I get into the Kharazi Jungle?}}"
+      },
+      {
+        "line": 1900,
+        "sha256": "5866090566ad86ca0670690b68ef868c10e58a1c5eb4c67e52fc6ebad0400cec",
+        "text": "* {{topt|quest=No|Who are you?}}"
+      },
+      {
+        "line": 1901,
+        "sha256": "75e2c5473d6f4343b5d732a5b9e27610b2be0ce7f177fe5626b90206db84c08a",
+        "text": "* {{topt|quest=No|I have a question about my Achievement Diary.}}"
+      },
+      {
+        "line": 1912,
+        "sha256": "0b9afd6adda46e351540b70117532f5b6209e5c1c656fe241da94dd1a8e70e14",
+        "text": "** '''Player:''' I've negotiated with fanatics, dwarven gangsters and arrogant gnomes."
+      },
+      {
+        "line": 1914,
+        "sha256": "1bfa46d8fea1623e52cc298afa68c06a0c6593916f17c35b2bb40f520bbf6cae",
+        "text": "** '''Player:''' I've filled stodgy mattresses with feathers, made pot lids to help cure an ailing metal-smith....and that's all the thanks I get? 'Thanks!'"
+      }
+    ]
   }
 }
