@@ -944,8 +944,13 @@ def build_table_spec(
     if table.reward_policy and table.reward_policy["kind"] == "unique_chain":
         from scripts.drops.reward_chain import build_unique_chain
 
+        # The chain keeps no state; its domain is the table's own id, so a consumer registers it per table.
         reward_chain, main = build_unique_chain(
-            table.reward_policy, main, _entry_json, _bonus_drop_json
+            table.reward_policy,
+            main,
+            _entry_json,
+            _bonus_drop_json,
+            _table_id(wiki_page, table.table_name, table.drop_variant),
         )
     elif table.reward_policy:
         from scripts.drops.reward_chain import build_reward_chain, build_clue_group

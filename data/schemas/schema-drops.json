@@ -378,7 +378,8 @@
         "type": "string",
         "required": true,
         "allowed": [
-          "forgotten_four"
+          "forgotten_four",
+          "yama"
         ]
       },
       "stages": {

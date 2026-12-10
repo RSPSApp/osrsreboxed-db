@@ -66,6 +66,19 @@ def test_yamas_order_is_a_chain_with_the_pages_own_rates(corpus):
     ]
 
 
+def test_the_chains_state_domain_is_the_tables_own_id_and_passes_the_schema(corpus):
+    import json
+
+    import config
+    import validator
+
+    table = exported(corpus)
+    assert table["reward_chain"]["state_domain"] == table["table_id"] == "yama"
+    schema = json.loads((config.DATA_SCHEMAS_PATH / "schema-drops.json").read_text())
+    checker = validator.MyValidator(schema)
+    assert checker.validate(table), checker.errors
+
+
 def test_yamas_supplies_are_eight_bundles_among_the_standard_rows(corpus):
     table = exported(corpus)
     bundles = [row for row in table["entries"] if row.get("section") == "Supplies"]

@@ -316,13 +316,16 @@ def parse_unique_chain_policy(source):
     }
 
 
-def build_unique_chain(policy, rows, entry_json, bonus_json):
+def build_unique_chain(policy, rows, entry_json, bonus_json, state_domain):
     """Move the source's ordered uniques and supply bundles out of the main rows, with every rate checked.
 
     The page publishes effective per-kill rates for the uniques (1/12.1 for the second stage, since the first misses
     most of the time) and per-item rates over the standard table's own denominator (95.11), whose supply rows are
     half the bundle's each. Both are checked against the stated order before anything is exported: a published rate that
     the order does not give raises, rather than export a chain the page does not describe.
+
+    The chain keeps no state between kills. `state_domain` is the table's own id: a consumer that asks for a state
+    provider by domain (the Forgotten Four's has real state) registers a stateless one for it, or skips the provider.
     """
     unique_rows = [row for row in rows if row.subsection == "Unique"]
     supply_rows = [row for row in rows if row.subsection == "Supplies"]
@@ -483,7 +486,7 @@ def build_unique_chain(policy, rows, entry_json, bonus_json):
         )
     return {
         "type": "ordered_exclusive",
-        "state_domain": "yama",
+        "state_domain": state_domain,
         "stages": stages,
     }, main + contract
 
