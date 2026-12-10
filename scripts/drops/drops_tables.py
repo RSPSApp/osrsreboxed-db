@@ -941,7 +941,18 @@ def build_table_spec(
 
     reward_chain = None
     tertiary_groups = []
-    if table.reward_policy:
+    if table.reward_policy and table.reward_policy["kind"] == "unique_chain":
+        from scripts.drops.reward_chain import build_unique_chain
+
+        # The chain keeps no state; its domain is the table's own id, so a consumer registers it per table.
+        reward_chain, main = build_unique_chain(
+            table.reward_policy,
+            main,
+            _entry_json,
+            _bonus_drop_json,
+            _table_id(wiki_page, table.table_name, table.drop_variant),
+        )
+    elif table.reward_policy:
         from scripts.drops.reward_chain import build_reward_chain, build_clue_group
 
         reward_chain, main = build_reward_chain(
@@ -1023,7 +1034,9 @@ def build_table_spec(
     if reward_chain:
         # The source guarantees resources after failed accesses. Published rates
         # describe relative resource weights; condition this remaining pool on access.
-        if accesses or separate_rolls or not main_entries:
+        # A unique chain's page may keep rows of a contract's own table beside it (separate rolls).
+        keeps_rolls = table.reward_policy["kind"] == "unique_chain"
+        if accesses or (separate_rolls and not keeps_rolls) or not main_entries:
             raise ValueError("Unsupported conditional resource pool")
         main_max_roll = sum(entry.weight for entry in main_entries)
         main_entries = [
