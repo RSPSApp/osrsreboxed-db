@@ -24,6 +24,37 @@ RATE_FIELDS = ("rarity", "altrarity")
 # access the Wilderness Slayer Cave drop table" (the template's /doc page), and each row's
 # rate is its share of that chance.
 EXCLUSIVE_TERTIARY_TEMPLATES = ("WildernessSlayerCaveDropTable",)
+# Whole drop sections shared by several monster pages ("[[Category:Drop table templates]]"):
+# since November 2026 the Wiki's Man, Woman, Al Kharid warrior and other humans carry their main
+# table only as {{Human drop table}}. Unlike a /Drops source they are the page's own sections
+# moved out word for word (herb table access included), so they are pasted in before parsing.
+SECTION_TEMPLATES = ("human drop table", "human drop table members")
+
+
+def section_titles(text):
+    """The shared-section templates a page calls, to fetch with the /Drops sources."""
+    return list(
+        dict.fromkeys(
+            str(t.name).strip()
+            for t in mwparserfromhell.parse(text).filter_templates()
+            if str(t.name).strip().lower() in SECTION_TEMPLATES
+        )
+    )
+
+
+def inline_sections(text, templates):
+    """The page with each shared-section template call replaced by its source."""
+    if templates is None:
+        return text
+    code = mwparserfromhell.parse(text)
+    for template in reversed(code.filter_templates()):
+        name = str(template.name).strip()
+        if name.lower() not in SECTION_TEMPLATES:
+            continue
+        if name not in templates:
+            raise ValueError(f"Missing shared drop section template: {name}")
+        code.replace(template, _transclude(template, templates[name]))
+    return str(code)
 
 
 def exclusive_tertiary_titles(text):
