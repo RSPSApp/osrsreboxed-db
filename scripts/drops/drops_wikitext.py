@@ -2220,6 +2220,7 @@ def parse_all_drop_tables(
     """
     from scripts.drops import included_tables
 
+    wikitext = included_tables.inline_sections(wikitext, included_templates)
     has_includes = (
         bool(included_tables.template_titles(wikitext))
         and included_templates is not None
