@@ -42,7 +42,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
 
-from scripts.drops.reward_chain import parse_reward_policy
+from scripts.drops.reward_chain import parse_reward_policy, parse_unique_chain_policy
 
 import mwparserfromhell
 
@@ -2236,7 +2236,7 @@ def parse_all_drop_tables(
     wikitext = included_tables.expand(wikitext, included_templates, page_title)
     wikitext = expand_unique_templates(wikitext, unique_templates)
     sections, strict_headings = _parse_drop_table_sections(wikitext)
-    reward_policy = parse_reward_policy(wikitext)
+    reward_policy = parse_reward_policy(wikitext) or parse_unique_chain_policy(wikitext)
 
     npc_ids_by_table = parse_npc_ids_by_drop_table(wikitext)
     fallback_npc_ids = parse_npc_ids(wikitext)

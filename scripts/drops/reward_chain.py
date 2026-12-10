@@ -2,6 +2,7 @@
 
 import re
 from dataclasses import replace
+from decimal import Decimal
 from fractions import Fraction
 from functools import reduce
 from math import gcd
@@ -66,6 +67,7 @@ def parse_reward_policy(source):
     if len(clue) != 1:
         raise ValueError("Missing independent clue access")
     return {
+        "kind": "forgotten_four",
         "unique": {"weight": int(unique[0][0]), "out_of": int(unique[0][1])},
         "secondary": stages,
         "clue": {"weight": int(clue[0][0]), "out_of": int(clue[0][1])},
@@ -218,3 +220,278 @@ def build_clue_group(policy, rows, entry_json):
         "entries": [entry_json(row, out_of=row.out_of) for row in clues],
     }
     return [group], [row for row in rows if row not in clues]
+
+
+# ---------------------------------------------------------------------------
+# A unique table, then single uniques in order (Yama)
+# ---------------------------------------------------------------------------
+
+_LINK = r"\[\[([^\]|#]+)(?:\|[^\]]+)?\]\]"
+
+
+def _decimal_fraction(text):
+    """An exact Fraction of "7.5" or "95.11", as the Wiki writes it."""
+    return Fraction(Decimal(text.replace(",", "")))
+
+
+def _row_rate(row):
+    """A row's published rate as (numerator, denominator) Fractions: "7.5/95.11" is 7.5 over 95.11."""
+    match = re.fullmatch(r"([\d,]*\.?\d+)/([\d,]*\.?\d+)", row.rarity_raw or "")
+    if not match or row.assumed_rarity:
+        raise ValueError("Unsupported source reward rate: " + row.name)
+    numerator, denominator = _decimal_fraction(match.group(1)), _decimal_fraction(
+        match.group(2)
+    )
+    if not 0 < numerator <= denominator:
+        raise ValueError("Invalid source reward rate: " + row.name)
+    return numerator, denominator
+
+
+def parse_unique_chain_policy(source):
+    """A boss page that states its loot as an order, as Yama's does:
+
+    * Roll a/b for the unique drop table; on a hit, roll c/d for one group of items and e/f for another.
+    * If unsuccessful, roll g/h for [[an item]] (once per further single unique, in order).
+    * If unsuccessful, the standard table is rolled.
+
+    and says its supplies are one bundle of an item from each of several "Either [[x]] or [[y]]" lines. Returns None for
+    any page without the order; a page that starts it but cannot be read whole raises, so no partial chain is exported.
+    """
+    lowered = source.lower()
+    if (
+        "for the unique drop table" not in lowered
+        or "the standard table is rolled" not in lowered
+    ):
+        return None
+    unique = re.findall(
+        r"^\* (?:Otherwise, )?roll (\d+)/(\d+) for the unique drop table",
+        source,
+        re.M | re.I,
+    )
+    if len(unique) != 1:
+        raise ValueError("Unsupported source unique drop table access")
+    split = re.findall(
+        r"^\*\* If successful, roll (\d+)/(\d+) for [^\n]*?"
+        + _LINK
+        + r"[^\n]* and (\d+)/(\d+) for [^\n]*?"
+        + _LINK,
+        source,
+        re.M | re.I,
+    )
+    if len(split) != 1:
+        raise ValueError("Unsupported source unique table split")
+    singles = re.findall(
+        r"^\* If unsuccessful, roll (\d+)/(\d+) for (?:(\d+) )?(?:the |an? )?" + _LINK,
+        source,
+        re.M | re.I,
+    )
+    if not singles:
+        raise ValueError("Missing source single unique stages")
+    bundle = re.search(
+        r"chance of getting a supply drop\. It will include:\s*\n((?:\* Either [^\n]*\n?)+)",
+        source,
+        re.I,
+    )
+    if not bundle:
+        raise ValueError("Source does not establish one supply bundle")
+    pairs = []
+    for line in bundle.group(1).strip().splitlines():
+        names = re.findall(_LINK, line)
+        if len(names) != 2:
+            raise ValueError("Unsupported source supply alternatives")
+        pairs.append(names)
+    first, second = split[0][2], split[0][5]
+    return {
+        "kind": "unique_chain",
+        "unique": {"weight": int(unique[0][0]), "out_of": int(unique[0][1])},
+        "split": [
+            {"weight": int(split[0][0]), "out_of": int(split[0][1]), "name": first},
+            {"weight": int(split[0][3]), "out_of": int(split[0][4]), "name": second},
+        ],
+        "singles": [
+            {"weight": int(weight), "out_of": int(out_of), "name": name}
+            for weight, out_of, _, name in singles
+        ],
+        "supplies": pairs,
+    }
+
+
+def build_unique_chain(policy, rows, entry_json, bonus_json):
+    """Move the source's ordered uniques and supply bundles out of the main rows, with every rate checked.
+
+    The page publishes effective per-kill rates for the uniques (1/12.1 for the second stage, since the first misses
+    most of the time) and per-item rates over the standard table's own denominator (95.11), whose supply rows are
+    half the bundle's each. Both are checked against the stated order before anything is exported: a published rate that
+    the order does not give raises, rather than export a chain the page does not describe.
+    """
+    unique_rows = [row for row in rows if row.subsection == "Unique"]
+    supply_rows = [row for row in rows if row.subsection == "Supplies"]
+    # A contract's own rows (Yami at 1/100 for the contract fights) have a table of their own: left as they are.
+    contract = [row for row in rows if row.subsection == "Contract"]
+    others = [
+        row for row in rows if row.subsection not in ("Unique", "Supplies", "Contract")
+    ]
+    access = Fraction(policy["unique"]["weight"], policy["unique"]["out_of"])
+    # Stage one: the unique table's rows, whose published rate is the access times their share.
+    table_rows, rates = [], {}
+    for row in unique_rows:
+        numerator, denominator = _row_rate(row)
+        rates[id(row)] = numerator / denominator
+        if rates[id(row)] <= access:
+            table_rows.append(row)
+    shares = [rates[id(row)] / access for row in table_rows]
+    if not table_rows or sum(shares, Fraction(0)) != 1:
+        raise ValueError(
+            "Published unique table rates disagree with the source's access"
+        )
+    split = {
+        part["name"].casefold(): Fraction(part["weight"], part["out_of"])
+        for part in policy["split"]
+    }
+    horn = [row for row in table_rows if row.name.casefold() in split]
+    if (
+        len(horn) != 1
+        or shares[table_rows.index(horn[0])] != split[horn[0].name.casefold()]
+    ):
+        raise ValueError(
+            "Published unique table rates disagree with the source's split"
+        )
+    group = [row for row in table_rows if row is not horn[0]]
+    if sum((rates[id(row)] / access for row in group), Fraction(0)) != sum(
+        (value for name, value in split.items() if name != horn[0].name.casefold()),
+        Fraction(0),
+    ):
+        raise ValueError(
+            "Published unique table rates disagree with the source's split"
+        )
+    # The later stages: each single unique's effective rate is what the earlier stages leave, times its own.
+    miss = 1 - access
+    stages_rows = []
+    remaining = [row for row in unique_rows if row not in table_rows]
+    if len(remaining) != len(policy["singles"]):
+        raise ValueError("Source single uniques disagree with the published rows")
+    for single, row in zip(policy["singles"], remaining):
+        if row.name.casefold() != single["name"].casefold():
+            raise ValueError(
+                "Source single unique order disagrees with the rows: " + row.name
+            )
+        chance = Fraction(single["weight"], single["out_of"])
+        effective = miss * chance
+        published = rates[id(row)]
+        # The page rounds to a few figures (1/12.1, 1/33, 1/17.07).
+        if abs(float(published / effective) - 1) > 0.005:
+            raise ValueError(
+                "Published rate of %s disagrees with the source's order" % row.name
+            )
+        miss *= 1 - chance
+        stages_rows.append((single, row))
+    stages = [
+        {
+            "key": "tradeable_uniques",
+            **policy["unique"],
+            "main_max_roll": 0,
+            "entries": [],
+        }
+    ]
+    denominator = reduce(
+        lambda a, b: a * b // gcd(a, b), [share.denominator for share in shares], 1
+    )
+    stages[0]["main_max_roll"] = denominator
+    for row, share in zip(table_rows, shares):
+        stages[0]["entries"].append(
+            entry_json(
+                replace(
+                    row,
+                    weight=share.numerator * (denominator // share.denominator),
+                    out_of=denominator,
+                    published_rarity=row.rarity_raw,
+                ),
+                out_of=denominator,
+            )
+        )
+    for single, row in stages_rows:
+        stages.append(
+            {
+                "key": re.sub(r"[^a-z0-9]+", "_", single["name"].casefold()).strip("_"),
+                "weight": single["weight"],
+                "out_of": single["out_of"],
+                "main_max_roll": 1,
+                "entries": [
+                    entry_json(
+                        replace(
+                            row, weight=1, out_of=1, published_rarity=row.rarity_raw
+                        ),
+                        out_of=1,
+                    )
+                ],
+            }
+        )
+    # The standard table's rows: every one over the same denominator, whose weights are the numerators; the supply
+    # rows become the bundles. Each pair's items are in half the bundles, so each row is half the bundle's rate.
+    denominators = {_row_rate(row)[1] for row in others + supply_rows}
+    if len(denominators) != 1:
+        raise ValueError("The standard table's rows do not share one denominator")
+    pool_denominator = denominators.pop()
+    by_name = {row.name.casefold(): row for row in supply_rows}
+    pairs = [
+        [by_name.get(name.casefold()) for name in pair] for pair in policy["supplies"]
+    ]
+    if any(row is None for pair in pairs for row in pair) or len(
+        supply_rows
+    ) != 2 * len(pairs):
+        raise ValueError("Source supply alternatives disagree with the published rows")
+    halves = {_row_rate(row)[0] for pair in pairs for row in pair}
+    if len(halves) != 1:
+        raise ValueError("Supply rows do not share one rate")
+    bundle_weight = halves.pop() * 2
+    bundles = reduce(
+        lambda all_, pair: [chosen + [row] for chosen in all_ for row in pair],
+        pairs,
+        [[]],
+    )
+    each = bundle_weight / len(bundles)
+    pool = sum((_row_rate(row)[0] for row in others), Fraction(0)) + bundle_weight
+    # The pool the chain leaves is the page's table over the chance that no stage hit.
+    if abs(float(pool / pool_denominator / miss) - 1) > 0.001:
+        raise ValueError(
+            "The standard table's rows disagree with what the source's chain leaves"
+        )
+    scale = reduce(
+        lambda a, b: a * b // gcd(a, b),
+        [each.denominator] + [_row_rate(row)[0].denominator for row in others],
+        1,
+    )
+    total = int(pool * scale)
+    main = []
+    for row in others:
+        weight = _row_rate(row)[0] * scale
+        main.append(
+            replace(row, weight=int(weight), out_of=total, roll_denominator=total)
+        )
+    for chosen in bundles:
+        lead, *bonus = chosen
+        shown = "%s/%s" % (_plain(each), _plain(pool_denominator))
+        main.append(
+            replace(
+                lead,
+                weight=int(each * scale),
+                out_of=total,
+                roll_denominator=total,
+                rarity_raw=shown,
+                bonus_drops=list(bonus),
+            )
+        )
+    return {
+        "type": "ordered_exclusive",
+        "state_domain": "yama",
+        "stages": stages,
+    }, main + contract
+
+
+def _plain(value):
+    """A Fraction of a decimal as the Wiki would write it (15/8 -> "1.875")."""
+    return (
+        format(Decimal(value.numerator) / Decimal(value.denominator), "f")
+        .rstrip("0")
+        .rstrip(".")
+    )
