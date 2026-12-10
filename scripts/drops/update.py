@@ -302,6 +302,7 @@ def generate(
             for name in (
                 *included_tables.template_titles(text or ""),
                 *included_tables.exclusive_tertiary_titles(text or ""),
+                *included_tables.section_titles(text or ""),
             )
         },
         refresh=refresh_unique,
