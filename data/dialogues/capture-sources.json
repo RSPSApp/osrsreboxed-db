@@ -9791,5 +9791,20 @@
         "text": "* '''Restless ghost:''' Hurrah! Now I can stop being a ghost! You just need to put it in my coffin there, and I will be free!"
       }
     ]
+  },
+  "The General's Shadow": {
+    "revision": 15404138,
+    "reason": "The Shantay Pass scout's last line as the revision 226 recording plays it: 'One scout headed for a jungle', not 'the jungle'. The Wiki's own wording is kept everywhere else.",
+    "sources": [
+      "RSProx recording 1694 (revision 226, normal world): the scout at the Shantay Pass, tick 5467",
+      "Transcript:The General's Shadow revision 15404138 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 280,
+        "sha256": "fd84fcadc7f049b78d36492dae3730951c72bdd979f949b45e1ed862f0cd0a09",
+        "text": "* '''Scout:''' Hmm, I left one of them near a haunted wood - the trees kept trying to hit us. One scout headed for a jungle and the other for the gnomes."
+      }
+    ]
   }
 }
