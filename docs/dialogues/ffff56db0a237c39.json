@@ -258,7 +258,7 @@
               {
                 "type": "line",
                 "speaker": "Koftik",
-                "text": "Okay traveller, I'll catch up with you by the bridge.",
+                "text": "Very well adventurer. Head on in when you're ready. You'll soon come to a bridge, I will catch up with you there.",
                 "speaker_ids": [
                   3413,
                   8976
@@ -351,8 +351,8 @@
     "the-underground-pass-entering-the-cave-entrance": [
       {
         "type": "message",
-        "text": "You cautiously enter the cave...",
-        "id": "VnOLkq"
+        "text": "You cautiously enter the Underground Pass...",
+        "id": "Fqokbn"
       },
       {
         "type": "action",
@@ -3639,6 +3639,21 @@
           },
           {
             "type": "condition",
+            "text": "With the doll:",
+            "steps": [
+              {
+                "type": "message",
+                "text": "You search the remains of the tomb and find the ashes of Iban's corpse. You smear them over the doll.",
+                "id": "EQEKyC"
+              },
+              {
+                "type": "end"
+              }
+            ],
+            "id": "Td624O"
+          },
+          {
+            "type": "condition",
             "text": "Without open inventory space:",
             "steps": [
               {
@@ -3788,6 +3803,21 @@
             "id": "5zJ9yh"
           },
           {
+            "type": "condition",
+            "text": "With the doll:",
+            "steps": [
+              {
+                "type": "message",
+                "text": "The chest opens and inside you find a strange dark liquid. You pour it over the doll.",
+                "id": "qZxqD_"
+              },
+              {
+                "type": "end"
+              }
+            ],
+            "id": "T3_vks"
+          },
+          {
             "type": "message",
             "text": "The chest opens and inside you find a strange dark liquid.",
             "id": "CTTjHR"
@@ -3867,6 +3897,26 @@
       }
     ],
     "the-underground-pass-searching-the-cage-with-the-dove": [
+      {
+        "type": "condition",
+        "text": "With the doll while wearing the gauntlets:",
+        "steps": [
+          {
+            "type": "message",
+            "text": "You search the cage and find Iban's dove. You smear the remains over the doll.",
+            "id": "Hv5o7l"
+          },
+          {
+            "type": "message",
+            "text": "The soulless being bites into your arm but Klank's gauntlets protect you.",
+            "id": "PgjR7D"
+          },
+          {
+            "type": "end"
+          }
+        ],
+        "id": "SUmfDE"
+      },
       {
         "type": "condition",
         "text": "With a full inventory:",

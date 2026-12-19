@@ -7239,12 +7239,23 @@
   },
   "Underground Pass": {
     "revision": 15314876,
-    "reason": "Underground Pass as the user's revision 243 capture plays it: Koftik at the bridge answers a second talk with his repeat lines instead of handing out cloth again; Niloof hears the player out, then hands over a meat pizza and a meat pie and says goodbye; Kamen's offer after the free food is worded as live sends it; and Koftik leading the player out ends on his box, with no further 'You leave' box. The Wiki's own wording is kept everywhere else.",
+    "reason": "Underground Pass as the user's revision 243 capture plays it: Koftik at the bridge answers a second talk with his repeat lines instead of handing out cloth again; Niloof hears the player out, then hands over a meat pizza and a meat pie and says goodbye; Kamen's offer after the free food is worded as live sends it; and Koftik leading the player out ends on his box, with no further 'You leave' box. Recording 923505 adds Koftik's answer to 'I'll take my chances.', the cave-entry box naming the Underground Pass, and the doll taking Iban's ashes, shadow and dove as they are found when the player carries it. The Wiki's own wording is kept everywhere else.",
     "sources": [
       "RSProx capture Underground Pass.bin (revision 243.1, SHA-256 07af8d160f64cc3e31ec6b1553aee9fe02998fe46ef180630cb9209a16e1e509, a whole run of the quest, upass 0 -> 11): Koftik at the bridge again at ticks 543-553, Niloof at ticks 4061-4116, Kamen at ticks 5174-5227, Koftik leading the player out at ticks 5784-5838",
+      "RSProx recording 923505 (revision 243, normal world, a run of the quest): Koftik's 'Very well adventurer...' at tick 619, 'You cautiously enter the Underground Pass...' at ticks 627-632, the shadow poured over the doll at tick 2975, the ashes smeared over it at tick 3179 and the dove at tick 3473",
       "Transcript:Underground Pass revision 15314876 as cached; all other lines are parsed unchanged. Niloof's no-room condition has no recorded or Wiki line, so it ends without the food"
     ],
     "lines": [
+      {
+        "line": 51,
+        "sha256": "ab8d6bdef688d12734ce5630921190b91e9792d7920445263f7aea967dd884fd",
+        "text": "** '''Koftik:''' Very well adventurer. Head on in when you're ready. You'll soon come to a bridge, I will catch up with you there."
+      },
+      {
+        "line": 70,
+        "sha256": "96736fed246779ee50e5f648f80b53743885c65ae798c74fd80e1df462787d9b",
+        "text": "* {{mes|You cautiously enter the Underground Pass...}}"
+      },
       {
         "line": 155,
         "sha256": "a4ee93fc7358be1d0405d2104155a880e5a992fa56012521d35ca910b1d16760",
@@ -7289,6 +7300,34 @@
         "line": 610,
         "sha256": "e484e5c528aae285f4b631c64da3d08357bbdcfcc9e59fedb4036f1ed0f3532f",
         "text": "** '''Kamen:''' Ha ha! I warned you that it's strong stuff. A good meal may sober you up a bit. I could part with some food for a few coins."
+      },
+      {
+        "line": 822,
+        "sha256": "0405d39952a154df742ecdbfbe6ed71426eec0e5a221dfdfc09fa307717a6375",
+        "insert_before": [
+          "** {{tcond|With the doll:}}",
+          "*** {{tbox|pic=Iban's ashes detail.png|You search the remains of the tomb and find the ashes of Iban's corpse. You smear them over the doll.}}",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 856,
+        "sha256": "c4940550e1b75c1be14aee27ca74608d8f43680d8dd21e46a5c1d9cf0e9bee6e",
+        "insert_before": [
+          "** {{tcond|With the doll:}}",
+          "*** {{tbox|pic=Iban's shadow detail.png|The chest opens and inside you find a strange dark liquid. You pour it over the doll.}}",
+          "*** {{tact|end}}"
+        ]
+      },
+      {
+        "line": 876,
+        "sha256": "2ef2308a8c56664b9411771100b1128cbb5e98ea7950eb0754e82367eff13eeb",
+        "insert_before": [
+          "* {{tcond|With the doll while wearing the gauntlets:}}",
+          "** {{mes|You search the cage and find Iban's dove. You smear the remains over the doll.}}",
+          "** {{mes|The soulless being bites into your arm but Klank's gauntlets protect you.}}",
+          "** {{tact|end}}"
+        ]
       },
       {
         "line": 1022,

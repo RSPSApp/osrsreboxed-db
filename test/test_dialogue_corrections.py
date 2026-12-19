@@ -3407,6 +3407,50 @@ def test_underground_pass_follows_the_revision_243_capture():
         "But it feels like part of you has been left behind..."
     )
     assert "You leave the Underground Pass..." not in koftik
+    # Recording 923505 (revision 243, normal world): Koftik's answer to "I'll take my chances."
+    # at tick 619 and the cave-entry box at ticks 627-632.
+    outside = words(variants["the-underground-pass-talking-to-koftik-or-attempting-to-enter-the-pass"])
+    taking = outside.index("I'll take my chances.")
+    assert outside[taking + 1] == (
+        "Very well adventurer. Head on in when you're ready. "
+        "You'll soon come to a bridge, I will catch up with you there."
+    )
+    assert "Okay traveller, I'll catch up with you by the bridge." not in outside
+    assert words(variants["the-underground-pass-entering-the-cave-entrance"])[0] == (
+        "You cautiously enter the Underground Pass..."
+    )
+
+    # Carrying the doll, each element goes straight onto it (923505 ticks 3179, 2975, 3473).
+    def condition(steps, text):
+        for step in steps:
+            if isinstance(step, dict):
+                if step.get("type") == "condition" and step.get("text") == text:
+                    return step
+                found = condition(step.get("steps") or [], text)
+                if found:
+                    return found
+        return None
+
+    for variant, text, lines in (
+        ("the-underground-pass-iban-s-tomb", "With the doll:", [
+            "You search the remains of the tomb and find the ashes of Iban's corpse. You smear them over the doll.",
+        ]),
+        ("the-underground-pass-opening-iban-s-shadow-chest", "With the doll:", [
+            "The chest opens and inside you find a strange dark liquid. You pour it over the doll.",
+        ]),
+        ("the-underground-pass-searching-the-cage-with-the-dove", "With the doll while wearing the gauntlets:", [
+            "You search the cage and find Iban's dove. You smear the remains over the doll.",
+            "The soulless being bites into your arm but Klank's gauntlets protect you.",
+        ]),
+    ):
+        branch = condition(variants[variant], text)
+        assert branch is not None, variant
+        assert words(branch["steps"]) == lines
+        assert branch["steps"][-1] == {"type": "end"}
+    # Without the doll the Wiki's find-only boxes stay.
+    assert "The chest opens and inside you find a strange dark liquid." in words(
+        variants["the-underground-pass-opening-iban-s-shadow-chest"]
+    )
 
 
 def test_shield_of_arrav_follows_the_revision_243_captures():
