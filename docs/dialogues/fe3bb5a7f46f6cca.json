@@ -440,7 +440,7 @@
       {
         "type": "line",
         "speaker": "Undor",
-        "text": "Well hello there [laddie/lassie].",
+        "text": "Well hello there, [laddie/lassie].",
         "speaker_ids": [
           8544,
           8545
@@ -712,7 +712,7 @@
       {
         "type": "line",
         "speaker": "Undor",
-        "text": "Hello there [laddie/lassie].",
+        "text": "Hello there, [laddie/lassie].",
         "speaker_ids": [
           8544,
           8545
@@ -799,7 +799,7 @@
               {
                 "type": "line",
                 "speaker": "Undor",
-                "text": "Have you got Dinh's Hammer yet [laddie/lassie]?",
+                "text": "Have you got Dinh's Hammer yet, [laddie/lassie]?",
                 "speaker_ids": [
                   8544,
                   8545
@@ -1007,7 +1007,7 @@
       {
         "type": "line",
         "speaker": "Undor",
-        "text": "Hello there [laddie/lassie].",
+        "text": "Hello there, [laddie/lassie].",
         "speaker_ids": [
           8544,
           8545
@@ -1094,7 +1094,7 @@
               {
                 "type": "line",
                 "speaker": "Undor",
-                "text": "Have you got Dinh's Hammer yet [laddie/lassie]?",
+                "text": "Have you got Dinh's Hammer yet, [laddie/lassie]?",
                 "speaker_ids": [
                   8544,
                   8545
@@ -1202,7 +1202,7 @@
       {
         "type": "line",
         "speaker": "Undor",
-        "text": "Hello there [laddie/lassie].",
+        "text": "Hello there, [laddie/lassie].",
         "speaker_ids": [
           8544,
           8545

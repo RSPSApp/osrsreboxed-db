@@ -2409,9 +2409,18 @@ def test_the_forsaken_tower_follows_the_revision_242_captures():
                  "Repair the damage of course, [laddie/lassie]. Now I should be able to fix the issue no problem."):
         assert line in text
     assert "So the doors aren't failing?" not in text
-    # His later greetings, which no capture plays, keep the Wiki's wording.
-    again = variants["the-quest-for-the-hammer-talking-to-undor-after-talking-to-ignisia-talking-to-undor-again"]
-    assert again[0]["text"] == "Hello there [laddie/lassie]."
+    # His other greetings and the hammer question as revision 243 recordings 922981 and 923305
+    # play them, with the comma before the blank.
+    before = variants["the-quest-for-the-hammer-talking-to-undor-before-talking-to-ignisia"]
+    assert "Well hello there, [laddie/lassie]." in json.dumps(before)
+    for name in (
+        "the-quest-for-the-hammer-talking-to-undor-after-talking-to-ignisia-talking-to-undor-again",
+        "finishing-up-returning-to-undor",
+    ):
+        assert variants[name][0]["text"] == "Hello there, [laddie/lassie]."
+        assert "Have you got Dinh's Hammer yet, [laddie/lassie]?" in json.dumps(variants[name])
+    record = json.dumps(variants)
+    assert "Hello there [laddie" not in record and "Hammer yet [laddie" not in record
 
 
 def test_creature_of_fenkenstrain_follows_the_revision_243_capture():

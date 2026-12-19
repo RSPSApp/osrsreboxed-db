@@ -6155,13 +6155,19 @@
   },
   "The Forsaken Tower": {
     "revision": 14761144,
-    "reason": "Undor's briefing as the revision 242 captures play it: 'Hello there, laddie.', 'Have you now, laddie?', 'You're right with that one, laddie.' and 'Repair the damage of course, laddie.' with the comma the Wiki leaves out before the blank, and the player's 'So the Doors aren't failing?' with the capital the rest of the page gives the Doors. The Wiki's own wording is kept everywhere else, including Undor's later greetings, which no capture plays.",
+    "reason": "Undor as the captures play him: 'Well hello there, laddie.', 'Hello there, laddie.', 'Have you now, laddie?', 'You're right with that one, laddie.', 'Repair the damage of course, laddie.' and 'Have you got Dinh's Hammer yet, laddie?' with the comma the Wiki leaves out before the blank, and the player's 'So the Doors aren't failing?' with the capital the rest of the page gives the Doors. His later greeting and hammer question take the comma in every section that repeats the captured line word for word. The Wiki's own wording is kept everywhere else.",
     "sources": [
       "RSProx capture local 1002135 (revision 242, a whole run of the quest: Undor's briefing at ticks 26980-27280)",
       "RSProx capture local 1002193 (revision 242, the same route: the briefing at ticks 520-760)",
+      "RSProx recordings 922981 and 923305 (revision 243, normal worlds, runs of the quest): 'Well hello there, laddie.' before Ignisia, 'Hello there, laddie.' after her, and on returning with the hammer 'Hello there, laddie.' and 'Have you got Dinh's Hammer yet, laddie?'",
       "Transcript:The Forsaken Tower revision 14761144 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
+      {
+        "line": 69,
+        "sha256": "7d90a435794224c12d2a5d6ed7ff513e70926919ea00949720e4ef075053065c",
+        "text": "* '''Undor:''' Well hello there, [laddie/lassie]."
+      },
       {
         "line": 75,
         "sha256": "114fb53371df41b5c86b2e7312090175956fe45c9b21e61475bbd43232ba603f",
@@ -6186,6 +6192,31 @@
         "line": 93,
         "sha256": "562f2c8c2d12c6a7ac5ba90ab38228e895f57ad590dfbcf2303b2528294855d4",
         "text": "** '''Undor:''' Repair the damage of course, [laddie/lassie]. Now I should be able to fix the issue no problem. The only thing I'm missing is the right tools. That's where you come in."
+      },
+      {
+        "line": 109,
+        "sha256": "dfe1ce81f7ce9d8929ac693ef44c606816d0a293279fb000e4cb85ef4135967e",
+        "text": "* '''Undor:''' Hello there, [laddie/lassie]."
+      },
+      {
+        "line": 115,
+        "sha256": "7f26bfe576ded0626345265e8a385c1687ed842120ed64296dcae850c05465a0",
+        "text": "** '''Undor:''' Have you got Dinh's Hammer yet, [laddie/lassie]?"
+      },
+      {
+        "line": 182,
+        "sha256": "dfe1ce81f7ce9d8929ac693ef44c606816d0a293279fb000e4cb85ef4135967e",
+        "text": "* '''Undor:''' Hello there, [laddie/lassie]."
+      },
+      {
+        "line": 188,
+        "sha256": "7f26bfe576ded0626345265e8a385c1687ed842120ed64296dcae850c05465a0",
+        "text": "** '''Undor:''' Have you got Dinh's Hammer yet, [laddie/lassie]?"
+      },
+      {
+        "line": 207,
+        "sha256": "dfe1ce81f7ce9d8929ac693ef44c606816d0a293279fb000e4cb85ef4135967e",
+        "text": "* '''Undor:''' Hello there, [laddie/lassie]."
       }
     ]
   },
