@@ -173,3 +173,36 @@ def test_the_genie_is_asked_about_the_dark_out_loud():
     for jump in asked:
         branch = page["branches"][jump["steps"][0]["branch"]]
         assert branch[0] == {"player": "Why are you sitting here in the dark?"}
+
+
+def test_the_genie_is_asked_about_the_dark_aloud_from_his_wish_menu_too():
+    """Local 1003240 tick 2959: the player says the line whichever menu it is picked from."""
+    for name in ("Spirits of the Elid", "Genie (Spirits of the Elid)"):
+        page = record(name)
+        asked = 0
+        for node in nodes([page["variants"], page["branches"]]):
+            for option in node.get("options", []):
+                if not option["text"].startswith("Why are you sitting here in the dark"):
+                    continue
+                step = option["steps"][0]
+                while step.get("type") in ("jump", "call"):
+                    step = (
+                        page["branches"][step["branch"]][0]
+                        if step["type"] == "call"
+                        else step["steps"][0]
+                    )
+                assert step["player"] == "Why are you sitting here in the dark?"
+                asked += 1
+        assert asked >= 2, name
+
+
+def test_the_getting_in_option_has_no_full_stop():
+    """Local 1003240 tick 2527."""
+    page = record("Spirits of the Elid")
+    texts = {
+        option["text"]
+        for node in nodes([page["variants"], page["branches"]])
+        for option in node.get("options", [])
+        if "so easy getting in" in option["text"]
+    }
+    assert texts == {"Yes, it wasn't so easy getting in here"}

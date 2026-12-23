@@ -10302,7 +10302,7 @@
   },
   "Spirits of the Elid": {
     "revision": 15435908,
-    "reason": "Awusah and Ghaslor greet every recorded player without 'sir' or 'young man', and the thieving channel's line has one 'your'. The genie's statue topic opens its own two-option menu. A topic that comes back to its menu leaves the topic out: recorded for the mayor's water question, the spirits' first and sentences menus, the genie's deal menu and his wish menu; the jumps after 'Who are you calling little?' and 'Very pleasant' are not recorded and follow them.",
+    "reason": "Awusah and Ghaslor greet every recorded player without 'sir' or 'young man', and the thieving channel's line has one 'your'. The genie's statue topic opens its own two-option menu. A topic that comes back to its menu leaves the topic out: recorded for the mayor's water question, the spirits' first and sentences menus, the genie's deal menu and his wish menu; the jumps after 'Who are you calling little?' and 'Very pleasant' are not recorded and follow them. The spirits' option about getting in has no full stop (tick 2527).",
     "sources": [
       "RSProx capture SpiritsOfTheElid.bin (revision 243, SHA-256 196d047fe7fc265bcc6dfa3045e8c0bfe07b36208de6d8e7f1e1a515e98201e5) (the whole quest): ticks 892, 2721 (Awusah), 1278, 2780 (Ghaslor), 2050 (the channel), 2515-2560 (the spirits' menus) and 2933-3047 (the genie's menus)",
       "rsprox recording 1788 (revision 227) and local recordings 1002914, 1003038, 1003108 and 1003191 (revision 243) send the same neutral greetings",
@@ -10340,6 +10340,11 @@
         "text": "*** {{tact|without}}"
       },
       {
+        "line": 280,
+        "sha256": "7ce5b95ea7a674d543fd2d50196349804c4afcf4dcfba63c5fc8ab67a6d1d6d5",
+        "text": "* {{topt|Yes, it wasn't so easy getting in here}}"
+      },
+      {
         "line": 284,
         "sha256": "fe982b5f09d618df8218168ece8294b8221148d7acb6051685f27e23ec412683",
         "text": "** {{tact|without}}"
@@ -10348,6 +10353,11 @@
         "line": 301,
         "sha256": "2043a4d7de258dc23ac81aff77739efc1eae0200f833beb283c6a3fa2a22b7b5",
         "text": "*** {{tact|without}}"
+      },
+      {
+        "line": 339,
+        "sha256": "62ae3e4df98218743d4cd7beec276f300b2d8e924580a412468cd54d09ab9e6c",
+        "text": "** {{topt|Yes, it wasn't so easy getting in here}}"
       },
       {
         "line": 373,

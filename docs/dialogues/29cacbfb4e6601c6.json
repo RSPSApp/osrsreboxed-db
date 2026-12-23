@@ -1290,7 +1290,7 @@
             ]
           },
           {
-            "text": "Yes, it wasn't so easy getting in here.",
+            "text": "Yes, it wasn't so easy getting in here",
             "steps": [
               {
                 "player": "Yes, it wasn't so easy getting in here. Why have you made it so tough? You must really not like guests."
@@ -1314,7 +1314,7 @@
               {
                 "type": "jump",
                 "reference": "without",
-                "id": "6OQSZI"
+                "id": "gEJV5u"
               }
             ]
           },
@@ -1679,15 +1679,15 @@
                     ]
                   },
                   {
-                    "text": "Yes, it wasn't so easy getting in here.",
+                    "text": "Yes, it wasn't so easy getting in here",
                     "steps": [
                       {
                         "type": "jump",
-                        "id": "Wl86kS",
+                        "id": "zC_qqo",
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-5783daf4ec658302"
+                            "branch": "jump-1a76c1d40be6d07f"
                           }
                         ]
                       }
@@ -3563,7 +3563,7 @@
         ]
       }
     ],
-    "jump-5783daf4ec658302": [
+    "jump-1a76c1d40be6d07f": [
       {
         "player": "Yes, it wasn't so easy getting in here. Why have you made it so tough? You must really not like guests."
       },
@@ -3586,7 +3586,7 @@
       {
         "type": "jump",
         "reference": "without",
-        "id": "6OQSZI"
+        "id": "gEJV5u"
       }
     ],
     "jump-18632c328006e08f": [

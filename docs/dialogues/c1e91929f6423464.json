@@ -54,7 +54,7 @@
                         "steps": [
                           {
                             "type": "call",
-                            "branch": "jump-2891ef883a7587ea"
+                            "branch": "jump-d0d837c7e8366efe"
                           }
                         ]
                       }
@@ -529,7 +529,10 @@
     ]
   },
   "branches": {
-    "jump-2891ef883a7587ea": [
+    "jump-d0d837c7e8366efe": [
+      {
+        "player": "Why are you sitting here in the dark?"
+      },
       {
         "npc": "Two reasons really. Firstly, I can see in the dark, so light or dark makes little difference to me."
       },
@@ -632,7 +635,7 @@
                 "steps": [
                   {
                     "type": "call",
-                    "branch": "jump-2891ef883a7587ea"
+                    "branch": "jump-d0d837c7e8366efe"
                   }
                 ]
               }
@@ -709,68 +712,6 @@
       },
       {
         "type": "end"
-      }
-    ],
-    "jump-d0d837c7e8366efe": [
-      {
-        "player": "Why are you sitting here in the dark?"
-      },
-      {
-        "npc": "Two reasons really. Firstly, I can see in the dark, so light or dark makes little difference to me."
-      },
-      {
-        "npc": "Lastly, I gather it's normal for powerful terrifying creatures to lurk around in dark caves, so I found this one to lurk in myself, nice isn't it?"
-      },
-      {
-        "type": "choice",
-        "options": [
-          {
-            "text": "Very pleasant, the snakes are a nice touch.",
-            "steps": [
-              {
-                "player": "Very pleasant, the snakes are a nice touch."
-              },
-              {
-                "npc": "Why do I get the sense that I'm not being taken seriously here? Please try to remember I am very dangerous and not to be trifled with."
-              },
-              {
-                "type": "jump",
-                "reference": "other",
-                "id": "LQFCYo"
-              }
-            ]
-          },
-          {
-            "text": "You're a genie, grant me a wish.",
-            "steps": [
-              {
-                "type": "jump",
-                "id": "h3Wwsd",
-                "steps": [
-                  {
-                    "type": "call",
-                    "branch": "jump-77d57022293174ce"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Well I must be off now.",
-            "steps": [
-              {
-                "type": "jump",
-                "id": "w5N9lx",
-                "steps": [
-                  {
-                    "type": "call",
-                    "branch": "jump-c0d2bb072abf566f"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
       }
     ],
     "jump-cab0998b62906592": [

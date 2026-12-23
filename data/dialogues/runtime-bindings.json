@@ -1121,9 +1121,9 @@
         "expected": "above",
         "at": "Transcript:Spirits of the Elid#the-waterfall-talking-to-the-spirits-of-the-elid/node:15ce689c8d0a7d52"
       },
-      "Transcript:Spirits of the Elid#the-waterfall-talking-to-the-spirits-of-the-elid/node:22b712cbfc31fb54": {
+      "Transcript:Spirits of the Elid#the-waterfall-talking-to-the-spirits-of-the-elid/node:65f7863a01566462": {
         "expected": "above",
-        "at": "Transcript:Spirits of the Elid#the-waterfall-talking-to-the-spirits-of-the-elid/node:a461752245eca591"
+        "at": "Transcript:Spirits of the Elid#the-waterfall-talking-to-the-spirits-of-the-elid/node:96c7581f0ce63ad0"
       },
       "Transcript:Spirits of the Elid#the-waterfall-talking-to-the-spirits-of-the-elid/node:7eab0e4d8fe1bd65": {
         "expected": "above",
@@ -1136,6 +1136,14 @@
       "Transcript:Spirits of the Elid#the-crevice-talking-to-the-genie/node:f6a1f273379a5eac": {
         "expected": "below",
         "at": "Transcript:Spirits of the Elid#the-crevice-talking-to-the-genie/node:92f275d745683708"
+      }
+    }
+  },
+  "Genie (Spirits of the Elid)": {
+    "navigation": {
+      "Transcript:Genie (Spirits of the Elid)#standard-dialogue/node:686f61217901f7ba": {
+        "expected": "below",
+        "at": "Transcript:Genie (Spirits of the Elid)#standard-dialogue/node:6988061509b909fd"
       }
     }
   }

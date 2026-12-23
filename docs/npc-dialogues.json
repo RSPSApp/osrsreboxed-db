@@ -701726,7 +701726,7 @@
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-2891ef883a7587ea"
+                              "branch": "jump-d0d837c7e8366efe"
                             }
                           ]
                         }
@@ -702201,7 +702201,10 @@
       ]
     },
     "branches": {
-      "jump-2891ef883a7587ea": [
+      "jump-d0d837c7e8366efe": [
+        {
+          "player": "Why are you sitting here in the dark?"
+        },
         {
           "npc": "Two reasons really. Firstly, I can see in the dark, so light or dark makes little difference to me."
         },
@@ -702304,7 +702307,7 @@
                   "steps": [
                     {
                       "type": "call",
-                      "branch": "jump-2891ef883a7587ea"
+                      "branch": "jump-d0d837c7e8366efe"
                     }
                   ]
                 }
@@ -702381,68 +702384,6 @@
         },
         {
           "type": "end"
-        }
-      ],
-      "jump-d0d837c7e8366efe": [
-        {
-          "player": "Why are you sitting here in the dark?"
-        },
-        {
-          "npc": "Two reasons really. Firstly, I can see in the dark, so light or dark makes little difference to me."
-        },
-        {
-          "npc": "Lastly, I gather it's normal for powerful terrifying creatures to lurk around in dark caves, so I found this one to lurk in myself, nice isn't it?"
-        },
-        {
-          "type": "choice",
-          "options": [
-            {
-              "text": "Very pleasant, the snakes are a nice touch.",
-              "steps": [
-                {
-                  "player": "Very pleasant, the snakes are a nice touch."
-                },
-                {
-                  "npc": "Why do I get the sense that I'm not being taken seriously here? Please try to remember I am very dangerous and not to be trifled with."
-                },
-                {
-                  "type": "jump",
-                  "reference": "other",
-                  "id": "LQFCYo"
-                }
-              ]
-            },
-            {
-              "text": "You're a genie, grant me a wish.",
-              "steps": [
-                {
-                  "type": "jump",
-                  "id": "h3Wwsd",
-                  "steps": [
-                    {
-                      "type": "call",
-                      "branch": "jump-77d57022293174ce"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Well I must be off now.",
-              "steps": [
-                {
-                  "type": "jump",
-                  "id": "w5N9lx",
-                  "steps": [
-                    {
-                      "type": "call",
-                      "branch": "jump-c0d2bb072abf566f"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
         }
       ],
       "jump-cab0998b62906592": [
@@ -1414953,7 +1414894,7 @@
               ]
             },
             {
-              "text": "Yes, it wasn't so easy getting in here.",
+              "text": "Yes, it wasn't so easy getting in here",
               "steps": [
                 {
                   "player": "Yes, it wasn't so easy getting in here. Why have you made it so tough? You must really not like guests."
@@ -1414977,7 +1414918,7 @@
                 {
                   "type": "jump",
                   "reference": "without",
-                  "id": "6OQSZI"
+                  "id": "gEJV5u"
                 }
               ]
             },
@@ -1415342,15 +1415283,15 @@
                       ]
                     },
                     {
-                      "text": "Yes, it wasn't so easy getting in here.",
+                      "text": "Yes, it wasn't so easy getting in here",
                       "steps": [
                         {
                           "type": "jump",
-                          "id": "Wl86kS",
+                          "id": "zC_qqo",
                           "steps": [
                             {
                               "type": "call",
-                              "branch": "jump-5783daf4ec658302"
+                              "branch": "jump-1a76c1d40be6d07f"
                             }
                           ]
                         }
@@ -1417226,7 +1417167,7 @@
           ]
         }
       ],
-      "jump-5783daf4ec658302": [
+      "jump-1a76c1d40be6d07f": [
         {
           "player": "Yes, it wasn't so easy getting in here. Why have you made it so tough? You must really not like guests."
         },
@@ -1417249,7 +1417190,7 @@
         {
           "type": "jump",
           "reference": "without",
-          "id": "6OQSZI"
+          "id": "gEJV5u"
         }
       ],
       "jump-18632c328006e08f": [
