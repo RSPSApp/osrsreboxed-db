@@ -310,3 +310,37 @@ def test_a_gardener_talked_to_again_opens_one_menu():
             GARDENER_OPTIONS
         )
         assert options[:2] == asked
+
+
+def test_a_full_pack_gets_the_gardeners_own_refusal():
+    """The Wiki's "above" is Kragen's and Bernald's own line, not another NPC's talk."""
+    page = record()
+    for name, variant, full in (
+        ("Kragen", "talking-to-kragen-subsequent-dialogue-with-kragen", "747GEi"),
+        (
+            "Bernald",
+            "talking-to-alain-subsequent-dialogue-with-bernald",
+            "MjQth1",
+        ),
+    ):
+
+        def step(value):
+            if isinstance(value, dict):
+                if value.get("id") == full:
+                    return value
+                value = list(value.values())
+            if isinstance(value, list):
+                return next(filter(None, map(step, value)), None)
+            return None
+
+        steps = step(page["variants"][variant])["steps"]
+        if steps[0]["type"] == "call":
+            steps = page["branches"][steps[0]["branch"]]
+        assert [(s["type"], s.get("speaker"), s.get("text")) for s in steps] == [
+            (
+                "line",
+                name,
+                "I would give you some, but you don't appear to have room to carry them.",
+            ),
+            ("end", None, None),
+        ]

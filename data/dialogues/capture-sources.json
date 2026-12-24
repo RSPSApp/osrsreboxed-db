@@ -10587,7 +10587,7 @@
   },
   "Garden of Tranquillity": {
     "revision": 15315260,
-    "reason": "Talking to Elstan, Lyra or Kragen again always opens one menu: the quest's question first, by how far the crop is, then the gardener's own four. The Wiki writes Lyra's and Kragen's questions as conditions outside that menu, Lyra's hand-over with no question at all, and shows Elstan's reminder together with his marigolds.",
+    "reason": "Talking to Elstan, Lyra or Kragen again always opens one menu: the quest's question first, by how far the crop is, then the gardener's own four. The Wiki writes Lyra's and Kragen's questions as conditions outside that menu, Lyra's hand-over with no question at all, and shows Elstan's reminder together with his marigolds. Kragen's and Bernald's later talks (not recorded) write a full pack as \"above\", which is each one's own refusal in his section above (source lines 566 and 703); it is written out, as the jump led into another NPC's talk.",
     "sources": [
       "RSProx capture GardenOfTraquility (revision 243, SHA-256 1166a4343d739e4b316b0dc7a57fbff3183a68bbba9ae8bff61bb826fab9609e), ticks 1451 and 4744 (Lyra), 1770 and 5740 (Kragen), 3765 (Elstan)",
       "rsprox.com recordings 2004244 (tick 3775, Elstan) and 2004257 (ticks 369, Lyra, and 492, Kragen), revision 243, members' world",
@@ -10712,6 +10712,22 @@
       {
         "line": 572,
         "sha256": "f49bdf2d89cf9cd52f3e39d6f84498f4582022e54ca4f70ed00367748cdb9e93",
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 590,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "insert_before": [
+          "*** '''Kragen:''' I would give you some, but you don't appear to have room to carry them."
+        ],
+        "text": "*** {{tact|end}}"
+      },
+      {
+        "line": 717,
+        "sha256": "d3a62d18c5a51f716dfc4f86e1c7651e7127cf4f066e30a7d48609d5a89e97bb",
+        "insert_before": [
+          "*** '''Bernald:''' I would give you some, but you don't appear to have room to carry them."
+        ],
         "text": "*** {{tact|end}}"
       }
     ]
