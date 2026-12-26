@@ -1,6 +1,9 @@
+import json
+
 import mwparserfromhell
 import pytest
 
+import config
 from builders.monsters.build_monster import BuildMonster
 
 
@@ -168,3 +171,77 @@ def test_status_export_writes_platform_independent_lf(tmp_path, monkeypatch):
     output = tmp_path / "status.json"
     assert status_immunities.export_status_immunities(output) == 0
     assert output.read_bytes() == b'{\n  "schema_version": 1,\n  "npcs": {}\n}\n'
+
+
+def test_monsters_with_a_coloured_name_reach_the_export(tmp_path, monkeypatch):
+    # The cache definitions are cut down to what the builder reads. A combat dummy
+    # and a web stand for the other coloured names, which stay out.
+    from builders.monsters.builder import Builder
+    from scripts.cache import generate_monsters_cache_data
+    from scripts.monsters import monsters_properties, supplemental_pages
+    from scripts.monsters.status_immunities import build_status_immunities
+
+    names = {
+        7413: "Undead Combat dummy",
+        7533: "Abyssal portal",
+        7568: "Glowing crystal",
+        8376: "Web",
+        11751: "Obelisk",
+        12334: "Portal",
+        16653: "Animated Sword",
+        16662: "Inert Guardian",
+        16676: "The Blade",
+    }
+    definitions = {
+        str(npc_id): {
+            "id": npc_id,
+            "name": f"<col=00ffff>{name}</col>",
+            "size": 1,
+            "ops": {"ops": [None, {"text": "Attack"}]},
+            "combatLevel": 0,
+            "stats": [1, 1, 1, 1, 1, 1],
+        }
+        for npc_id, name in names.items()
+    }
+    pages = json.loads(
+        (config.DATA_MONSTERS_PATH / "monsters-wiki-page-text.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    inputs = {
+        "monsters-wiki-page-text.json": {
+            title: pages[title]
+            for title in (
+                "Abyssal portal",
+                "Animated Sword",
+                "Glowing crystal",
+                "Inert Guardian",
+                "Obelisk (Tombs of Amascut)",
+                "Ocellus",
+                "Portal (wighted leech)",
+            )
+        },
+        "monsters-unlisted-ids.json": {"npcs": {}},
+        "monsters-max-hit-corrections.json": {"npcs": {}},
+    }
+    for filename, data in inputs.items():
+        (tmp_path / filename).write_text(json.dumps(data), encoding="utf-8")
+    monkeypatch.setattr(config, "DATA_MONSTERS_PATH", tmp_path)
+    monkeypatch.setattr(supplemental_pages, "load_pages", lambda: {})
+
+    generate_monsters_cache_data.process(definitions)
+    (tmp_path / "monsters-cache-data-new.json").rename(
+        tmp_path / "monsters-cache-data.json"
+    )
+    monsters_properties.process()
+
+    assert build_status_immunities(Builder())["npcs"] == {
+        str(npc_id): {
+            "name": f"<col=00ffff>{name}</col>",
+            "immune_poison": True,
+            "immune_venom": True,
+            "freeze_resistance": 100 if npc_id == 16662 else 0,
+        }
+        for npc_id, name in names.items()
+        if npc_id not in (7413, 8376)
+    }

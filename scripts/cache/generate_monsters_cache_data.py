@@ -65,6 +65,15 @@ def process(definitions):
             10769,
             8613,
             12192,
+            # ...and the monsters whose name has a colour tag, which the rule
+            # below leaves out along with combat dummies, webs and barricades
+            7533,  # Abyssal portal (Vespula)
+            7568,  # Glowing crystal (Vasa Nistirio)
+            11751,  # Obelisk (the Wardens)
+            12334,  # Portal (wighted leech)
+            16653,  # Animated Sword (Ezekiel)
+            16662,  # Inert Guardian, active (Archive Guardian)
+            16676,  # The Blade (Ocellus, phase 2)
         ]:
             attackable_npcs[id_number] = json_data
 
