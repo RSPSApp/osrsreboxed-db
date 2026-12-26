@@ -1182,6 +1182,29 @@ def test_adjacent_unique_templates_keep_their_uniques():
         assert Fraction(row["weight"], row["out_of"]) == Fraction(1, out_of)
 
 
+def test_olaf_key_family_is_not_a_guaranteed_ernest_or_cross_key():
+    family = "Key (Olaf's Quest)"
+    lookup = drops_tables.ItemIdLookup(
+        [
+            FakeItem(275, "Key", "Key (Ernest the Chicken)"),
+            FakeItem(11039, "Key", f"{family} (Cross)"),
+            FakeItem(11040, "Key", f"{family} (Square)"),
+            FakeItem(526, "Bones"),
+        ]
+    )
+    assert lookup.resolve("Key (Ernest the Chicken)") == 275
+    assert lookup.resolve(f"{family}#Cross") == 11039
+    assert lookup.resolve(f"{family}#Square") == 11040
+    assert lookup.resolve(family) is None
+
+    page = update.load_monster_wikitext()["Skeleton fremennik"]
+    (parsed,) = drops_wikitext.parse_all_drop_tables(page)
+    assert parsed.npc_ids == list(range(4491, 4500))
+    spec = drops_tables.build_table_spec("Skeleton_fremennik", parsed, lookup)
+    assert family in spec.unresolved_items
+    assert [entry.item_id for entry in spec.guaranteed] == [526]
+
+
 def test_reviewed_drop_version_anchor_is_the_source_version1():
     """The reviewed Giantsoul and Lithic sceptre anchors match their pages' version 1."""
     import json

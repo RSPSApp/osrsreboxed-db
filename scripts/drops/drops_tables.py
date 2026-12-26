@@ -327,6 +327,11 @@ class ItemIdLookup:
             if base:
                 yield base
                 name = base
+        # The item page says one of five keys is randomly selected (11039-43).
+        # The skeleton's cross icon does not select that version. Keep the family
+        # unresolved for the quest instead of falling back to Ernest's Key (275).
+        if name == "key (olaf's quest)":
+            return
         # Wiki disambiguators the item database does not carry.
         without_qualifier = re.sub(r"\s*\([^)]*\)$", "", name).strip()
         if without_qualifier and without_qualifier != name:
