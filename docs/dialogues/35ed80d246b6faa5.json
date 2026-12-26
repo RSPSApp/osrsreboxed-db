@@ -615,20 +615,19 @@
     ],
     "draynor-village-a-paint-job-acquiring-pastel-flowers-and-gregg-s-iou-from-gregg-reading-gregg-s-iou": [
       {
-        "type": "unavailable",
-        "id": "J1LSdB"
+        "type": "message",
+        "text": "I promise to pay the bearer on demand the sum of five (5) gold coins.",
+        "id": "filRTl"
       },
       {
-        "type": "unavailable",
-        "id": "E9f0KS"
+        "type": "message",
+        "text": "Signed,\nGregg The Rabbit",
+        "id": "LY46YH"
       },
       {
-        "type": "unavailable",
-        "id": "WSpBIm"
-      },
-      {
-        "type": "unavailable",
-        "id": "GcW-qC"
+        "type": "message",
+        "text": "P.S. Happy Easter :D",
+        "id": "pmmFoV"
       }
     ],
     "draynor-village-a-paint-job-acquiring-pastel-flowers-and-gregg-s-iou-from-gregg-using-gregg-s-iou-on-gregg": [

@@ -254,6 +254,11 @@ The dumper now handles these source features generally:
   same-depth speech beneath a nested selection stays with its preceding option.
 - `<poem>` reports as multiline messages, plain quest warnings, editorial footnotes,
   and quest prerequisites written alongside a dialogue-option template.
+- Document sections written as bare prose broken by hand with `<br/>` (Wanted!'s
+  CommOrb dossiers, Melzar's notes, Gregg's iou, the 2021 Halloween newspaper's
+  obituaries): each blank-line paragraph is one message, its `<br/>` breaks kept as
+  line breaks. Unbroken prose is an editor's note and stays `unavailable`, as does
+  prose beside list lines or recognised markup.
 - Nonquest responses copied from the speaking participant's NPC transcript, with
   explicit speakers and the original effect IDs. Conflicting quest-state variants
   remain unresolved rather than choosing a response arbitrarily.

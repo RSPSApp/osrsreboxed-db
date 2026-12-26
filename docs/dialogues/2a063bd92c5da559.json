@@ -17,32 +17,9 @@
     ],
     "obituaries": [
       {
-        "type": "unavailable",
-        "id": "4EXs_i"
-      },
-      {
-        "type": "unavailable",
-        "id": "yrNIKC"
-      },
-      {
-        "type": "unavailable",
-        "id": "eztpKC"
-      },
-      {
-        "type": "unavailable",
-        "id": "rYGtHm"
-      },
-      {
-        "type": "unavailable",
-        "id": "pGQMcO"
-      },
-      {
-        "type": "unavailable",
-        "id": "4QZBlC"
-      },
-      {
-        "type": "unavailable",
-        "id": "vOowiZ"
+        "type": "message",
+        "text": "Goblin-Died\nGiant Rat-Died\nUnicorn-Died\nVarrock Guard-Died\nVarrock Guard-Died\nVarrock Guard-Died\nBear-Died.",
+        "id": "GmJ9bV"
       }
     ],
     "classifieds": [

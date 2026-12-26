@@ -951,6 +951,63 @@ def guard_quest_warnings(steps, guarded=False):
             )
 
 
+LINE_BREAK = re.compile(r"\s*<br\s*/?>\s*", re.I)
+# A quote block around the whole document is the Wiki's presentation; its open and
+# close tags fall in different paragraphs, where no parser pairs them.
+QUOTE_BLOCK = re.compile(r"</?blockquote\s*>", re.I)
+
+
+def document_paragraphs(variant, issues):
+    """Read a section written as a document, not a conversation, as its paragraphs.
+
+    A section with no list lines, whose every line is unrecognised prose and whose
+    lines are broken by hand with `<br/>`, reproduces a document's own layout
+    (Wanted!'s CommOrb dossiers): each blank-line paragraph becomes one message, its
+    `<br/>` breaks kept as line breaks and its other line ends joined by a space, as the
+    Wiki draws them. Prose without hand breaks is an editor's note and stays
+    unavailable, as does a section mixing prose with list lines or recognised markup.
+    """
+    prose = variant.pop("_prose")
+    if (
+        variant.pop("_listed")
+        or not variant["steps"]
+        or any(step.get("type") != "unparsed" for step in variant["steps"])
+        or not any(entry and LINE_BREAK.search(entry[1]) for entry in prose)
+    ):
+        return
+    paragraphs, current = [], []
+    for entry in prose + [None]:
+        if entry is not None:
+            current.append(entry)
+        elif current:
+            paragraphs.append(current)
+            current = []
+    steps = []
+    for paragraph in paragraphs:
+        joined = " ".join(line for _, line in paragraph)
+        segments = LINE_BREAK.split(QUOTE_BLOCK.sub("", joined))
+        text = "\n".join(filter(None, (clean(segment) for segment in segments)))
+        if not text:
+            continue
+        node = dict(type="message", text=text)
+        styled = "\n".join(
+            filter(None, (clean(segment, colours=True) for segment in segments))
+        )
+        if styled != text:
+            node["styled"] = styled
+        steps.append(node)
+    numbers = {entry[0] for entry in prose if entry is not None}
+    issues[:] = [
+        issue
+        for issue in issues
+        if not (
+            issue.get("line") in numbers
+            and issue.get("reason") == "Unrecognised markup retained"
+        )
+    ]
+    variant["steps"] = steps
+
+
 def parse_npc(name, raw, nav_templates=None):
     if nav_templates is None:
         nav_templates = load_navigation_templates()
@@ -984,6 +1041,8 @@ def parse_npc(name, raw, nav_templates=None):
         node_override = None
         line = original.strip()
         if not line:
+            if current is not None:
+                current["_prose"].append(None)
             continue
         if line.casefold() == "<poem>":
             poem = []
@@ -1029,7 +1088,9 @@ def parse_npc(name, raw, nav_templates=None):
             while key in variants:
                 key = f"{base}-{suffix}"
                 suffix += 1
-            current = dict(label=path[-1], section_path=path, steps=[])
+            current = dict(
+                label=path[-1], section_path=path, steps=[], _prose=[], _listed=False
+            )
             variants[key] = current
         if (
             not line.startswith(("*", "{{", "'''"))
@@ -1039,6 +1100,8 @@ def parse_npc(name, raw, nav_templates=None):
             continue
         bullet = re.fullmatch(r"(\*+)\s*(.*)", line)
         depth, body = (len(bullet[1]), bullet[2]) if bullet else (1, line)
+        if bullet:
+            current["_listed"] = True
         footer = trailing_template_name(original, name)
         if (
             number == last_content_line
@@ -1046,6 +1109,8 @@ def parse_npc(name, raw, nav_templates=None):
             and footer.casefold() in nav_template_names
         ):
             continue
+        if not bullet:
+            current["_prose"].append((number, line))
         node = node_override or parse_step(body, issues, number, actors)
         while stack and stack[-1][0] >= depth:
             stack.pop()
@@ -1056,6 +1121,8 @@ def parse_npc(name, raw, nav_templates=None):
         stack.append((depth, node))
     if poem is not None:
         raise ValueError(f"Unclosed poem in {name}")
+    for variant in variants.values():
+        document_paragraphs(variant, issues)
     for variant in variants.values():
         is_oracle = name == "Oracle" and variant["section_path"] == [
             "Standard dialogue"
