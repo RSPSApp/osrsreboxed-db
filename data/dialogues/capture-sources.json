@@ -10734,16 +10734,49 @@
   },
   "Desert Treasure II - The Fallen Empire": {
     "revision": 15410007,
-    "reason": "Kasonde's 'fight one away from the rest' line is one message box live; the Wiki line stops after its first sentence and loses the stink bombs.",
+    "reason": "Lines the Wiki writes differently from the message boxes live sends. Kasonde's 'fight one away from the rest' line is one box live; the Wiki line stops after its first sentence and loses the stink bombs. His 'Well they don't' line is two boxes live; the Wiki condenses them into one and drops two sentences and 'that it would lead to something! Telling myself'. Terry Balando, Barus, Kasonde at the ritual site and Azzanadra differ from live by a word or phrase each.",
     "sources": [
-      "RSProx capture rsprox.net 1703 (revision 226.1, decoded transcript SHA-256 c890c1d4bb3b665240efc1c22be965521435bb0877fcf2bba65d98584ad38128), tick 2542: Kasonde|If you need to fight one, try to do it away from the rest! I've got some stink bombs in that chest over there which do a pretty good job of attracting them.",
+      "RSProx capture rsprox.net 1703 (revision 226.1, decoded transcript SHA-256 c890c1d4bb3b665240efc1c22be965521435bb0877fcf2bba65d98584ad38128), tick 888: Terry Balando|Quite impressive for one of those to exist considering the greatest historians and archaeologists in the world had no knowledge on Zaros until very recently...",
+      "RSProx capture rsprox.net 1703, tick 1738: Barus (chat_left 231:6)|The Burning Man is a monument to a great triumph in Lovakengj history. We're talking thousands of years ago, before Kourend was even a kingdom! Sadly, that means some details have been lost to time.",
+      "RSProx capture rsprox.net 1703, tick 2542: Kasonde|If you need to fight one, try to do it away from the rest! I've got some stink bombs in that chest over there which do a pretty good job of attracting them.",
+      "RSProx capture rsprox.net 1703, tick 3076, two boxes: Kasonde|Well they don't. How could they? Can you even begin to imagine what it's like? Can you imagine knowing that you have no future? / Kasonde (chat_left 231:6)|I spent every day working away, telling myself that it would lead to something! Telling myself that one day I'd finally be able to live my life! But it was all a lie. That was my life, and it was all so... meaningless!",
+      "RSProx capture rsprox.net 1703, tick 4145: Kasonde|At the ritual site... you didn't find what you were looking for.",
+      "RSProx capture rsprox.net 1703, tick 18004: Azzanadra|Allow me to grant you an upgraded version with some offensive and defensive enchantments. They may well give you an important edge if you find yourself fighting in the shadows.",
       "Transcript:Desert Treasure II - The Fallen Empire revision 15410007 as cached; all other lines are parsed unchanged"
     ],
     "lines": [
       {
+        "line": 97,
+        "sha256": "c02d6d1515c7659e93997753667a489c111033d9a542b4ca94904e8ebecf6b46",
+        "text": "* '''Terry Balando:''' Quite impressive for one of those to exist considering the greatest historians and archaeologists in the world had no knowledge on Zaros until very recently..."
+      },
+      {
+        "line": 622,
+        "sha256": "9d8e002fbb86ad2ec0fd3d474305a3542c726c982a07302d6cbc0f27ef8a90c8",
+        "text": "* '''Barus:''' The Burning Man is a monument to a great triumph in Lovakengj history. We're talking thousands of years ago, before Kourend was even a kingdom! Sadly, that means some details have been lost to time."
+      },
+      {
         "line": 778,
         "sha256": "16ab32861ba6e146ac70c61e6502385942d3fb9c519abe6c3e21f21dd2f9603d",
         "text": "* '''Kasonde:''' If you need to fight one, try to do it away from the rest! I've got some stink bombs in that chest over there which do a pretty good job of attracting them."
+      },
+      {
+        "line": 817,
+        "sha256": "22d8173a6490648f06bf2f400f1815ebd171da2f4dce4462e4475557828a09d1",
+        "insert_before": [
+          "* '''Kasonde:''' Well they don't. How could they? Can you even begin to imagine what it's like? Can you imagine knowing that you have no future?"
+        ],
+        "text": "* '''Kasonde:''' I spent every day working away, telling myself that it would lead to something! Telling myself that one day I'd finally be able to live my life! But it was all a lie. That was my life, and it was all so... meaningless!"
+      },
+      {
+        "line": 874,
+        "sha256": "b87253227f2b5b117537988640a099a89ae25a5e97625bb2a07792c10af35853",
+        "text": "* '''Kasonde:''' At the ritual site... you didn't find what you were looking for."
+      },
+      {
+        "line": 2262,
+        "sha256": "fa33de9fc1b8c7af15e8cf0959d4576124a1871f7b01172b1c13a9faf61a26e5",
+        "text": "* '''Azzanadra:''' Allow me to grant you an upgraded version with some offensive and defensive enchantments. They may well give you an important edge if you find yourself fighting in the shadows."
       }
     ]
   },
