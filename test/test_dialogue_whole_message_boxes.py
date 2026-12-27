@@ -40,6 +40,39 @@ def test_the_cut_lines_export_whole():
         assert first not in said, page
 
 
+def test_desert_treasure_ii_lines_read_as_recorded():
+    # RSProx 1703 (revision 226.1)
+    page = json.loads((ROOT / "docs/npc-dialogues.json").read_text(encoding="utf-8"))[
+        "Desert Treasure II - The Fallen Empire"
+    ]
+    kasonde = list(lines(page, "Kasonde"))
+    # tick 3076: two boxes, where the Wiki writes one condensed line
+    first = (
+        "Well they don't. How could they? Can you even begin to imagine what it's like? "
+        "Can you imagine knowing that you have no future?"
+    )
+    second = (
+        "I spent every day working away, telling myself that it would lead to something! "
+        "Telling myself that one day I'd finally be able to live my life! But it was all a lie. "
+        "That was my life, and it was all so... meaningless!"
+    )
+    assert kasonde[kasonde.index(first) + 1] == second
+    assert not any(text.startswith("Well they don't. I spent") for text in kasonde)
+    # tick 4145
+    assert "At the ritual site... you didn't find what you were looking for." in kasonde
+    for speaker, recorded, wiki in (
+        # tick 888
+        ("Terry Balando", "archaeologists in the world had no knowledge", "has no knowledge"),
+        # tick 1738
+        ("Barus", "Sadly, that means some details have been lost to time.", "that does mean"),
+        # tick 18004
+        ("Azzanadra", "Allow me to grant you an upgraded version with some", "upgrade it with"),
+    ):
+        said = list(lines(page, speaker))
+        assert any(recorded in text for text in said), speaker
+        assert not any(wiki in text for text in said), speaker
+
+
 def messages(value):
     if isinstance(value, dict):
         if value.get("type") == "message":
