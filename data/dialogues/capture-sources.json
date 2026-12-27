@@ -10731,5 +10731,35 @@
         "text": "*** {{tact|end}}"
       }
     ]
+  },
+  "Desert Treasure II - The Fallen Empire": {
+    "revision": 15410007,
+    "reason": "Kasonde's 'fight one away from the rest' line is one message box live; the Wiki line stops after its first sentence and loses the stink bombs.",
+    "sources": [
+      "RSProx capture rsprox.net 1703 (revision 226.1, decoded transcript SHA-256 c890c1d4bb3b665240efc1c22be965521435bb0877fcf2bba65d98584ad38128), tick 2542: Kasonde|If you need to fight one, try to do it away from the rest! I've got some stink bombs in that chest over there which do a pretty good job of attracting them.",
+      "Transcript:Desert Treasure II - The Fallen Empire revision 15410007 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 778,
+        "sha256": "16ab32861ba6e146ac70c61e6502385942d3fb9c519abe6c3e21f21dd2f9603d",
+        "text": "* '''Kasonde:''' If you need to fight one, try to do it away from the rest! I've got some stink bombs in that chest over there which do a pretty good job of attracting them."
+      }
+    ]
+  },
+  "Land of the Goblins": {
+    "revision": 15309118,
+    "reason": "High Priest Bighead's second commandment is one message box live; the Wiki line stops after its first sentence.",
+    "sources": [
+      "RSProx capture rsprox.net 1694 (revision 226.1, decoded transcript SHA-256 2e90225f5e558e4ff62fc2396a6d477f7c85983d45fbf19f67c4e366b9044a15), tick 1115: High Priest Bighead|'Always to slay enemies of Big High War God! Enemies must die!' This mean we slay other races who not believe.",
+      "Transcript:Land of the Goblins revision 15309118 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 655,
+        "sha256": "bc336f283bf93232d6457d2df52330d9b7659c77b87c084d10e861b76b776526",
+        "text": "**** '''High Priest Bighead:''' 'Always to slay enemies of Big High War God! Enemies must die!' This mean we slay other races who not believe."
+      }
+    ]
   }
 }
