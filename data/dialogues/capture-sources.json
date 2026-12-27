@@ -10761,5 +10761,21 @@
         "text": "**** '''High Priest Bighead:''' 'Always to slay enemies of Big High War God! Enemies must die!' This mean we slay other races who not believe."
       }
     ]
+  },
+  "The Blood Moon Rises": {
+    "revision": 15372770,
+    "reason": "The item box Efaritay shows before she explains the hallowed marks says 'some old coins' live; the Wiki writes 'some hallowed marks'. The box's item is the hallowed marks either way.",
+    "sources": [
+      "RSProx capture rsprox.net 4288 (revision 239.1, members' world, decoded transcript SHA-256 8d8183ee21588a9e763895b54a871399fc52040fb2e2adb334dd1a959d5bc143), tick 21955: objectbox, item myq6_hallowed_marks (33798), 'Efaritay shows you some old coins.'",
+      "RSProx capture Blood_moon_rises_p2 (revision 241.1, members' world, decoded transcript SHA-256 0a1e2fbf3cd22eb6a82c4d4a8e5bba15616da02e7e0bf08bec974064cabf869f), tick 1295: the same box and text",
+      "Transcript:The Blood Moon Rises revision 15372770 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 1382,
+        "sha256": "a114430f99e833780517a477474992b142be0d0f6b05547f553fd27cd3ae99c2",
+        "text": "* {{tbox|pic=Hallowed marks (The Blood Moon Rises) detail.png|Efaritay shows you some old coins.}}"
+      }
+    ]
   }
 }
