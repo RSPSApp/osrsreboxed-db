@@ -57,3 +57,25 @@ def test_efaritay_shows_old_coins():
     said = list(messages(exported["The Blood Moon Rises"]))
     assert "Efaritay shows you some old coins." in said
     assert "Efaritay shows you some hallowed marks." not in said
+
+
+def npc_lines(value):
+    if isinstance(value, dict):
+        if isinstance(value.get("npc"), str):
+            yield value["npc"]
+        for child in value.values():
+            yield from npc_lines(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from npc_lines(child)
+
+
+def test_lesser_fanatic_says_spawns_in_banknote_form():
+    # RSProx 787 (revision 234.1, Grid Master world 679) tick 1957
+    exported = json.loads((ROOT / "docs/npc-dialogues.json").read_text(encoding="utf-8"))
+    said = list(npc_lines(exported["Lesser Fanatic"]))
+    assert (
+        "You can also telegrab Wine of Zamorak from spawns in the Wilderness in banknote form, "
+        "and control which Obelisk you want to travel to."
+    ) in said
+    assert not any("spanws" in text or "banknote for," in text for text in said)
