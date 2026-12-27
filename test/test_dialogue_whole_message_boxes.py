@@ -38,3 +38,22 @@ def test_the_cut_lines_export_whole():
         assert text in said, page
         first = text.split("! ", 1)[0] + "!"
         assert first not in said, page
+
+
+def messages(value):
+    if isinstance(value, dict):
+        if value.get("type") == "message":
+            yield value["text"]
+        for child in value.values():
+            yield from messages(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from messages(child)
+
+
+def test_efaritay_shows_old_coins():
+    # RSProx 4288 (revision 239.1) tick 21955; Blood_moon_rises_p2 (revision 241.1) tick 1295
+    exported = json.loads((ROOT / "docs/npc-dialogues.json").read_text(encoding="utf-8"))
+    said = list(messages(exported["The Blood Moon Rises"]))
+    assert "Efaritay shows you some old coins." in said
+    assert "Efaritay shows you some hallowed marks." not in said
