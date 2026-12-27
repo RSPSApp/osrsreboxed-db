@@ -10810,5 +10810,20 @@
         "text": "* {{tbox|pic=Hallowed marks (The Blood Moon Rises) detail.png|Efaritay shows you some old coins.}}"
       }
     ]
+  },
+  "Lesser Fanatic": {
+    "revision": 15276156,
+    "reason": "The Wilderness Diary hard reward line says 'from spawns ... in banknote form' live; the Wiki line has the typos 'spanws' and 'banknote for'.",
+    "sources": [
+      "RSProx capture rsprox.net 787 (revision 234.1, Grid Master world 679, decoded transcript SHA-256 921ab5493a5c7857b8568f3e19bc4d4ad1e43e3b19b24cbb68494e78a4f49712), tick 1957: Lesser Fanatic (chat_left 231:6)|You can now own 5 ecumenical keys, and Lundail will give you 120 free runes each day. You can also telegrab Wine of Zamorak from spawns in the Wilderness in banknote form, and control which Obelisk",
+      "Transcript:Lesser Fanatic revision 15276156 as cached; all other lines are parsed unchanged"
+    ],
+    "lines": [
+      {
+        "line": 148,
+        "sha256": "311871df6729c0c812dede25e80721c7a9f0da34959a473ffba0598b38aab591",
+        "text": "** '''Lesser Fanatic:''' You can also telegrab Wine of Zamorak from spawns in the Wilderness in banknote form, and control which Obelisk you want to travel to."
+      }
+    ]
   }
 }
