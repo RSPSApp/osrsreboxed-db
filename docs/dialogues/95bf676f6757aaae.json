@@ -196,36 +196,36 @@
     ],
     "historical-initial-dialogue": [
       {
-        "type": "unavailable",
-        "id": "4zEuv9"
+        "npc": "'Ello ther, [player name]!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "Ic5LRa"
+        "npc": "I knows somethin' you should knows, [player name].",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "BS_UkM"
+        "npc": "Did you hear me, [player name]?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "YdLujq"
+        "npc": "Shiver me' timbers, are you ignoring me???",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "I5yogM"
+        "npc": "Parley wi' me, my old fruit!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "bej5bH"
+        "npc": "You'd better start listenin', young [dog/lassie]!!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "S3tw9x"
+        "npc": "This be your last chance, [player name]!!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "w8Yr5X"
+        "npc": "Right, have it your way then, matey!!!",
+        "presentation": "overhead"
       },
       {
         "type": "message",
@@ -247,20 +247,16 @@
     ],
     "historical-standard-dialogue": [
       {
-        "type": "unavailable",
-        "id": "qSr9PJ"
+        "npc": "Ah, hello there, [laddie/lassie]! Did ye know that your little farmin' patch there is the exact spot where I once buried an old treasure chest of mine."
       },
       {
-        "type": "unavailable",
-        "id": "0H6_8j"
+        "npc": "Problem is, these old hands o'mine aren't as useful as they used t'be, and the lock on that chest is a little bit too fiddly for ol' Cap'n Arnav. Could you help me out?"
       },
       {
-        "type": "unavailable",
-        "id": "n0TRbV"
+        "player": "Yes, I'll help you unlock your chest."
       },
       {
-        "type": "unavailable",
-        "id": "JaCzEy"
+        "npc": "There are three columns. What you need to do for me is to match up each picture with the word underneath the column, and then unlock the chest. Well - good luck to you, matey."
       },
       {
         "type": "action",
@@ -273,8 +269,8 @@
     ],
     "historical-after-first-talking-to-him": [
       {
-        "type": "unavailable",
-        "id": "gPc1Dd"
+        "npc": "Arrr! I wants me treasure!",
+        "presentation": "overhead"
       },
       {
         "type": "action",
@@ -284,8 +280,7 @@
     ],
     "historical-solving-the-puzzle": [
       {
-        "type": "unavailable",
-        "id": "0TnIdd"
+        "npc": "Ah, well done matey, that's the right combination. Here, have a little somethin' for helpin' me out."
       },
       {
         "type": "action",
@@ -297,28 +292,22 @@
     ],
     "historical-failing-the-puzzle-once": [
       {
-        "type": "unavailable",
-        "id": "J0VUE7"
+        "npc": "Arrr! That be nowhere near close! Did ye not listen the first time around?"
       },
       {
-        "type": "unavailable",
-        "id": "tsbkvl"
+        "player": "Sorry, I must have misunderstood your instructions. Could I hear them again please?"
       },
       {
-        "type": "unavailable",
-        "id": "HU-OmL"
+        "npc": "Right, right. What you need to do is click on the arrows to roll the cylinders round to the different items."
       },
       {
-        "type": "unavailable",
-        "id": "oi0j1e"
+        "npc": "When the items in the middle row all match the words written under the column then you'll have solved the lock."
       },
       {
-        "type": "unavailable",
-        "id": "AFsqSU"
+        "npc": "Is that a little clearer?"
       },
       {
-        "type": "unavailable",
-        "id": "7x4nJD"
+        "player": "Certainly, let me try again."
       },
       {
         "type": "action",
@@ -331,8 +320,8 @@
     ],
     "historical-failing-the-puzzle-twice": [
       {
-        "type": "unavailable",
-        "id": "nuAiAG"
+        "npc": "That's the wrong combination, that is!!!",
+        "presentation": "overhead"
       },
       {
         "type": "message",

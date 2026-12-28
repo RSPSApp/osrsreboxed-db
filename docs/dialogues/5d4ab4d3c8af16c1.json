@@ -437,16 +437,22 @@
     ],
     "the-crux-eqal-assassin-special-attack": [
       {
-        "type": "unavailable",
-        "id": "Jbe8xB"
+        "type": "line",
+        "speaker": "Assassin 1",
+        "text": "Now!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "gQ99JW"
+        "type": "line",
+        "speaker": "Assassin 2",
+        "text": "I'm on it!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "82u8i9"
+        "type": "line",
+        "speaker": "Assassin 2",
+        "text": "Nothing personal, adventurer!",
+        "presentation": "overhead"
       }
     ],
     "the-crux-eqal-talking-to-thaerisk-after-killing-the-assassins": [

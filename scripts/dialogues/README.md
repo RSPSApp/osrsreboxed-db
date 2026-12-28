@@ -259,8 +259,9 @@ The dumper now handles these source features generally:
   obituaries): each blank-line paragraph is one message, its `<br/>` breaks kept as
   line breaks. Unbroken prose is an editor's note and stays `unavailable`, as does
   prose beside list lines or recognised markup.
-- A list line whose bold speaker lacks its colon (`'''Mazchna''' Then we will fight...`)
-  is speech when the page itself gives that name as a speaker: its own title, the player,
+- A list line whose bold speaker is written wrong (`'''Mazchna''' Then we will fight...`
+  without its colon, `'''Capt' Arnav''': Ah, hello...` with it outside the bold,
+  `'''Player: AM NOT!` with the bold never closed or closed after the speech) is speech when the page itself gives that name as a speaker: its own title, the player,
   a `Transcript list` participant or a name it labels with a colon elsewhere. Any bold name
   before nothing but an `{{overhead}}` is speech too. Other bold text (The Red Reef's
   display headings) stays `unavailable`.

@@ -1402,8 +1402,8 @@
       "https://github.com/RSPSApp/tsps/commit/0d1b129a03da3d8aa03996d652fc40cc5a9c9854",
       "https://github.com/RSPSApp/tsps/commit/6cd09f5bce806b2e0bfd49955a22637e2d81c641"
     ],
-    "base_sha256": "3b596f5d9d811013dfd0397dc2b56fd7c2cad4608ffe0d1dd608bdbeea5ac1e5",
-    "audited_sha256": "6c48fd83c21967783592a184871f9adbebf2440769abe637000801ee71f9d816",
+    "base_sha256": "9a34b910f2ece74ab212d7e84011f107a480a5af0d5537e481ab443cfaea193e",
+    "audited_sha256": "6dc9299f94f6c2c827b70f616a820d07b985bee0b2b5eb7dff0d04df19796315",
     "changes": [
       {
         "path": [

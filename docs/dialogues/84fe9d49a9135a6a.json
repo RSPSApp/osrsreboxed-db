@@ -2883,8 +2883,16 @@
     ],
     "approaching-the-mage-outlaw": [
       {
-        "type": "unavailable",
-        "id": "zJTyaf"
+        "type": "line",
+        "speaker": "Mudfoot",
+        "text": "Look! There she is!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          16829,
+          16830,
+          16831,
+          16832
+        ]
       }
     ],
     "approaching-the-mage-outlaw-talking-to-mudfoot-near-the-mage-outlaw": [
@@ -2929,12 +2937,34 @@
     ],
     "approaching-the-mage-outlaw-confronting-the-maging-outlaw": [
       {
-        "type": "unavailable",
-        "id": "85U1Tf"
+        "type": "line",
+        "speaker": "Outlaw",
+        "text": "A human helping a goblin? You're a disgrace!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          16835,
+          16836,
+          16837,
+          16839,
+          16840,
+          16842,
+          16843
+        ]
       },
       {
-        "type": "unavailable",
-        "id": "agm5hY"
+        "type": "line",
+        "speaker": "Outlaw",
+        "text": "H.A.M. will get rid of people like you!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          16835,
+          16836,
+          16837,
+          16839,
+          16840,
+          16842,
+          16843
+        ]
       },
       {
         "type": "condition",
@@ -2952,8 +2982,16 @@
         "text": "If the player is using melee:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "alpBOs"
+            "type": "line",
+            "speaker": "Mudfoot",
+            "text": "Stupid human. You meant to do far away hits.",
+            "presentation": "overhead",
+            "speaker_ids": [
+              16829,
+              16830,
+              16831,
+              16832
+            ]
           }
         ],
         "id": "qqo0_U"
@@ -3359,8 +3397,16 @@
     ],
     "confronting-the-armoured-outlaw": [
       {
-        "type": "unavailable",
-        "id": "_aOLE_"
+        "type": "line",
+        "speaker": "Mudfoot",
+        "text": "Look! That him!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          16829,
+          16830,
+          16831,
+          16832
+        ]
       }
     ],
     "confronting-the-armoured-outlaw-talking-to-mudfoot-near-the-armoured-outlaw": [
@@ -3405,20 +3451,47 @@
     ],
     "confronting-the-armoured-outlaw-during-the-battle": [
       {
-        "type": "unavailable",
-        "id": "g-5a08"
+        "type": "line",
+        "speaker": "Outlaw",
+        "text": "My faith protects me!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          16835,
+          16836,
+          16837,
+          16839,
+          16840,
+          16842,
+          16843
+        ]
       },
       {
-        "type": "unavailable",
-        "id": "ul_vxC"
+        "type": "line",
+        "speaker": "Mudfoot",
+        "text": "Ha! Stupid thief pray to stop stabs, but he can't stop magic as well!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          16829,
+          16830,
+          16831,
+          16832
+        ]
       },
       {
         "type": "condition",
         "text": "If the player is using ranged:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "Qg32Ht"
+            "type": "line",
+            "speaker": "Mudfoot",
+            "text": "Stupid human. You meant to use fancy magic.",
+            "presentation": "overhead",
+            "speaker_ids": [
+              16829,
+              16830,
+              16831,
+              16832
+            ]
           }
         ],
         "id": "N01-Dd"
@@ -3428,8 +3501,16 @@
         "text": "If the player is using melee:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "FcQ-16"
+            "type": "line",
+            "speaker": "Mudfoot",
+            "text": "Stupid human. You meant to use fancy magic. Let me do close up hits.",
+            "presentation": "overhead",
+            "speaker_ids": [
+              16829,
+              16830,
+              16831,
+              16832
+            ]
           }
         ],
         "id": "IxjVNR"

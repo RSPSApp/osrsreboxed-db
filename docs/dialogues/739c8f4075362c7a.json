@@ -893,8 +893,8 @@
             "text": "Yes.",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "2Soek5"
+                "player": "Brassica bless these crops to grow in your name!",
+                "presentation": "overhead"
               },
               {
                 "type": "message",

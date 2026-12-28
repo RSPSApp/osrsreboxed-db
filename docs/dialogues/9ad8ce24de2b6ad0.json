@@ -254,20 +254,16 @@
             "text": "Let's talk about my quest.",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "YNnJ4I"
+                "player": "Let's talk about my quest."
               },
               {
-                "type": "unavailable",
-                "id": "Q7A5gE"
+                "npc": "Very well. How goes things?"
               },
               {
-                "type": "unavailable",
-                "id": "rW2PPp"
+                "player": "I'm still working on it."
               },
               {
-                "type": "unavailable",
-                "id": "iYn9YG"
+                "npc": "Well come back to me once you have the Queen of Thieves."
               }
             ]
           },

@@ -246,8 +246,8 @@
         "text": "Randomly when operating a trawling net:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "Kc13eg"
+            "npc": "I'm gonna be haulin' up the biggest catch ye've ever laid eyes on!",
+            "presentation": "overhead"
           }
         ],
         "id": "_EoMZU"
@@ -257,8 +257,8 @@
         "text": "When catching a fish:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "7UhIbD"
+            "npc": "Woaaah, look at the size o' that fish!",
+            "presentation": "overhead"
           }
         ],
         "id": "xIdon-"
@@ -268,8 +268,8 @@
         "text": "When the net is at the incorrect depth:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "1SLSfX"
+            "npc": "This net doesn't look like it's at the right depth, Captain.",
+            "presentation": "overhead"
           }
         ],
         "id": "ovYK3d"

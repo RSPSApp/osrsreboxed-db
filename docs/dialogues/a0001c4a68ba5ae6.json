@@ -3,134 +3,170 @@
   "variants": {
     "pre-fight": [
       {
-        "type": "unavailable",
-        "id": "Rk8tdG"
+        "npc": "Ah, the Book of Life and Death.",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "2t1toU"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "What does it do?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "S8doud"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Gives us power, of course!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "6E-_w6"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "What kind of power?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "YAsik9"
+        "npc": "The power of Life and Death itself!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "-0pZWX"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Don't you pay attention?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "_3nW1I"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Hey!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "kBJlly"
+        "npc": "Silence!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "reUa7L"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Um, how do we get it?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "BipsA2"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "It does seem pretty well sealed.",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "mS3Njc"
+        "npc": "I can see that...",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "K3pHny"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "What if we blast it?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "rIzR6o"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Blast it?!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "WhZje1"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "It's ancient Guthixian magic! How would",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "1kpCWd"
+        "npc": "I have it!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "ECBn_M"
+        "npc": "We'll overload it using the power contained in this very Archive!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "iHrtou"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Sort of like blasting it?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "QmAG1X"
+        "npc": "...",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "mTLpgu"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "You're lucky we're understaffed...",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "wyy4Td"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "I'm a valuable asset!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "zfSxSL"
+        "npc": "Well it's time to prove it!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "fcrSy3"
+        "npc": "We'll need... a ritual!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "I2vhhF"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Ooh I love rituals!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "pr0eGd"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "*sigh*",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "-jG29p"
+        "npc": "Find any texts with powers from the gods.",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "O1-kQ7"
+        "npc": "When the seal ebbs we shall begin.",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "ui-o1o"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Shall we get started, Master?",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "Ddhas_"
+        "npc": "Patience. These things cannot be rushed.",
+        "presentation": "overhead"
       }
     ],
     "starting-the-fight": [
       {
-        "type": "unavailable",
-        "id": "5LpX2W"
+        "npc": "We have company!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "8C5Gf5"
+        "npc": "Search for the books, I'll handle this interruption.",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "J9Tzg-"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Yes, Master!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "j6O-2Y"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Ritual time!",
+        "presentation": "overhead"
       }
     ],
     "elemental-empowerment": [
@@ -139,52 +175,72 @@
         "id": "HkBMXi"
       },
       {
-        "type": "unavailable",
-        "id": "yTZqV9"
+        "type": "line",
+        "speaker": "Dagon'hai",
+        "text": "I'll feed the flames!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "HqFAym"
+        "type": "line",
+        "speaker": "Dagon'hai",
+        "text": "I'll guide the flow!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "KlpdiM"
+        "type": "line",
+        "speaker": "Dagon'hai",
+        "text": "I'll focus the winds!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "JHBEGu"
+        "type": "line",
+        "speaker": "Dagon'hai",
+        "text": "I'll strengthen the bond!",
+        "presentation": "overhead"
       }
     ],
     "elemental-empowerment-interrupted": [
       {
-        "type": "unavailable",
-        "id": "1SUh4V"
+        "type": "line",
+        "speaker": "Dagon'hai",
+        "text": "Argh!",
+        "presentation": "overhead"
       }
     ],
     "tome-empowerment": [
+      {
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "What have we here?",
+        "presentation": "overhead"
+      },
       {
         "type": "unavailable",
         "id": "LpYiTR"
       },
       {
-        "type": "unavailable",
-        "id": "hnRBhU"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Saradominist zeal, feed the flame!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "mtN26x"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Bandosian strength, feed the flame!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "HP8q0q"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Zamorak empowers us!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "9YyKnb"
-      },
-      {
-        "type": "unavailable",
-        "id": "GCSMfE"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Zamorak fuels us!",
+        "presentation": "overhead"
       }
     ],
     "tome-empowerment-interrupted": [
@@ -197,46 +253,52 @@
     ],
     "rituals-are-not-interrupted": [
       {
-        "type": "unavailable",
-        "id": "lsAfdG"
+        "type": "line",
+        "speaker": "Dagon'hai",
+        "text": "Ever closer to ultimate power!",
+        "presentation": "overhead"
       }
     ],
     "disrupting-the-ritual": [
       {
-        "type": "unavailable",
-        "id": "StF3CC"
+        "npc": "The power of Zamorak protects us!",
+        "presentation": "overhead"
       }
     ],
     "the-ritual-is-a-success": [
       {
-        "type": "unavailable",
-        "id": "82S3NE"
+        "npc": "Life and death, at our command!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "hB9suF"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "Guthix's power, now Zamorak's!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "6-MsrZ"
+        "npc": "No survivors!",
+        "presentation": "overhead"
       }
     ],
     "the-ritual-fails": [
       {
-        "type": "unavailable",
-        "id": "m4C7lV"
+        "npc": "You incompetent fools!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "L3fzru"
+        "type": "line",
+        "speaker": "Dagon'hai Monk",
+        "text": "AAARRGGH!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "MxuA_A"
+        "npc": "We cannot fail!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "_Xoc_v"
+        "npc": "This power will be ours!",
+        "presentation": "overhead"
       }
     ]
   }

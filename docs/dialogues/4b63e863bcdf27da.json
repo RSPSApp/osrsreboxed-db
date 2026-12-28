@@ -544,8 +544,14 @@
     ],
     "the-box-of-presents-talking-to-angela-after-delivering-the-three-presents-angela-periodically": [
       {
-        "type": "unavailable",
-        "id": "IWw5Ec"
+        "type": "line",
+        "speaker": "Angela",
+        "text": "Moo!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          17016,
+          17018
+        ]
       }
     ],
     "the-box-of-presents-talking-to-anti-santa-in-angela-s-house-after-delivering-the-three-presents": [
