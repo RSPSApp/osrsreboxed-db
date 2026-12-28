@@ -364,7 +364,7 @@
                                     "steps": [
                                       {
                                         "type": "call",
-                                        "branch": "jump-c199b1767b2442b5"
+                                        "branch": "jump-2ad2c0165b9593ad"
                                       }
                                     ]
                                   }
@@ -441,22 +441,19 @@
                 "player": "What is that noticeboard for?"
               },
               {
-                "type": "unavailable",
-                "id": "klOh6k"
+                "npc": "It lets you view any of your S.T.A.S.H units that you have built around Gielinor."
               },
               {
                 "player": "Oh that seems really useful! It's a bit of a shame I need to come here everytime to check though."
               },
               {
-                "type": "unavailable",
-                "id": "4mBWch"
+                "npc": "Well it's just a board with some notes on it. I'm sure you could figure something out."
               },
               {
                 "player": "I suppose you're right, I don't suppose you have a spare one I could buy off you to save me the hassle?"
               },
               {
-                "type": "unavailable",
-                "id": "laQtIG"
+                "npc": "No, but I could write down the instructions to make one. Then all you'd need is a house with a study to build it in, and a bolt of cloth."
               },
               {
                 "type": "choice",
@@ -470,8 +467,7 @@
                         "text": "If the player doesn't have enough coins:",
                         "steps": [
                           {
-                            "type": "unavailable",
-                            "id": "NZwU7r"
+                            "npc": "I'm not giving it away for free, 500 coins is just covering my expenses!"
                           },
                           {
                             "type": "end"
@@ -484,8 +480,7 @@
                         "text": "If the player's inventory is full",
                         "steps": [
                           {
-                            "type": "unavailable",
-                            "id": "hsQScs"
+                            "npc": "You don't have enough space for it."
                           },
                           {
                             "type": "end"
@@ -498,8 +493,7 @@
                         "text": "If the player has enough coins and an empty inventory slot:",
                         "steps": [
                           {
-                            "type": "unavailable",
-                            "id": "zwGig9"
+                            "npc": "Here you go."
                           },
                           {
                             "type": "action",
@@ -524,8 +518,7 @@
                     "text": "No",
                     "steps": [
                       {
-                        "type": "unavailable",
-                        "id": "ZM61lG"
+                        "npc": "Alright, feel free to carry on using mine."
                       },
                       {
                         "type": "end"
@@ -853,27 +846,24 @@
         ]
       }
     ],
-    "jump-c199b1767b2442b5": [
+    "jump-2ad2c0165b9593ad": [
       {
         "player": "What is that noticeboard for?"
       },
       {
-        "type": "unavailable",
-        "id": "klOh6k"
+        "npc": "It lets you view any of your S.T.A.S.H units that you have built around Gielinor."
       },
       {
         "player": "Oh that seems really useful! It's a bit of a shame I need to come here everytime to check though."
       },
       {
-        "type": "unavailable",
-        "id": "4mBWch"
+        "npc": "Well it's just a board with some notes on it. I'm sure you could figure something out."
       },
       {
         "player": "I suppose you're right, I don't suppose you have a spare one I could buy off you to save me the hassle?"
       },
       {
-        "type": "unavailable",
-        "id": "laQtIG"
+        "npc": "No, but I could write down the instructions to make one. Then all you'd need is a house with a study to build it in, and a bolt of cloth."
       },
       {
         "type": "choice",
@@ -887,8 +877,7 @@
                 "text": "If the player doesn't have enough coins:",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "NZwU7r"
+                    "npc": "I'm not giving it away for free, 500 coins is just covering my expenses!"
                   },
                   {
                     "type": "end"
@@ -901,8 +890,7 @@
                 "text": "If the player's inventory is full",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "hsQScs"
+                    "npc": "You don't have enough space for it."
                   },
                   {
                     "type": "end"
@@ -915,8 +903,7 @@
                 "text": "If the player has enough coins and an empty inventory slot:",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "zwGig9"
+                    "npc": "Here you go."
                   },
                   {
                     "type": "action",
@@ -941,8 +928,7 @@
             "text": "No",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "ZM61lG"
+                "npc": "Alright, feel free to carry on using mine."
               },
               {
                 "type": "end"

@@ -4319,8 +4319,7 @@
                 "text": "If Throne of Miscellania has been completed:",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "UKmoQr"
+                    "player": "I've already got a marriage lined up, thanks."
                   }
                 ],
                 "id": "Cw8Ces"

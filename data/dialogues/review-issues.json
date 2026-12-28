@@ -4956,18 +4956,8 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 71,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Cabin Boy Jenkins''' What ye' want, Cap'n?"
-    },
-    {
       "line": 86,
       "reason": "Transcript missing"
-    },
-    {
-      "line": 99,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Cabin Boy Jenkins''' Woooo wooo wooooo woooo."
     },
     {
       "line": 117,
@@ -22584,16 +22574,6 @@
       "raw": "{{tact|continues}}"
     },
     {
-      "line": 79,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mazchna''' He will be made to pay, my friend, and I assure you, when the day of his reckoning comes, I will be there."
-    },
-    {
-      "line": 81,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mazchna''' Then we will fight, side by side, my friend. We will fight in honour of Turael and Duradel, and we will see them avenged!"
-    },
-    {
       "line": 90,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -27261,13 +27241,6 @@
       "text": "Missing standard dialogue - should be near identical to other tree patch farmers"
     }
   ],
-  "Transcript:Private Paldon": [
-    {
-      "line": 5,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Private Paldon''' Shhh. Don't talk to me."
-    }
-  ],
   "Transcript:Probita": [
     {
       "line": 12,
@@ -27557,18 +27530,6 @@
       "line": 16,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
-    }
-  ],
-  "Transcript:Quetzin": [
-    {
-      "line": 13,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Quetzin ''' {{overhead|Eeeep!}}"
-    },
-    {
-      "line": 14,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Quetzin ''' {{overhead|*Whistle*}}"
     }
   ],
   "Transcript:Quiz Master": [
@@ -31844,23 +31805,6 @@
       "line": 244,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|previous}}"
-    }
-  ],
-  "Transcript:Smol Heredit": [
-    {
-      "line": 43,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Smol Heredit''' {{overhead|Gah}}"
-    },
-    {
-      "line": 44,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Smol Heredit''' {{overhead|Ha!}}"
-    },
-    {
-      "line": 45,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Smol Heredit''' {{overhead|Hng!}}"
     }
   ],
   "Transcript:Snowflake": [
@@ -36399,41 +36343,6 @@
       "line": 77,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|below}}"
-    },
-    {
-      "line": 91,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' It lets you view any of your S.T.A.S.H units that you have built around Gielinor."
-    },
-    {
-      "line": 93,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' Well it's just a board with some notes on it. I'm sure you could figure something out."
-    },
-    {
-      "line": 95,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' No, but I could write down the instructions to make one. Then all you'd need is a house with a study to build it in, and a bolt of cloth."
-    },
-    {
-      "line": 99,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' I'm not giving it away for free, 500 coins is just covering my expenses!"
-    },
-    {
-      "line": 102,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' You don't have enough space for it."
-    },
-    {
-      "line": 105,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' Here you go."
-    },
-    {
-      "line": 110,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Watson''' Alright, feel free to carry on using mine."
     }
   ],
   "Transcript:Weave": [
@@ -40069,16 +39978,6 @@
     {
       "line": 345,
       "reason": "Transcript missing"
-    },
-    {
-      "line": 394,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Sandwich lady''' It's a nice change to be invited to a party as a guest, not as the caterer."
-    },
-    {
-      "line": 397,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Sandwich lady''' The food's not bad. I love parties - they're a great chance to restock my tray while keeping my costs down."
     }
   ],
   "Transcript:2015 Midsummer event": [
@@ -40586,36 +40485,6 @@
     {
       "line": 479,
       "reason": "Transcript missing"
-    },
-    {
-      "line": 521,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald''' {{overhead|Get outta here!}}"
-    },
-    {
-      "line": 527,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Hans''' {{overhead|Hahaha who does this mugger think he is?}}"
-    },
-    {
-      "line": 528,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Kaylee''' {{overhead|Yeaaaaah!}}"
-    },
-    {
-      "line": 533,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald''' {{overhead|You're a joke!}}"
-    },
-    {
-      "line": 534,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Crunchy''' {{overhead|My granny can dance better than that!}}"
-    },
-    {
-      "line": 540,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Hans''' {{overhead|We love you Pete!}}"
     },
     {
       "line": 566,
@@ -46486,16 +46355,6 @@
       "raw": "{{tact|previous}}"
     },
     {
-      "line": 341,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Shop keeper/Shop assistant''' Can I help you at all?"
-    },
-    {
-      "line": 352,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Shop keeper/Shop assistant''' Sheesh, sure, you can have a tinderbox if it'll stop you raving like that!"
-    },
-    {
       "line": 373,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
@@ -48506,16 +48365,6 @@
       "line": 660,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 680,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Champion of Scabaras''' {{overhead|We are born in the shadows!}}"
-    },
-    {
-      "line": 683,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Champion of Scabaras''' {{overhead|The children of Scabaras are eternal!}}"
     },
     {
       "line": 692,
@@ -61105,11 +60954,6 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 876,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player''' I've already got a marriage lined up, thanks."
-    },
-    {
       "line": 914,
       "reason": "Unresolved dialogue reference",
       "raw": "{{Tact|continues}}"
@@ -64551,16 +64395,6 @@
       "raw": "{{tact|previous}}"
     },
     {
-      "line": 100,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Emily''' Mmmmm... the secret is in the gold. Drop a gold coin into asgarnian ale and you'll get this weird golden ale that the dwarves seem to love, I think they're genetically attracted to gold."
-    },
-    {
-      "line": 104,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Emily''' Your loss! Next customer please!"
-    },
-    {
       "line": 136,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -65335,11 +65169,6 @@
       "line": 16,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
-    },
-    {
-      "line": 74,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Holgart''' Superb, this looks great."
     },
     {
       "line": 208,
@@ -71209,11 +71038,6 @@
       "line": 995,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|other}}"
-    },
-    {
-      "line": 1015,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''[Tonali Archer/Tonali Warrior]''' The crypt is under attack! It must be defended!"
     },
     {
       "line": 1104,

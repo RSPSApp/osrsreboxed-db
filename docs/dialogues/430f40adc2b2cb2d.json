@@ -410,8 +410,18 @@
             "player": "Yes, I have some here."
           },
           {
-            "type": "unavailable",
-            "id": "Gq26Ow"
+            "type": "line",
+            "speaker": "Holgart",
+            "text": "Superb, this looks great.",
+            "speaker_ids": [
+              5068,
+              5069,
+              5070,
+              5072,
+              5073,
+              7324,
+              7789
+            ]
           },
           {
             "type": "action",

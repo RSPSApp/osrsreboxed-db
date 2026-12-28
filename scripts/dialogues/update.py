@@ -188,6 +188,40 @@ def speaker_label(raw):
     return None
 
 
+BOLD_LEAD = re.compile(r"'''(.*?)'''\s*(.*)", re.S)
+LIST_LEAD = re.compile(r"\s*\*+\s*(?:\{\{anchor\|[^{}]*\}\}\s*)*", re.I)
+# {{overhead}} is always speech, whoever its bold label names.
+OVERHEAD_ONLY = re.compile(r"\{\{\s*overhead\s*\|.*\}\}", re.I | re.S)
+
+
+def labelled_speakers(lines):
+    """Names a transcript's list lines label with a colon ("* **Name:** Hello.")."""
+    speakers = set()
+    for line in lines:
+        bullet = LIST_LEAD.match(line)
+        speech = BOLD_LEAD.match(line, bullet.end()) if bullet else None
+        label = speaker_label(speech[1]) if speech else None
+        if label:
+            speakers.add(label)
+    return speakers
+
+
+def speaker_without_colon(label, text, speakers):
+    """The speaker of a list line whose bold label lacks its colon ("* **Name** Hello.").
+
+    Only a name the page gives as a speaker counts, or any name before an {{overhead}}
+    line. Other bold text (a heading, a stage direction) and a colon written outside the
+    bold are left alone.
+    """
+    label = clean(label).strip()
+    if not label or not text or text.startswith(":"):
+        return None
+    known = {speaker.casefold() for speaker in speakers}
+    if label.casefold() in known or OVERHEAD_ONLY.fullmatch(text.strip()):
+        return label
+    return None
+
+
 RANDOM_DRAW = re.compile(
     r"A random dialogue is selected, (one|two|three|four|five|six|\d+) times?, "
     r"non-repeating, from the following:"
@@ -232,7 +266,7 @@ def bare_actor_emote(raw, actors):
     return None
 
 
-def parse_step(raw, issues, line, actors=()):
+def parse_step(raw, issues, line, actors=(), speakers=()):
     code = mw.parse(str(raw))
     anchors = []
     for template in code.filter_templates(recursive=False):
@@ -244,11 +278,13 @@ def parse_step(raw, issues, line, actors=()):
                 anchors.append(anchor)
         code.replace(template, "")
     if anchors:
-        node = parse_step(str(code).strip(), issues, line, actors)
+        node = parse_step(str(code).strip(), issues, line, actors, speakers)
         node["_anchors"] = anchors
         return node
-    speech = re.fullmatch(r"'''(.*?)'''\s*(.*)", raw, re.S)
+    speech = BOLD_LEAD.fullmatch(raw)
     speaker = speaker_label(speech[1]) if speech else None
+    if speech and speaker is None and speakers:
+        speaker = speaker_without_colon(speech[1], speech[2], speakers)
     if speaker is not None:
         text = clean(speech[2])
         node = dict(type="line", speaker=speaker, text=text)
@@ -1033,6 +1069,7 @@ def parse_npc(name, raw, nav_templates=None):
     )
     poem = None
     source_lines = raw.splitlines()
+    speakers = actors | labelled_speakers(source_lines)
     last_content_line = max(
         (number for number, text in enumerate(source_lines, 1) if text.strip()),
         default=0,
@@ -1111,7 +1148,9 @@ def parse_npc(name, raw, nav_templates=None):
             continue
         if not bullet:
             current["_prose"].append((number, line))
-        node = node_override or parse_step(body, issues, number, actors)
+        node = node_override or parse_step(
+            body, issues, number, actors, speakers if bullet else ()
+        )
         while stack and stack[-1][0] >= depth:
             stack.pop()
         if stack:

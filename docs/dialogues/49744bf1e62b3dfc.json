@@ -1640,8 +1640,9 @@
     ],
     "collecting-mementos-at-the-general-store": [
       {
-        "type": "unavailable",
-        "id": "-lqMnp"
+        "type": "line",
+        "speaker": "Shop keeper/Shop assistant",
+        "text": "Can I help you at all?"
       },
       {
         "type": "choice",
@@ -1685,8 +1686,9 @@
                     "text": "Please give me a tinderbox."
                   },
                   {
-                    "type": "unavailable",
-                    "id": "6vAayA"
+                    "type": "line",
+                    "speaker": "Shop keeper/Shop assistant",
+                    "text": "Sheesh, sure, you can have a tinderbox if it'll stop you raving like that!"
                   },
                   {
                     "type": "message",

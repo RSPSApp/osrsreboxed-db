@@ -3333,14 +3333,26 @@
     ],
     "the-ruins-of-ullek-the-champion-of-scabaras-shadow-rift-attack": [
       {
-        "type": "unavailable",
-        "id": "E46S1g"
+        "type": "line",
+        "speaker": "Champion of Scabaras",
+        "text": "We are born in the shadows!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          11482,
+          11483
+        ]
       }
     ],
     "the-ruins-of-ullek-the-champion-of-scabaras-shadow-flames-attack": [
       {
-        "type": "unavailable",
-        "id": "6Y_4jv"
+        "type": "line",
+        "speaker": "Champion of Scabaras",
+        "text": "The children of Scabaras are eternal!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          11482,
+          11483
+        ]
       }
     ],
     "the-ruins-of-ullek-talking-to-mehhar-after-killing-the-high-priest-of-scabaras": [
