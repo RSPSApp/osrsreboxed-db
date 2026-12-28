@@ -322,7 +322,10 @@ refusal; it starts `at` that refusal, not at the one-chicken option. Kamen's
 "Well maybe a good meal?" menu in Underground Pass (after the brew is refused)
 writes both options as a bare `above`; they start `at` the "Okay then." and
 "No thanks." bodies of his earlier food-sale menu, which makes the same offer
-with the same labels.
+with the same labels. King Vargas's "Recommend Prince Brand for heir?" answers with
+a bare `above`; "Yes, Your Majesty." starts `at` the same answer to "Recommend
+Princess Astrid for heir?" just above it, not at the earlier approval menu's
+"As you wish. Good luck!".
 
 `{{tact|continue|X}}` keeps the name X. When conditions of one run continue to an
 `{{Anchor|X}}` that the Wiki writes straight after the run's last condition's own
