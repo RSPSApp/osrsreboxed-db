@@ -32,8 +32,8 @@
     ],
     "standard-dialogue-after-completing-the-2026-christmas-event-overhead-dialogue": [
       {
-        "type": "unavailable",
-        "id": "UzRYOW"
+        "npc": "Moo!",
+        "presentation": "overhead"
       }
     ]
   }

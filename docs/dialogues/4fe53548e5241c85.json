@@ -854,8 +854,14 @@
         "id": "WCY189"
       },
       {
-        "type": "unavailable",
-        "id": "uNSAx7"
+        "type": "line",
+        "speaker": "Volf Olafson",
+        "text": "We should head to the north east, if we want to make it to Weissmere.",
+        "presentation": "overhead",
+        "speaker_ids": [
+          4489,
+          16983
+        ]
       },
       {
         "type": "random",
@@ -864,8 +870,14 @@
             "text": "Dialogue 1:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "LwTP1q"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "I wonder if dad will come home once we find this treasure...",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           },
@@ -873,8 +885,14 @@
             "text": "Dialogue 2:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "l88iNC"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "Full speed ahead! Ulfric's treasure awaits us!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           },
@@ -882,8 +900,14 @@
             "text": "Dialogue 3:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "JCR5Q9"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "I hope these ships are packed with treasure!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           }
@@ -894,8 +918,14 @@
         "text": "When sailing in the wrong direction:",
         "steps": [
           {
-            "type": "unavailable",
-            "id": "p2a-PV"
+            "type": "line",
+            "speaker": "Volf Olafson",
+            "text": "You are going the wrong way, Weissmere is to the north east.",
+            "presentation": "overhead",
+            "speaker_ids": [
+              4489,
+              16983
+            ]
           }
         ],
         "id": "B5odhx"
@@ -911,8 +941,14 @@
                 "text": "Dialogue 1:",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "fCblwR"
+                    "type": "line",
+                    "speaker": "Volf Olafson",
+                    "text": "Just let me off here... I'm going to dive to find the treasure...",
+                    "presentation": "overhead",
+                    "speaker_ids": [
+                      4489,
+                      16983
+                    ]
                   }
                 ]
               },
@@ -920,8 +956,14 @@
                 "text": "Dialogue 2:",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "slgR6E"
+                    "type": "line",
+                    "speaker": "Volf Olafson",
+                    "text": "A golden axe! Just beneath the water... Can you see it?",
+                    "presentation": "overhead",
+                    "speaker_ids": [
+                      4489,
+                      16983
+                    ]
                   }
                 ]
               },
@@ -929,8 +971,14 @@
                 "text": "Dialogue 3:",
                 "steps": [
                   {
-                    "type": "unavailable",
-                    "id": "DFj0zi"
+                    "type": "line",
+                    "speaker": "Volf Olafson",
+                    "text": "Over there... Just put the boat onto the rocks...",
+                    "presentation": "overhead",
+                    "speaker_ids": [
+                      4489,
+                      16983
+                    ]
                   }
                 ]
               }
@@ -951,8 +999,14 @@
             "text": "Dialogue 1:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "NYfEi7"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "Don't worry about docking... Just leave the boat here...",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           },
@@ -960,8 +1014,14 @@
             "text": "Dialogue 2:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "2kHtOa"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "What do you think caused all of the ships to wreck?",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           }
@@ -1126,8 +1186,14 @@
             "text": "Dialogue 1:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "baxULk"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "Maybe you're hiding something...",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           },
@@ -1135,8 +1201,14 @@
             "text": "Dialogue 2:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "Q3k1LI"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "Oh, what's that?",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           },
@@ -1144,8 +1216,14 @@
             "text": "Dialogue 3:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "YyeH6b"
+                "type": "line",
+                "speaker": "Volf Olafson",
+                "text": "Any treasure over here?",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  4489,
+                  16983
+                ]
               }
             ]
           }
@@ -1535,8 +1613,14 @@
         "player": "Stay behind me and try not to get hurt."
       },
       {
-        "type": "unavailable",
-        "id": "Tp6NUP"
+        "type": "line",
+        "speaker": "Volf Olafson",
+        "text": "No, this can't be it...",
+        "presentation": "overhead",
+        "speaker_ids": [
+          4489,
+          16983
+        ]
       }
     ],
     "back-in-rellekka": [

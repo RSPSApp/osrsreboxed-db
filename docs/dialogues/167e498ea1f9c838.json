@@ -4548,8 +4548,7 @@
             "text": "Can you introduce me to Old Man Ral?",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "Sw2Gji"
+                "player": "Can you introduce me to Old Man Ral?"
               },
               {
                 "type": "line",

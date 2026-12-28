@@ -1450,11 +1450,6 @@
       "line": 2,
       "reason": "Incomplete source",
       "text": "check what she says after the event ends"
-    },
-    {
-      "line": 18,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Angela: {{Overhead|Moo!}}"
     }
   ],
   "Transcript:Anleif": [
@@ -5294,113 +5289,6 @@
       "raw": "Cap'n Izzy No-Beard hands you another hood for your skillcape."
     }
   ],
-  "Transcript:Capt' Arnav": [
-    {
-      "line": 63,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|'Ello ther, [player name]!}}"
-    },
-    {
-      "line": 64,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|I knows somethin' you should knows, [player name].}}"
-    },
-    {
-      "line": 65,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|Did you hear me, [player name]?}}"
-    },
-    {
-      "line": 66,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|Shiver me' timbers, are you ignoring me???}}"
-    },
-    {
-      "line": 67,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|Parley wi' me, my old fruit!}}"
-    },
-    {
-      "line": 68,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|You'd better start listenin', young [dog/lassie]!!}}"
-    },
-    {
-      "line": 69,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|This be your last chance, [player name]!!}}"
-    },
-    {
-      "line": 70,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|Right, have it your way then, matey!!!}}"
-    },
-    {
-      "line": 76,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': Ah, hello there, [laddie/lassie]! Did ye know that your little farmin' patch there is the exact spot where I once buried an old treasure chest of mine."
-    },
-    {
-      "line": 77,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': Problem is, these old hands o'mine aren't as useful as they used t'be, and the lock on that chest is a little bit too fiddly for ol' Cap'n Arnav. Could you help me out?"
-    },
-    {
-      "line": 78,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player''': Yes, I'll help you unlock your chest."
-    },
-    {
-      "line": 79,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': There are three columns. What you need to do for me is to match up each picture with the word underneath the column, and then unlock the chest. Well - good luck to you, matey."
-    },
-    {
-      "line": 83,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|Arrr! I wants me treasure!}}"
-    },
-    {
-      "line": 87,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': Ah, well done matey, that's the right combination. Here, have a little somethin' for helpin' me out."
-    },
-    {
-      "line": 91,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': Arrr! That be nowhere near close! Did ye not listen the first time around?"
-    },
-    {
-      "line": 92,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player''': Sorry, I must have misunderstood your instructions. Could I hear them again please?"
-    },
-    {
-      "line": 93,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': Right, right. What you need to do is click on the arrows to roll the cylinders round to the different items."
-    },
-    {
-      "line": 94,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': When the items in the middle row all match the words written under the column then you'll have solved the lock."
-    },
-    {
-      "line": 95,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': Is that a little clearer?"
-    },
-    {
-      "line": 96,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player''': Certainly, let me try again."
-    },
-    {
-      "line": 100,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Capt' Arnav''': {{overhead|That's the wrong combination, that is!!!}}"
-    }
-  ],
   "Transcript:Captain": [
     {
       "line": 15,
@@ -8152,269 +8040,14 @@
       "text": "Missing Dialogue for Dagon'hai Elder"
     },
     {
-      "line": 6,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Ah, the Book of Life and Death.}}"
-    },
-    {
-      "line": 7,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|What does it do?}}"
-    },
-    {
-      "line": 8,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Gives us power, of course!}}"
-    },
-    {
-      "line": 9,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|What kind of power?}}"
-    },
-    {
-      "line": 10,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|The power of Life and Death itself!}}"
-    },
-    {
-      "line": 11,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Don't you pay attention?}}"
-    },
-    {
-      "line": 12,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Hey!}}"
-    },
-    {
-      "line": 13,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Silence!}}"
-    },
-    {
-      "line": 14,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Um, how do we get it?}}"
-    },
-    {
-      "line": 15,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|It does seem pretty well sealed.}}"
-    },
-    {
-      "line": 16,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|I can see that...}}"
-    },
-    {
-      "line": 17,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|What if we blast it?}}"
-    },
-    {
-      "line": 18,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Blast it?!}}"
-    },
-    {
-      "line": 19,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|It's ancient Guthixian magic! How would}}"
-    },
-    {
-      "line": 20,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|I have it!}}"
-    },
-    {
-      "line": 21,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|We'll overload it using the power contained in this very Archive!}}"
-    },
-    {
-      "line": 22,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Sort of like blasting it?}}"
-    },
-    {
-      "line": 23,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|...}}"
-    },
-    {
-      "line": 24,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|You're lucky we're understaffed...}}"
-    },
-    {
-      "line": 25,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|I'm a valuable asset!}}"
-    },
-    {
-      "line": 26,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Well it's time to prove it!}}"
-    },
-    {
-      "line": 27,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|We'll need... a ritual!}}"
-    },
-    {
-      "line": 28,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Ooh I love rituals!}}"
-    },
-    {
-      "line": 29,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|*sigh*}}"
-    },
-    {
-      "line": 30,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Find any texts with powers from the gods.}}"
-    },
-    {
-      "line": 31,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|When the seal ebbs we shall begin.}}"
-    },
-    {
-      "line": 32,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Shall we get started, Master?}}"
-    },
-    {
-      "line": 33,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Patience. These things cannot be rushed.}}"
-    },
-    {
-      "line": 36,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|We have company!}}"
-    },
-    {
-      "line": 37,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Search for the books, I'll handle this interruption.}}"
-    },
-    {
-      "line": 38,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Yes, Master!}}"
-    },
-    {
-      "line": 39,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Ritual time!}}"
-    },
-    {
       "line": 42,
       "reason": "Unrecognised markup retained",
       "raw": "''One of the trio will attempt the spell, selecting from one of the four below.''"
     },
     {
-      "line": 43,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai: {{Overhead|I'll feed the flames!}}"
-    },
-    {
-      "line": 44,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai: {{Overhead|I'll guide the flow!}}"
-    },
-    {
-      "line": 45,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai: {{Overhead|I'll focus the winds!}}"
-    },
-    {
-      "line": 46,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai: {{Overhead|I'll strengthen the bond!}}"
-    },
-    {
-      "line": 49,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai: {{Overhead|Argh!}}"
-    },
-    {
-      "line": 52,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|What have we here?}}"
-    },
-    {
       "line": 54,
       "reason": "Unrecognised markup retained",
       "raw": "''Selects from one of the following''"
-    },
-    {
-      "line": 55,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Saradominist zeal, feed the flame!}}"
-    },
-    {
-      "line": 56,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Bandosian strength, feed the flame!}}"
-    },
-    {
-      "line": 57,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Zamorak empowers us!}}"
-    },
-    {
-      "line": 58,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Zamorak fuels us!}}"
-    },
-    {
-      "line": 63,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai: {{Overhead|Ever closer to ultimate power!}}"
-    },
-    {
-      "line": 66,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|The power of Zamorak protects us!}}"
-    },
-    {
-      "line": 69,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|Life and death, at our command!}}"
-    },
-    {
-      "line": 70,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{overhead|Guthix's power, now Zamorak's!}}"
-    },
-    {
-      "line": 71,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{overhead|No survivors!}}"
-    },
-    {
-      "line": 74,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{Overhead|You incompetent fools!}}"
-    },
-    {
-      "line": 75,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Monk: {{Overhead|AAARRGGH!}}"
-    },
-    {
-      "line": 76,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{Overhead|We cannot fail!}}"
-    },
-    {
-      "line": 77,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Dagon'hai Elder: {{Overhead|This power will be ours!}}"
     }
   ],
   "Transcript:Dakh'thoulan Aegis": [
@@ -18202,21 +17835,6 @@
       "line": 80,
       "reason": "Incomplete source",
       "text": "Missing lots of dialogue"
-    },
-    {
-      "line": 100,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Jolly Jim: {{overhead|I'm gonna be haulin' up the biggest catch ye've ever laid eyes on!}}'''"
-    },
-    {
-      "line": 102,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Jolly Jim: {{overhead|Woaaah, look at the size o' that fish!}}'''"
-    },
-    {
-      "line": 104,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Jolly Jim: {{overhead|This net doesn't look like it's at the right depth, Captain.}}'''"
     }
   ],
   "Transcript:Jorral": [
@@ -34388,26 +34006,6 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 71,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: Let's talk about my quest."
-    },
-    {
-      "line": 72,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Tomas Lawry: Very well. How goes things?"
-    },
-    {
-      "line": 73,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: I'm still working on it."
-    },
-    {
-      "line": 74,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Tomas Lawry: Well come back to me once you have the Queen of Thieves."
-    },
-    {
       "line": 77,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -45006,51 +44604,6 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 1243,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|We are the Easter carrots! Carrots!}}"
-    },
-    {
-      "line": 1244,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Orange and full of the joys of spring!}}"
-    },
-    {
-      "line": 1245,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Easter is here, it's time to frolic!}}"
-    },
-    {
-      "line": 1246,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Watch us carrots do our thing!}}"
-    },
-    {
-      "line": 1247,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Woo!}}"
-    },
-    {
-      "line": 1249,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Orange, rooty, nice and juicy!}}"
-    },
-    {
-      "line": 1250,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Pop out of the ground and then we sing!}}"
-    },
-    {
-      "line": 1251,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Whilst sun is warm we dance about!}}"
-    },
-    {
-      "line": 1252,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player, Glanton, Rinder, Eggus Manus''': {{overhead|Easter joy we hope to bring!}}"
-    },
-    {
       "line": 1270,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -45238,11 +44791,6 @@
       "line": 80,
       "reason": "Unrecognised markup retained",
       "raw": "</pre>"
-    },
-    {
-      "line": 166,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Angela: {{Overhead|Moo!}}"
     }
   ],
   "Transcript:2026 Easter event": [
@@ -46781,11 +46329,6 @@
       "line": 172,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 179,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: {{Overhead|Brassica bless these crops to grow in your name!}}"
     },
     {
       "line": 212,
@@ -50447,11 +49990,6 @@
       "line": 470,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 472,
-      "reason": "Unrecognised markup retained",
-      "raw": "* '''Player:''' Can you introduce me to Old Man Ral?"
     },
     {
       "line": 474,
@@ -59658,11 +59196,6 @@
       "raw": "{{tact|other}}"
     },
     {
-      "line": 1278,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: AM NOT!"
-    },
-    {
       "line": 1638,
       "reason": "Unrecognised markup retained",
       "raw": "''(Talking to 'Sticky' Sanders, 'Lecherous' Lee, 'Eagle-eye' Shultz, Jack Sails, Murky Pat, Jenny Blade, First mate 'Davey-boy', Tommy 2-times, 'Picarron' Pete, 'Beedy-eye' Jones, 'Betty' B.Boppin, 'Beefy' Burns:)''"
@@ -61107,59 +60640,14 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 413,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Look! There she is!}}"
-    },
-    {
-      "line": 431,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Outlaw: {{Overhead|A human helping a goblin? You're a disgrace!}}"
-    },
-    {
-      "line": 432,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Outlaw: {{Overhead|H.A.M. will get rid of people like you!}}"
-    },
-    {
       "line": 434,
       "reason": "Unrecognised markup retained",
       "raw": "{{Overhead|Stupid human. You no meant to use flashy magic. Do other far away hits.}}"
     },
     {
-      "line": 436,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Stupid human. You meant to do far away hits.}}"
-    },
-    {
       "line": 495,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 516,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Look! That him!}}"
-    },
-    {
-      "line": 533,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Outlaw: {{Overhead|My faith protects me!}}"
-    },
-    {
-      "line": 534,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Ha! Stupid thief pray to stop stabs, but he can't stop magic as well!}}"
-    },
-    {
-      "line": 536,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot''': {{Overhead|Stupid human. You meant to use fancy magic.}}"
-    },
-    {
-      "line": 538,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Mudfoot: {{Overhead|Stupid human. You meant to use fancy magic. Let me do close up hits.}}"
     },
     {
       "line": 578,
@@ -63622,16 +63110,6 @@
   ],
   "Transcript:Rag and Bone Man III": [
     {
-      "line": 84,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: {{Overhead|You know what... I'm done with this! I'm going to go give that old man a piece of my mind!}}"
-    },
-    {
-      "line": 89,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player: {{Overhead|I'm done with these bones! Time to give that old man a piece of my mind!}}"
-    },
-    {
       "line": 97,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|below}}"
@@ -63640,36 +63118,6 @@
       "line": 155,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continue}}"
-    },
-    {
-      "line": 251,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald: {{Overhead|Clear off!}}"
-    },
-    {
-      "line": 253,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald: {{Overhead|This is a disgrace!}}"
-    },
-    {
-      "line": 255,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''King Roald: {{Overhead|Deal with this!}}"
-    },
-    {
-      "line": 353,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Wizard Traiborn: {{Overhead|Really now? Another thingummywut?}}"
-    },
-    {
-      "line": 355,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Wizard Traiborn: {{Overhead|Look at all the thingummywuts down here!}}"
-    },
-    {
-      "line": 357,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Wizard Traiborn: {{Overhead|Looks like those thingummywuts have been at it again!}}"
     },
     {
       "line": 510,
@@ -72842,71 +72290,6 @@
       "raw": "{{tact|above}}"
     },
     {
-      "line": 170,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|We should head to the north east, if we want to make it to Weissmere.}}"
-    },
-    {
-      "line": 173,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|I wonder if dad will come home once we find this treasure...}}"
-    },
-    {
-      "line": 175,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Full speed ahead! Ulfric's treasure awaits us!}}"
-    },
-    {
-      "line": 177,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|I hope these ships are packed with treasure!}}"
-    },
-    {
-      "line": 179,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|You are going the wrong way, Weissmere is to the north east.}}"
-    },
-    {
-      "line": 183,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Just let me off here... I'm going to dive to find the treasure...}}"
-    },
-    {
-      "line": 185,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|A golden axe! Just beneath the water... Can you see it?}}"
-    },
-    {
-      "line": 187,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Over there... Just put the boat onto the rocks...}}"
-    },
-    {
-      "line": 191,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Don't worry about docking... Just leave the boat here...}}"
-    },
-    {
-      "line": 193,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|What do you think caused all of the ships to wreck?}}"
-    },
-    {
-      "line": 229,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Maybe you're hiding something...}}"
-    },
-    {
-      "line": 231,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Oh, what's that?}}"
-    },
-    {
-      "line": 233,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|Any treasure over here?}}"
-    },
-    {
       "line": 311,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
@@ -72915,11 +72298,6 @@
       "line": 321,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|above}}"
-    },
-    {
-      "line": 326,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Volf Olafson: {{Overhead|No, this can't be it...}}"
     },
     {
       "line": 465,
@@ -74229,16 +73607,6 @@
       "line": 968,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|initial}}"
-    },
-    {
-      "line": 998,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player''': {{overhead|I really should get my commorb before trying that.}}"
-    },
-    {
-      "line": 1050,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Player''': {{overhead|That's it, it all makes sense now!}}"
     },
     {
       "line": 1090,
@@ -76373,21 +75741,6 @@
       "line": 75,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continue}}"
-    },
-    {
-      "line": 82,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Assassin 1: {{overhead|Now!}}"
-    },
-    {
-      "line": 83,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Assassin 2: {{overhead|I'm on it!}}"
-    },
-    {
-      "line": 84,
-      "reason": "Unrecognised markup retained",
-      "raw": "'''Assassin 2: {{overhead|Nothing personal, adventurer!}}"
     },
     {
       "line": 94,

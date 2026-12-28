@@ -5522,8 +5522,8 @@
     ],
     "the-pages-using-swamp-paste-on-the-pages-without-the-commorb": [
       {
-        "type": "unavailable",
-        "id": "98KkU2"
+        "player": "I really should get my commorb before trying that.",
+        "presentation": "overhead"
       }
     ],
     "the-pages-using-swamp-paste-on-the-pages": [
@@ -5768,8 +5768,8 @@
     ],
     "the-pages-gluing-the-page-together": [
       {
-        "type": "unavailable",
-        "id": "dVh6X4"
+        "player": "That's it, it all makes sense now!",
+        "presentation": "overhead"
       }
     ],
     "crafting-the-runes-shaping-a-rune": [

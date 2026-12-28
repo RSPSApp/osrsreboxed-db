@@ -206,19 +206,32 @@ def labelled_speakers(lines):
     return speakers
 
 
-def speaker_without_colon(label, text, speakers):
-    """The speaker of a list line whose bold label lacks its colon ("* **Name** Hello.").
+# A bold label closed after the speech, or never: "'''Name: Hello.", "'''Name: Hello.'''".
+OPEN_BOLD = re.compile(
+    r"'''((?:(?!''').)+?):\s*((?:(?!''').)+?)\s*(?:''')?\s*", re.S
+)
+# A second bullet between the list's own and the label: "** * '''Name:''' Hello."
+STRAY_BULLET = re.compile(r"\*\s+(?=''')")
 
-    Only a name the page gives as a speaker counts, or any name before an {{overhead}}
-    line. Other bold text (a heading, a stage direction) and a colon written outside the
-    bold are left alone.
+
+def misformed_speech(raw, speakers):
+    """(speaker, text) of a list line whose bold label is written wrong, or None.
+
+    The colon is missing ("'''Name''' Hello.") or outside the bold ("'''Name''': Hello."),
+    or the bold runs on over the speech ("'''Name: Hello."). Only a name the page gives as
+    a speaker counts, or any name before an {{overhead}} line; other bold text is a heading
+    or a stage direction.
     """
-    label = clean(label).strip()
-    if not label or not text or text.startswith(":"):
+    speech = OPEN_BOLD.fullmatch(raw) or BOLD_LEAD.fullmatch(raw)
+    if not speech:
+        return None
+    label = clean(speech[1]).strip()
+    text = speech[2].removeprefix(":").strip()
+    if not label or not text:
         return None
     known = {speaker.casefold() for speaker in speakers}
-    if label.casefold() in known or OVERHEAD_ONLY.fullmatch(text.strip()):
-        return label
+    if label.casefold() in known or OVERHEAD_ONLY.fullmatch(text):
+        return label, text
     return None
 
 
@@ -281,14 +294,16 @@ def parse_step(raw, issues, line, actors=(), speakers=()):
         node = parse_step(str(code).strip(), issues, line, actors, speakers)
         node["_anchors"] = anchors
         return node
+    raw = STRAY_BULLET.sub("", raw, count=1) if raw.startswith("*") else raw
     speech = BOLD_LEAD.fullmatch(raw)
     speaker = speaker_label(speech[1]) if speech else None
-    if speech and speaker is None and speakers:
-        speaker = speaker_without_colon(speech[1], speech[2], speakers)
+    words = speech[2] if speech else ""
+    if speaker is None and speakers:
+        speaker, words = misformed_speech(raw, speakers) or (None, "")
     if speaker is not None:
-        text = clean(speech[2])
+        text = clean(words)
         node = dict(type="line", speaker=speaker, text=text)
-        styled = clean(speech[2], colours=True)
+        styled = clean(words, colours=True)
         if styled != text:
             node["styled"] = styled
         if "{{overhead" in raw.lower():

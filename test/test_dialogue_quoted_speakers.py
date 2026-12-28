@@ -171,14 +171,37 @@ def test_bold_speaker_without_a_colon_is_the_speaker_the_page_names():
     ]
 
 
+def test_a_speaker_whose_bold_is_closed_in_the_wrong_place_still_speaks():
+    assert lines_of(
+        "==Standard dialogue==\n"
+        "* '''Gary:''' Hello.\n"
+        "* '''Gary''': Who's there?\n"
+        "* '''Watson: Here: take it.\n"
+        "* '''Crunchy: {{overhead|*Whistle*}}\n"
+        "* '''Crunchy: {{overhead|*Whistle*}}'''\n"
+        "* '''Gary, Crunchy''': {{overhead|Woo!}}\n"
+        "* * '''Gary:''' Bye.\n"
+    ) == [
+        ("Gary", "Hello."),
+        ("Gary", "Who's there?"),
+        ("Watson", "Here: take it."),
+        ("Crunchy", "*Whistle*"),
+        ("Crunchy", "*Whistle*"),
+        ("Gary, Crunchy", "Woo!"),
+        ("Gary", "Bye."),
+    ]
+
+
 def test_other_bold_text_without_a_colon_is_not_speech():
     assert lines_of(
         "==Standard dialogue==\n"
         "* '''Gary:''' Hello.\n"
         "* '''Note''' This only happens once.\n"
+        "* '''Note''': This only happens once.\n"
+        "* '''Note: this only happens once.\n"
         "* '''Gary'''\n"
         "'''Gary''' is a ghost.\n"
-    ) == [("Gary", "Hello."), "unparsed", "unparsed", "unparsed"]
+    ) == [("Gary", "Hello.")] + ["unparsed"] * 5
 
 
 def test_exported_speech_without_a_colon_keeps_its_speaker():

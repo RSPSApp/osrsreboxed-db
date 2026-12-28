@@ -472,8 +472,8 @@
     ],
     "starting-off-after-collecting-2-bones": [
       {
-        "type": "unavailable",
-        "id": "RGsV-P"
+        "player": "You know what... I'm done with this! I'm going to go give that old man a piece of my mind!",
+        "presentation": "overhead"
       },
       {
         "player": "You know what... I'm done with this! I'm going to go give that old man a piece of my mind!"
@@ -481,8 +481,8 @@
     ],
     "starting-off-with-each-additional-bone-drop-received": [
       {
-        "type": "unavailable",
-        "id": "s06v61"
+        "player": "I'm done with these bones! Time to give that old man a piece of my mind!",
+        "presentation": "overhead"
       },
       {
         "player": "I'm done with these bones! Time to give that old man a piece of my mind!"
@@ -1275,8 +1275,19 @@
             "text": "Dialogue 1:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "TzE0E-"
+                "type": "line",
+                "speaker": "King Roald",
+                "text": "Clear off!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  1399,
+                  4163,
+                  5215,
+                  8042,
+                  11019,
+                  12621,
+                  16902
+                ]
               }
             ]
           },
@@ -1284,8 +1295,19 @@
             "text": "Dialogue 2:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "id3_9K"
+                "type": "line",
+                "speaker": "King Roald",
+                "text": "This is a disgrace!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  1399,
+                  4163,
+                  5215,
+                  8042,
+                  11019,
+                  12621,
+                  16902
+                ]
               }
             ]
           },
@@ -1293,8 +1315,19 @@
             "text": "Dialogue 3:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "_Qbx2J"
+                "type": "line",
+                "speaker": "King Roald",
+                "text": "Deal with this!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  1399,
+                  4163,
+                  5215,
+                  8042,
+                  11019,
+                  12621,
+                  16902
+                ]
               }
             ]
           }
@@ -1776,8 +1809,14 @@
             "text": "Dialogue 1:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "IpgKya"
+                "type": "line",
+                "speaker": "Wizard Traiborn",
+                "text": "Really now? Another thingummywut?",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  5081,
+                  16906
+                ]
               }
             ]
           },
@@ -1785,8 +1824,14 @@
             "text": "Dialogue 2:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "8vIS4k"
+                "type": "line",
+                "speaker": "Wizard Traiborn",
+                "text": "Look at all the thingummywuts down here!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  5081,
+                  16906
+                ]
               }
             ]
           },
@@ -1794,8 +1839,14 @@
             "text": "Dialogue 3:",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "pBEpLf"
+                "type": "line",
+                "speaker": "Wizard Traiborn",
+                "text": "Looks like those thingummywuts have been at it again!",
+                "presentation": "overhead",
+                "speaker_ids": [
+                  5081,
+                  16906
+                ]
               }
             ]
           }
