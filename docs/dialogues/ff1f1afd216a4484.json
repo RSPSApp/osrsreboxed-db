@@ -20,12 +20,12 @@
     ],
     "overhead-dialogue-battling-another-pet-in-the-arena-in-the-menagerie": [
       {
-        "type": "unavailable",
-        "id": "wOv4L7"
+        "npc": "Eeeep!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "NslUg7"
+        "npc": "*Whistle*",
+        "presentation": "overhead"
       }
     ]
   }

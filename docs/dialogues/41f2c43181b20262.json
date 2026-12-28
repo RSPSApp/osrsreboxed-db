@@ -1802,8 +1802,12 @@
             "text": "Dialogue 2",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "gSjnd_"
+                "type": "line",
+                "speaker": "Sandwich lady",
+                "text": "It's a nice change to be invited to a party as a guest, not as the caterer.",
+                "speaker_ids": [
+                  5510
+                ]
               }
             ]
           },
@@ -1811,8 +1815,12 @@
             "text": "Dialogue 3",
             "steps": [
               {
-                "type": "unavailable",
-                "id": "r85Zyo"
+                "type": "line",
+                "speaker": "Sandwich lady",
+                "text": "The food's not bad. I love parties - they're a great chance to restock my tray while keeping my costs down.",
+                "speaker_ids": [
+                  5510
+                ]
               }
             ]
           }

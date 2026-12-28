@@ -1,4 +1,5 @@
 import json
+import re
 
 import config
 from scripts.dialogues import update
@@ -143,3 +144,56 @@ def test_cached_darkness_of_hallowvale_bush_scene_keeps_the_werewolves():
     assert not any(
         isinstance(step, dict) and step.get("type") == "unavailable" for step in steps
     )
+
+
+def lines_of(source):
+    parsed = update.parse_npc("Watson", source, nav_templates=set())
+    return [
+        (node["speaker"], node["text"]) if node["type"] == "line" else node["type"]
+        for node in parsed["variants"]["standard-dialogue"]["steps"]
+    ]
+
+
+def test_bold_speaker_without_a_colon_is_the_speaker_the_page_names():
+    assert lines_of(
+        "==Standard dialogue==\n"
+        "* '''Gary:''' Hello.\n"
+        "* '''Gary''' Who's there?\n"
+        "* '''Watson''' Here you go.\n"
+        "* {{anchor|thanks}}'''Player''' Thanks.\n"
+        "* '''Crunchy ''' {{overhead|*Whistle*}}\n"
+    ) == [
+        ("Gary", "Hello."),
+        ("Gary", "Who's there?"),
+        ("Watson", "Here you go."),
+        ("Player", "Thanks."),
+        ("Crunchy", "*Whistle*"),
+    ]
+
+
+def test_other_bold_text_without_a_colon_is_not_speech():
+    assert lines_of(
+        "==Standard dialogue==\n"
+        "* '''Gary:''' Hello.\n"
+        "* '''Note''' This only happens once.\n"
+        "* '''Gary'''\n"
+        "'''Gary''' is a ghost.\n"
+    ) == [("Gary", "Hello."), "unparsed", "unparsed", "unparsed"]
+
+
+def test_exported_speech_without_a_colon_keeps_its_speaker():
+    records = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8")
+    )
+    mazchna = json.dumps(records["Mazchna"])
+    assert '{"npc": "He will be made to pay, my friend, and I assure you' in mazchna
+    assert '{"npc": "Then we will fight, side by side, my friend.' in mazchna
+    assert '"unavailable"' not in mazchna
+    # The Red Reef's display headings are bold prose, not a speaker.
+    displays = [
+        steps
+        for key, steps in records["The Red Reef"]["variants"].items()
+        if re.search(r"inspecting-the-\w+-display$", key)
+    ]
+    assert len(displays) == 4
+    assert all(steps[0]["type"] == "unavailable" for steps in displays)

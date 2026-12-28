@@ -315,15 +315,13 @@
                 "player": "About Lucien..."
               },
               {
-                "type": "unavailable",
-                "id": "PjwFd1"
+                "npc": "He will be made to pay, my friend, and I assure you, when the day of his reckoning comes, I will be there."
               },
               {
                 "player": "So will I, Mazchna."
               },
               {
-                "type": "unavailable",
-                "id": "G6ZVuB"
+                "npc": "Then we will fight, side by side, my friend. We will fight in honour of Turael and Duradel, and we will see them avenged!"
               }
             ],
             "id": "KrQMU9"

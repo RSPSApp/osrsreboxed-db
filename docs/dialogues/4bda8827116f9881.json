@@ -216,8 +216,7 @@
     ],
     "at-port-as-a-crew-member-with-ghostspeak": [
       {
-        "type": "unavailable",
-        "id": "Bu7A94"
+        "npc": "What ye' want, Cap'n?"
       },
       {
         "type": "choice",
@@ -323,8 +322,7 @@
     ],
     "at-port-as-a-crew-member-without-ghostspeak": [
       {
-        "type": "unavailable",
-        "id": "w-L7IV"
+        "npc": "Woooo wooo wooooo woooo."
       },
       {
         "type": "message",

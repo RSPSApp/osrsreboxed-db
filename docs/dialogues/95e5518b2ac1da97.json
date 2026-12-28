@@ -5875,8 +5875,9 @@
     ],
     "crypt-assault-talking-to-servius-talking-to-a-tonali-archer-or-tonali-warrior-outside-of-the-crypt-of-tonali-before-entering-it-for-the-first-time": [
       {
-        "type": "unavailable",
-        "id": "j6xm1q"
+        "type": "line",
+        "speaker": "[Tonali Archer/Tonali Warrior]",
+        "text": "The crypt is under attack! It must be defended!"
       }
     ],
     "crypt-assault-entering-the-temple": [

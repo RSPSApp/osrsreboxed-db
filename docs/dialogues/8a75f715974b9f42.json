@@ -427,8 +427,12 @@
                                         "id": "jgX9Nd"
                                       },
                                       {
-                                        "type": "unavailable",
-                                        "id": "t5dgKt"
+                                        "type": "line",
+                                        "speaker": "Emily",
+                                        "text": "Mmmmm... the secret is in the gold. Drop a gold coin into asgarnian ale and you'll get this weird golden ale that the dwarves seem to love, I think they're genetically attracted to gold.",
+                                        "speaker_ids": [
+                                          1315
+                                        ]
                                       }
                                     ],
                                     "id": "cb-Mx3"
@@ -442,8 +446,12 @@
                                     "player": "Sorry, no deal."
                                   },
                                   {
-                                    "type": "unavailable",
-                                    "id": "n52Q8v"
+                                    "type": "line",
+                                    "speaker": "Emily",
+                                    "text": "Your loss! Next customer please!",
+                                    "speaker_ids": [
+                                      1315
+                                    ]
                                   }
                                 ]
                               }

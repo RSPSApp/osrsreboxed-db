@@ -2604,8 +2604,19 @@
         ]
       },
       {
-        "type": "unavailable",
-        "id": "YjDNk8"
+        "type": "line",
+        "speaker": "King Roald",
+        "text": "Get outta here!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          1399,
+          4163,
+          5215,
+          8042,
+          11019,
+          12621,
+          16902
+        ]
       },
       {
         "type": "line",
@@ -2649,12 +2660,19 @@
         ]
       },
       {
-        "type": "unavailable",
-        "id": "jp-vgl"
+        "type": "line",
+        "speaker": "Hans",
+        "text": "Hahaha who does this mugger think he is?",
+        "presentation": "overhead",
+        "speaker_ids": [
+          3105
+        ]
       },
       {
-        "type": "unavailable",
-        "id": "Bb5UQr"
+        "type": "line",
+        "speaker": "Kaylee",
+        "text": "Yeaaaaah!",
+        "presentation": "overhead"
       },
       {
         "type": "line",
@@ -2696,12 +2714,25 @@
         ]
       },
       {
-        "type": "unavailable",
-        "id": "qaKGMM"
+        "type": "line",
+        "speaker": "King Roald",
+        "text": "You're a joke!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          1399,
+          4163,
+          5215,
+          8042,
+          11019,
+          12621,
+          16902
+        ]
       },
       {
-        "type": "unavailable",
-        "id": "JfQ23G"
+        "type": "line",
+        "speaker": "Crunchy",
+        "text": "My granny can dance better than that!",
+        "presentation": "overhead"
       },
       {
         "type": "line",
@@ -2741,8 +2772,13 @@
         "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "f3lD2P"
+        "type": "line",
+        "speaker": "Hans",
+        "text": "We love you Pete!",
+        "presentation": "overhead",
+        "speaker_ids": [
+          3105
+        ]
       },
       {
         "type": "line",

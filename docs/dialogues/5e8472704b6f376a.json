@@ -106,16 +106,16 @@
     ],
     "overhead-dialogue-battling-another-pet-in-the-arena-in-the-menagerie": [
       {
-        "type": "unavailable",
-        "id": "tHPk9v"
+        "npc": "Gah",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "AaxsaE"
+        "npc": "Ha!",
+        "presentation": "overhead"
       },
       {
-        "type": "unavailable",
-        "id": "JE2cOF"
+        "npc": "Hng!",
+        "presentation": "overhead"
       }
     ]
   }
