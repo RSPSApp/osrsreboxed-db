@@ -223,6 +223,43 @@ def item_id_lookup(name: str, bucketname: str = None):
     return None
 
 
+def load_new_items() -> dict:
+    """Read the shop items a game update added after the item database's revision.
+
+    Each entry names the item, its ID, the revision of its Wiki page and the
+    recordings (revision/recording, line and inventory gameval) that show it in a
+    shop. When the item database holds the item, the dump stops so the entry is
+    removed instead of standing beside the database.
+
+    :return: normalized item name -> item ID.
+    """
+    path = Path(config.DATA_SHOPS_PATH / "shop-new-items.json")
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as source:
+        entries = json.load(source)
+    if not isinstance(entries, dict):
+        raise ValueError("New shop items must be keyed by item name")
+    known_ids = {item.id for item in ALL_ITEMS}
+    new_items = {}
+    for name, entry in entries.items():
+        if (
+            not isinstance(entry, dict)
+            or set(entry) != {"id", "wiki_revision", "sources"}
+            or type(entry["id"]) is not int
+            or type(entry["wiki_revision"]) is not int
+            or not isinstance(entry["sources"], list)
+            or not entry["sources"]
+        ):
+            raise ValueError(f"Invalid new shop item: {name}")
+        if entry["id"] in known_ids or item_id_lookup(name) is not None:
+            raise ValueError(
+                f"Stale new shop item: {name}; the item database has it, remove the entry"
+            )
+        new_items[normalize_item_name(name)] = entry["id"]
+    return new_items
+
+
 def fetch() -> None:
     """Fetch shop items by parsing StoreLine templates from shop pages.
 
@@ -718,6 +755,8 @@ def parse_shop_items(shop_name: str, wikitext: str) -> list:
         item_data = parse_storeline_params(params_str)
         if item_data and "name" in item_data and item_data["name"]:
             item_id = item_id_lookup(item_data["name"], item_data.get("bucketname"))
+            if item_id is None:
+                item_id = load_new_items().get(normalize_item_name(item_data["name"]))
             if item_id is not None:
                 # Added stock repeats the rows it does not change; keep the
                 # shop's own row and append only the items the section adds.

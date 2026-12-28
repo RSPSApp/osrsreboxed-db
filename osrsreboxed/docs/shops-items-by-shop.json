@@ -11252,6 +11252,24 @@
                 "sell": "21000"
             },
             {
+                "id": 34766,
+                "stock": 30,
+                "restock_time": 20,
+                "sell": "45"
+            },
+            {
+                "id": 34769,
+                "stock": 30,
+                "restock_time": 20,
+                "sell": "45"
+            },
+            {
+                "id": 34772,
+                "stock": 30,
+                "restock_time": 20,
+                "sell": "45"
+            },
+            {
                 "id": 22364,
                 "stock": 100,
                 "restock_time": 1,

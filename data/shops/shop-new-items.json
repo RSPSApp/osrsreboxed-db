@@ -1,0 +1,35 @@
+{
+    "Painted shortsword": {
+        "id": 34766,
+        "wiki_revision": 15399060,
+        "sources": [
+            {
+                "recording": "243/975843",
+                "line": 11014,
+                "inventory": "aprilfoolshorseshop"
+            }
+        ]
+    },
+    "Painted kiteshield": {
+        "id": 34769,
+        "wiki_revision": 15399059,
+        "sources": [
+            {
+                "recording": "243/975843",
+                "line": 11015,
+                "inventory": "aprilfoolshorseshop"
+            }
+        ]
+    },
+    "Painted shortbow": {
+        "id": 34772,
+        "wiki_revision": 15399061,
+        "sources": [
+            {
+                "recording": "243/975843",
+                "line": 11016,
+                "inventory": "aprilfoolshorseshop"
+            }
+        ]
+    }
+}
