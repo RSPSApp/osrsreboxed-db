@@ -4954,8 +4954,13 @@
                     "steps": [
                       {
                         "type": "jump",
-                        "reference": "above",
-                        "id": "KnMrqg"
+                        "id": "KnMrqg",
+                        "steps": [
+                          {
+                            "type": "call",
+                            "branch": "jump-3b8e12e60b43caed"
+                          }
+                        ]
                       }
                     ]
                   },
@@ -7095,6 +7100,22 @@
         "speaker_ids": [
           3667,
           3919
+        ]
+      },
+      {
+        "type": "end"
+      }
+    ],
+    "jump-3b8e12e60b43caed": [
+      {
+        "player": "Yes, Your Majesty."
+      },
+      {
+        "type": "line",
+        "speaker": "King Vargas",
+        "text": "As you wish. I will pay heed to your recommendation.",
+        "speaker_ids": [
+          3668
         ]
       },
       {

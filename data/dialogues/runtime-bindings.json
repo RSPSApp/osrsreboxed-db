@@ -429,6 +429,14 @@
       }
     }
   },
+  "Throne of Miscellania": {
+    "navigation": {
+      "Transcript:Throne of Miscellania#after-gaining-trust-or-agreeing-to-marry-changing-heirs-dialogue/node:0e570ba4ef9b1321": {
+        "expected": "above",
+        "at": "Transcript:Throne of Miscellania#after-gaining-trust-or-agreeing-to-marry-changing-heirs-dialogue/node:0eee296eaa21f6c1"
+      }
+    }
+  },
   "Malcolm": {
     "navigation": {
       "Transcript:Malcolm#standard-dialogue/node:ddb3bb15e203ddc2": {

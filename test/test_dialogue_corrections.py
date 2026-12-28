@@ -1796,6 +1796,29 @@ def test_pirate_pete_dock_lift_continues_into_the_lift_menu():
     assert [option["text"] for option in menu["options"]][:2] == ["Okay!", "Not now"]
 
 
+def test_king_vargas_heeds_a_recommendation_of_either_heir():
+    # Prince Brand's "Yes, Your Majesty." is a bare "{{tact|above}}": Princess Astrid's answer in the
+    # same menu (runtime-bindings navigation anchor), not the approval menu's "As you wish. Good luck!".
+    record = json.loads((config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8"))["Throne of Miscellania"]
+
+    def played(steps):
+        for step in steps:
+            if step.get("type") == "call":
+                yield from played(record["branches"][step["branch"]])
+            elif step.get("type") == "jump":
+                assert "reference" not in step
+                yield from played(step["steps"])
+            elif step.get("type") != "end":
+                yield step.get("player", step.get("text"))
+
+    menu = record["variants"]["after-gaining-trust-or-agreeing-to-marry-changing-heirs-dialogue"][0]
+    for option in menu["options"][:2]:
+        yes = option["steps"][-1]["options"][0]
+        assert list(played(yes["steps"])) == [
+            "Yes, Your Majesty.", "As you wish. I will pay heed to your recommendation.",
+        ], option["text"]
+
+
 def test_candle_seller_haggled_purchase_reaches_the_coin_check():
     # Both "All right, you win, I'll buy a candle." answers end in a bare "{{tact|above}}": the sale
     # under "Yes please." (runtime-bindings navigation anchors, resumed after that line so it is not
