@@ -199848,6 +199848,78 @@
         "unknown1": false,
         "zbuf": true
     },
+    "7533": {
+        "id": 7533,
+        "name": "<col=00ffff>Abyssal portal</col>",
+        "size": 4,
+        "models": [
+            32687
+        ],
+        "standingAnimation": -1,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": -1,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 256,
+        "heightScale": 128,
+        "renderPriority": 0,
+        "ambient": 0,
+        "contrast": 0,
+        "rotationSpeed": 32,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "8": 60,
+            "509": 2,
+            "46": -1,
+            "14": 2,
+            "510": "Abyssal Portal"
+        },
+        "category": 0,
+        "height": -1,
+        "stats": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "footprintSize": 204,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
     "7538": {
         "id": 7538,
         "name": "Vespine soldier",
@@ -201251,6 +201323,77 @@
             1
         ],
         "footprintSize": 256,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
+    "7568": {
+        "id": 7568,
+        "name": "<col=00ffff>Glowing crystal</col>",
+        "size": 4,
+        "models": [
+            32530
+        ],
+        "standingAnimation": -1,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": -1,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": false,
+        "combatLevel": 0,
+        "widthScale": 512,
+        "heightScale": 480,
+        "renderPriority": 0,
+        "ambient": 0,
+        "contrast": 0,
+        "rotationSpeed": 32,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "5": -5,
+            "6": 180,
+            "7": 180,
+            "46": -1
+        },
+        "category": 0,
+        "height": -1,
+        "stats": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "footprintSize": 204,
         "canHideForOverlap": false,
         "overlapTintHSL": 39188,
         "unknown1": false,
@@ -257266,6 +257409,89 @@
         "unknown1": false,
         "zbuf": true
     },
+    "11751": {
+        "id": 11751,
+        "name": "<col=00ffff>Obelisk</col>",
+        "size": 3,
+        "models": [
+            46308,
+            46302,
+            46318,
+            46317,
+            46314,
+            46313
+        ],
+        "standingAnimation": 9720,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": -1,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": false,
+        "combatLevel": 0,
+        "widthScale": 112,
+        "heightScale": 112,
+        "renderPriority": 1,
+        "ambient": 40,
+        "contrast": 60,
+        "rotationSpeed": 32,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "65": 0,
+            "3": 0,
+            "4": 0,
+            "5": 70,
+            "6": 70,
+            "7": 70,
+            "8": 50,
+            "10": 0,
+            "12": 0,
+            "509": 2,
+            "510": "Obelisk"
+        },
+        "category": 1701,
+        "height": -1,
+        "stats": [
+            200,
+            100,
+            150,
+            260,
+            100,
+            100
+        ],
+        "footprintSize": 153,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
     "11753": {
         "id": 11753,
         "name": "Elidinis' Warden",
@@ -269757,6 +269983,87 @@
             200,
             0,
             250
+        ],
+        "footprintSize": 51,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
+    "12334": {
+        "id": 12334,
+        "name": "<col=00ffff>Portal</col>",
+        "size": 1,
+        "models": [
+            37828
+        ],
+        "standingAnimation": 8456,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": -1,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "recolorToFind": [
+            -32541,
+            -32048,
+            -32192,
+            -32081
+        ],
+        "recolorToReplace": [
+            -3624,
+            -3632,
+            -3646,
+            -3661
+        ],
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 112,
+        "heightScale": 112,
+        "renderPriority": 0,
+        "ambient": 40,
+        "contrast": 44,
+        "rotationSpeed": 32,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "2312": 10,
+            "46": -1
+        },
+        "category": 0,
+        "height": -1,
+        "stats": [
+            1,
+            1,
+            1,
+            30,
+            1,
+            1
         ],
         "footprintSize": 51,
         "canHideForOverlap": false,
@@ -331718,6 +332025,79 @@
         "unknown1": false,
         "zbuf": true
     },
+    "16653": {
+        "id": 16653,
+        "name": "<col=00ffff>Animated Sword</col>",
+        "size": 3,
+        "models": [
+            62647
+        ],
+        "standingAnimation": 14707,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": 14707,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 128,
+        "heightScale": 128,
+        "renderPriority": 1,
+        "ambient": 0,
+        "contrast": 0,
+        "rotationSpeed": 0,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "5": 100,
+            "6": 100,
+            "7": 100,
+            "8": 100,
+            "2312": 10,
+            "46": -1
+        },
+        "category": 2573,
+        "height": 300,
+        "stats": [
+            1,
+            115,
+            1,
+            80,
+            1,
+            90
+        ],
+        "footprintSize": 153,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
     "16659": {
         "id": 16659,
         "name": "Archive Guardian",
@@ -331883,6 +332263,80 @@
             250
         ],
         "footprintSize": 256,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
+    "16662": {
+        "id": 16662,
+        "name": "<col=00ffff>Inert Guardian</col>",
+        "size": 2,
+        "models": [
+            62130,
+            62132
+        ],
+        "standingAnimation": 15024,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": -1,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": false,
+        "combatLevel": 0,
+        "widthScale": 128,
+        "heightScale": 128,
+        "renderPriority": 0,
+        "ambient": 30,
+        "contrast": 70,
+        "rotationSpeed": 32,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "5": 0,
+            "6": 20,
+            "7": -20,
+            "8": -20,
+            "2312": 10,
+            "46": -1
+        },
+        "category": 2575,
+        "height": -1,
+        "stats": [
+            1,
+            50,
+            1,
+            180,
+            1,
+            50
+        ],
+        "footprintSize": 102,
         "canHideForOverlap": false,
         "overlapTintHSL": 39188,
         "unknown1": false,
@@ -332294,6 +332748,80 @@
             2500,
             250,
             350
+        ],
+        "footprintSize": 153,
+        "canHideForOverlap": false,
+        "overlapTintHSL": 39188,
+        "unknown1": false,
+        "zbuf": true
+    },
+    "16676": {
+        "id": 16676,
+        "name": "<col=00ffff>The Blade</col>",
+        "size": 3,
+        "models": [
+            43034
+        ],
+        "standingAnimation": -1,
+        "idleRotateLeftAnimation": -1,
+        "idleRotateRightAnimation": -1,
+        "walkingAnimation": -1,
+        "rotate180Animation": -1,
+        "rotateLeftAnimation": -1,
+        "rotateRightAnimation": -1,
+        "runAnimation": -1,
+        "runRotate180Animation": -1,
+        "runRotateLeftAnimation": -1,
+        "runRotateRightAnimation": -1,
+        "crawlAnimation": -1,
+        "crawlRotate180Animation": -1,
+        "crawlRotateLeftAnimation": -1,
+        "crawlRotateRightAnimation": -1,
+        "idleAnimRestart": false,
+        "fullRecolor": -1,
+        "ops": {
+            "ops": [
+                null,
+                {
+                    "text": "Attack"
+                }
+            ],
+            "subOps": [],
+            "conditionalOps": [],
+            "conditionalSubOps": []
+        },
+        "isMinimapVisible": true,
+        "combatLevel": 0,
+        "widthScale": 250,
+        "heightScale": 280,
+        "renderPriority": 1,
+        "ambient": 0,
+        "contrast": 0,
+        "rotationSpeed": 0,
+        "varbitId": -1,
+        "varpIndex": -1,
+        "isInteractable": true,
+        "rotationFlag": true,
+        "isFollower": false,
+        "lowPriorityFollowerOps": false,
+        "params": {
+            "5": 150,
+            "6": 120,
+            "7": 10,
+            "8": 100,
+            "509": 0,
+            "14": 0,
+            "46": -1
+        },
+        "category": 2581,
+        "height": 900,
+        "stats": [
+            1,
+            250,
+            1,
+            1000,
+            1,
+            220
         ],
         "footprintSize": 153,
         "canHideForOverlap": false,
