@@ -363,6 +363,14 @@ class BuildMonster:
             )
             for suffix in suffixes:
                 for alias in aliases:
+                    # A version with no attributes of its own has none: the Wiki doesn't lend it
+                    # version 1's, as extract_infobox_value would (The Blade is no demon).
+                    if (
+                        proj_name == "attributes"
+                        and self.infobox_version_number is not None
+                        and not self.template.has(alias + suffix)
+                    ):
+                        continue
                     value = self.extract_infobox_value(self.template, alias + suffix)
                     if value is not None:
                         break

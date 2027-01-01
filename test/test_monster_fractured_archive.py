@@ -32,6 +32,10 @@ import config
         # Ocellus, phases 1 and 3
         (16674, {"max_hit": 36, "immune_venom": True}),
         (16677, {"max_hit": 30, "immune_venom": True}),
+        # The Blade, phase 2: only phases 1 and 3 list Demon, and it doesn't borrow theirs
+        (16674, {"attributes": ["demon"]}),
+        (16676, {"attributes": []}),
+        (16677, {"attributes": ["demon"]}),
         # Void Siphon and Void Augmenter, which do not attack
         (16679, {"attack_level": 1, "strength_level": 1, "ranged_level": 1}),
         (16680, {"max_hit": None, "attack_type": [], "attack_speed": None}),

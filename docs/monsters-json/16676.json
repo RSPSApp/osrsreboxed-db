@@ -18,9 +18,7 @@
     "venomous": false,
     "immune_poison": true,
     "immune_venom": true,
-    "attributes": [
-        "demon"
-    ],
+    "attributes": [],
     "category": [],
     "slayer_monster": false,
     "slayer_level": null,
