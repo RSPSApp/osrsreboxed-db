@@ -874,6 +874,53 @@ def _resolve_named_ref_links(
     ]
 
 
+def _ref_group_and_name(attrs: str) -> Optional[Tuple[str, str]]:
+    """The group and name of a ``<ref>`` that has both, or None."""
+    cleaned = attrs.strip().rstrip("/").strip()
+    tags = mwparserfromhell.parse(f"<ref {cleaned}/>").filter_tags()
+    if not tags:
+        return None
+    attributes = {
+        str(attribute.name).strip().lower(): str(attribute.value).strip()
+        for attribute in tags[0].attributes
+    }
+    group = attributes.get("group", "").strip("'\"").lower()
+    name = attributes.get("name", "").strip("'\"").strip()
+    return (group, name) if group and name else None
+
+
+def collect_other_group_row_notes(section_body: str) -> Dict[Tuple[str, str], str]:
+    """Named notes outside group d that a drop row of the section defines.
+
+    The row that defines one exports its text whatever the group, so the rows that
+    reuse it need it too: the Wyrm page writes its on-task rate on the dragon
+    shortsword in group a and reuses it on the next three rows. Group-d notes stay
+    with :func:`collect_named_drop_footnotes`.
+    """
+    notes: Dict[Tuple[str, str], str] = {}
+    for _, params in extract_templates(section_body, "DropsLine"):
+        for field in ("namenotes", "raritynotes"):
+            value = SELF_CLOSING_REF.sub("", params.get(field, ""))
+            for match in NAMED_REF.finditer(value):
+                key = _ref_group_and_name(match.group(1))
+                text = clean_wiki_notes(match.group(2))
+                if key and key[0] != "d" and text:
+                    notes.setdefault(key, text)
+    return notes
+
+
+def _reused_other_group_notes(
+    params: Dict[str, str], row_notes: Dict[Tuple[str, str], str]
+) -> List[str]:
+    """The notes of other groups a row reuses with a self-closing ``<ref/>``."""
+    keys = [
+        _ref_group_and_name(match.group(1))
+        for field in ("namenotes", "raritynotes")
+        for match in SELF_CLOSING_REF.finditer(params.get(field, ""))
+    ]
+    return [row_notes[key] for key in keys if key in row_notes]
+
+
 # Footnotes that make two adjacent rows one slot: "X and Y are dropped together".
 DROPPED_TOGETHER = re.compile(r"\bdrop(?:ped|s)?\s+together\b", re.I)
 # "6 uncut emeralds are dropped alongside 4 uncut sapphires", "... along with ...".
@@ -1814,6 +1861,7 @@ def _parse_drop_line(
     section: str,
     subsection: str,
     named_refs: Dict[str, str],
+    other_group_notes: Optional[Dict[Tuple[str, str], str]] = None,
 ) -> Optional[ParsedDrop]:
     name = params.get("name", "").strip()
     if not name:
@@ -1825,9 +1873,11 @@ def _parse_drop_line(
     quantity_note_values = parse_inline_note_fields(
         quantity_notes
     ) + _resolve_named_ref_links("", quantity_notes, named_refs)
-    row_notes = parse_inline_note_fields(
-        name_notes, rarity_notes
-    ) + _resolve_named_ref_links(name_notes, rarity_notes, named_refs)
+    row_notes = (
+        parse_inline_note_fields(name_notes, rarity_notes)
+        + _resolve_named_ref_links(name_notes, rarity_notes, named_refs)
+        + _reused_other_group_notes(params, other_group_notes or {})
+    )
     attached_notes = row_notes + quantity_note_values
     if _should_skip_f2p_drop(params, attached_notes):
         return None
@@ -2030,6 +2080,7 @@ def _parse_drops_from_body(
         section = _classify_section(heading)
         named_refs = collect_named_footnotes(section_body)
         source_refs = collect_named_drop_footnotes(section_body)
+        other_group_notes = collect_other_group_row_notes(section_body)
         bundle_refs = {
             name: text for name, text in source_refs.items() if _states_bundle(text)
         }
@@ -2038,7 +2089,9 @@ def _parse_drops_from_body(
         for section_bundle_ref, (_, params) in zip(
             section_bundle_refs, extract_templates(section_body, "DropsLine")
         ):
-            drop = _parse_drop_line(params, section, heading, named_refs)
+            drop = _parse_drop_line(
+                params, section, heading, named_refs, other_group_notes
+            )
             if drop:
                 drop.bundle_ref = (
                     bundle_ref_for(params, bundle_refs) or section_bundle_ref
