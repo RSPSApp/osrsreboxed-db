@@ -25,6 +25,21 @@ def parse_builder(properties, version=None):
 
 
 @pytest.mark.parametrize(
+    "properties, version, expected",
+    [
+        ("attributes1=Demon|attributes3=Demon", 1, ["demon"]),
+        ("attributes1=Demon|attributes3=Demon", 2, []),
+        ("attributes=Demon", 2, ["demon"]),
+        ("attributes1=Demon", None, ["demon"]),
+    ],
+)
+def test_a_version_does_not_borrow_version_one_attributes(
+    properties, version, expected
+):
+    assert parse_status(properties, version)["attributes"] == expected
+
+
+@pytest.mark.parametrize(
     "properties, expected",
     [
         ("poisonresistance=0|venomresistance=Poison", (False, True)),

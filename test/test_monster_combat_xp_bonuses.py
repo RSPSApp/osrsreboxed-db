@@ -225,13 +225,14 @@ def test_exceptions_replace_the_infobox(data):
     assert "7585" not in data["npcs"]
 
 
-def test_ocellus_second_phase_carries_the_cache_names(data):
+def test_ocellus_second_phase_carries_the_cache_name(data):
     assert data["npcs"]["16675"] == {
         "name": "null",
         "page": "Ocellus#Phase 2",
         "bonus": 12.5,
     }
-    assert data["npcs"]["16676"]["name"] == "<col=00ffff>The Blade</col>"
+    # The Blade has stats, so the formula gives its +12.5%.
+    assert "16676" not in data["npcs"]
 
 
 @pytest.mark.parametrize(
