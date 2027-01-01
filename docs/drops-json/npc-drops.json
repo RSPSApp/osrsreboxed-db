@@ -44574,7 +44574,10 @@
           "weight": 1,
           "out_of": 250,
           "rarity": 0.004,
-          "section": "Tertiary"
+          "section": "Tertiary",
+          "notes": [
+            "Only dropped in Ruins of Tapoyauik"
+          ]
         },
         {
           "item_id": 11286,
@@ -230862,7 +230865,10 @@
           "weight": 1,
           "out_of": 10000,
           "rarity": 0.0001,
-          "section": "Pre-roll"
+          "section": "Pre-roll",
+          "notes": [
+            "The rarity changes to 1/2,000 while on a wyrm Slayer task."
+          ]
         },
         {
           "item_id": 22804,
@@ -230875,7 +230881,10 @@
           "weight": 1,
           "out_of": 10000,
           "rarity": 0.0001,
-          "section": "Pre-roll"
+          "section": "Pre-roll",
+          "notes": [
+            "The rarity changes to 1/2,000 while on a wyrm Slayer task."
+          ]
         },
         {
           "item_id": 20849,
@@ -230888,7 +230897,10 @@
           "weight": 1,
           "out_of": 10000,
           "rarity": 0.0001,
-          "section": "Pre-roll"
+          "section": "Pre-roll",
+          "notes": [
+            "The rarity changes to 1/2,000 while on a wyrm Slayer task."
+          ]
         },
         {
           "item_id": 1357,
