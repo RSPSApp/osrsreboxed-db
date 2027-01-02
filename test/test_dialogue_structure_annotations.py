@@ -261,3 +261,49 @@ def test_sphinx_answer_options_keep_their_ids_choices_and_order():
 def test_annotation_leaves_unannotated_pages_unchanged():
     raw = "==Talk==\n* '''Guide:''' Hi.\n"
     assert update.apply_structure_annotations("Guide", raw) == raw
+
+
+def test_information_clerk_offers_no_beside_yes_and_thanks_lead_to_her_menu():
+    """Live offers "Yes, teach me something in those skills.|No", and after the thank-you her usual menu.
+
+    RSProx recording 960 (revision 235), ticks 1583 and 1594. The Wiki writes the thank-you at the
+    options' own depth, which cut "No" off into a menu of its own after it.
+    """
+    name = "Information clerk"
+    data = config.DATA_PATH / "dialogues"
+    page = json.loads((data / "wiki-pages.json").read_text(encoding="utf-8"))[
+        f"Transcript:{name}"
+    ]
+    fix = json.loads((data / "runtime-bindings.json").read_text(encoding="utf-8"))[
+        name
+    ]["structure"]
+    raw = update.apply_structure_annotations(
+        name, page["wikitext"], fix, page["revision"]
+    )
+    parsed = update.parse_npc(name, raw)["variants"]["standard-dialogue"]["steps"]
+    offer = parsed[0]["steps"][-1]
+    assert [option["text"] for option in offer["options"]] == [
+        "Yes, teach me something in those skills.",
+        "No",
+    ]
+    assert [step.get("text") for step in offer["options"][0]["steps"][-3:-1]] == [
+        "Wow, thanks.",
+        "You're most welcome. Now, is there anything else I can help you with?",
+    ]
+    assert offer["options"][0]["steps"][-1]["reference"] == "continue"
+
+
+def test_information_clerk_menu_follows_her_thanks_without_a_second_welcome():
+    """The thank-you's `continue` opens her menu (recording 960, ticks 1593 and 1594).
+
+    It would otherwise resume at the sibling condition for a player with no rewards left, whose
+    first line is "Welcome to Varrock Museum."
+    """
+    exported = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8")
+    )["Information clerk"]
+    offer = exported["variants"]["standard-dialogue"][0]["steps"][-1]
+    call = offer["options"][0]["steps"][-1]["steps"][0]
+    menu = exported["branches"][call["branch"]][0]
+    assert menu["type"] == "choice"
+    assert menu["options"][0]["text"] == "Take a map of the Museum"

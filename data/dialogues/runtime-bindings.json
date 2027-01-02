@@ -1156,5 +1156,33 @@
         "standard-dialogue-void-knight-outpost"
       ]
     }
+  },
+  "Information clerk": {
+    "navigation": {
+      "Transcript:Information clerk#standard-dialogue/node:b5b15e19e56fb190": {
+        "expected": "continue",
+        "at": "Transcript:Information clerk#standard-dialogue/node:cb9ec6d8c13e1742"
+      }
+    },
+    "structure": {
+      "revision": 15389947,
+      "lines": [
+        {
+          "line": 17,
+          "sha256": "85985d78b6fa71c9888ed3431c9cb10dbe033d3232731b01fcb4950e98fc6f77",
+          "depth": 3
+        },
+        {
+          "line": 18,
+          "sha256": "47b49c95adfddb3339fcb9dd0cdbfc45a52ff59d9efb167a8b12500232212c2b",
+          "depth": 3
+        },
+        {
+          "line": 19,
+          "sha256": "010f2c1ac1c5bf3eba481086d44c8df960fe9fc937c3ff87fb5cf3c5ae1cc6f5",
+          "depth": 3
+        }
+      ]
+    }
   }
 }

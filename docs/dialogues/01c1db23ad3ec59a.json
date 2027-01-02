@@ -158,8 +158,8 @@
             "id": "eDFsOt"
           },
           {
-            "text": "If the player has completed Swan Song:",
-            "condition": "",
+            "text": "Can I have some more bone seeds?",
+            "condition": "If the player has completed Swan Song:",
             "steps": [
               {
                 "player": "Can I have some more bone seeds?"
@@ -175,7 +175,7 @@
                     "type": "end"
                   }
                 ],
-                "id": "UsrP77"
+                "id": "dcsM6Y"
               },
               {
                 "type": "condition",
@@ -191,13 +191,13 @@
                     "type": "action",
                     "action": "receive",
                     "text": "bone seeds",
-                    "id": "QIVw0r"
+                    "id": "7zebjo"
                   }
                 ],
-                "id": "dH78Aq"
+                "id": "bSe5rk"
               }
             ],
-            "id": "HIQ7y9"
+            "id": "WY1P-s"
           },
           {
             "text": "... MORE ...",

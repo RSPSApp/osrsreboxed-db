@@ -21744,6 +21744,11 @@
   ],
   "Transcript:Malignius Mortifer": [
     {
+      "line": 47,
+      "reason": "Recovered positional option condition",
+      "raw": "{{topt|cond=|If the player has completed Swan Song:|Can I have some more bone seeds?}}"
+    },
+    {
       "line": 70,
       "reason": "Unresolved dialogue reference",
       "raw": "{{tact|continues}}"
