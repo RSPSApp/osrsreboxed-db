@@ -1158,6 +1158,12 @@
     }
   },
   "Information clerk": {
+    "navigation": {
+      "Transcript:Information clerk#standard-dialogue/node:b5b15e19e56fb190": {
+        "expected": "continue",
+        "at": "Transcript:Information clerk#standard-dialogue/node:cb9ec6d8c13e1742"
+      }
+    },
     "structure": {
       "revision": 15389947,
       "lines": [

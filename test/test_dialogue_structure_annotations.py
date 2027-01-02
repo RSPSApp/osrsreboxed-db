@@ -291,3 +291,19 @@ def test_information_clerk_offers_no_beside_yes_and_thanks_lead_to_her_menu():
         "You're most welcome. Now, is there anything else I can help you with?",
     ]
     assert offer["options"][0]["steps"][-1]["reference"] == "continue"
+
+
+def test_information_clerk_menu_follows_her_thanks_without_a_second_welcome():
+    """The thank-you's `continue` opens her menu (recording 960, ticks 1593 and 1594).
+
+    It would otherwise resume at the sibling condition for a player with no rewards left, whose
+    first line is "Welcome to Varrock Museum."
+    """
+    exported = json.loads(
+        (config.DOCS_PATH / "npc-dialogues.json").read_text(encoding="utf-8")
+    )["Information clerk"]
+    offer = exported["variants"]["standard-dialogue"][0]["steps"][-1]
+    call = offer["options"][0]["steps"][-1]["steps"][0]
+    menu = exported["branches"][call["branch"]][0]
+    assert menu["type"] == "choice"
+    assert menu["options"][0]["text"] == "Take a map of the Museum"
