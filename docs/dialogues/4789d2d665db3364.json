@@ -787,7 +787,12 @@
                 ]
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
           {
             "text": "Yes, I have more stone.",
             "steps": [
@@ -815,10 +820,10 @@
                       {
                         "type": "jump",
                         "reference": "continues",
-                        "id": "4Lin37"
+                        "id": "i5Jtlr"
                       }
                     ],
-                    "id": "teyOME"
+                    "id": "zoutGP"
                   },
                   {
                     "text": "Here's a medium 5 kg block.",
@@ -838,10 +843,10 @@
                       {
                         "type": "jump",
                         "reference": "continues",
-                        "id": "FqEDhe"
+                        "id": "P0UMeL"
                       }
                     ],
-                    "id": "kAy4qp"
+                    "id": "A3HN6Y"
                   },
                   {
                     "text": "Here's a small 2 kg block.",
@@ -861,10 +866,10 @@
                       {
                         "type": "jump",
                         "reference": "continues",
-                        "id": "fFbN6p"
+                        "id": "v9mTtk"
                       }
                     ],
-                    "id": "0K-Gyp"
+                    "id": "u0CUgt"
                   },
                   {
                     "text": "Here's a tiny 1 kg block.",
@@ -884,10 +889,10 @@
                       {
                         "type": "jump",
                         "reference": "continues",
-                        "id": "WzNnxN"
+                        "id": "9LD6KX"
                       }
                     ],
-                    "id": "pQQspU"
+                    "id": "ZPvGbl"
                   },
                   {
                     "text": "Why won't you take more than 20 kg of stone?",
@@ -947,10 +952,10 @@
                   {
                     "type": "action",
                     "text": "Continues above from \"I need...\"",
-                    "id": "Uy2MeT"
+                    "id": "vT3sor"
                   }
                 ],
-                "id": "OuWhWe"
+                "id": "JeAVar"
               },
               {
                 "type": "condition",
@@ -973,7 +978,7 @@
                     ]
                   }
                 ],
-                "id": "PkYWDq"
+                "id": "LE_nyB"
               }
             ]
           },

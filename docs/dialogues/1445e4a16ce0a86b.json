@@ -68,25 +68,20 @@
                       }
                     ],
                     "id": "UxJdWa"
+                  },
+                  {
+                    "player": "Wow, thanks."
+                  },
+                  {
+                    "npc": "You're most welcome. Now, is there anything else I can help you with?"
+                  },
+                  {
+                    "type": "jump",
+                    "reference": "continue",
+                    "id": "-YZSDE"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "player": "Wow, thanks."
-          },
-          {
-            "npc": "You're most welcome. Now, is there anything else I can help you with?"
-          },
-          {
-            "type": "jump",
-            "reference": "continue",
-            "id": "w0-DBc"
-          },
-          {
-            "type": "choice",
-            "options": [
+              },
               {
                 "text": "No",
                 "steps": [

@@ -370,12 +370,13 @@ def parse_step(raw, issues, line, actors=(), speakers=()):
                     )
                 )
             elif (
-                "cond" not in args
+                not args.get("cond")
                 and args.get("2")
                 and re.fullmatch(r"(?:If|When|Before|After|Unless|While)\b.*:", text)
             ):
                 # The condition written first without `cond=` (Elstan's "I have those marigolds for you." only
-                # while the player has them, in Transcript:Garden of Tranquillity).
+                # while the player has them, in Transcript:Garden of Tranquillity), or after an empty one
+                # (`{{topt|cond=|If the player has completed Swan Song:|...}}`, in Transcript:Malignius Mortifer).
                 node.update(text=args["2"], condition=text)
                 issues.append(
                     dict(
@@ -384,7 +385,7 @@ def parse_step(raw, issues, line, actors=(), speakers=()):
                         raw=raw,
                     )
                 )
-            if "cond" in args:
+            if args.get("cond"):
                 node["condition"] = args["cond"]
             if args.get("quest", "").casefold() == "no":
                 node["_shared"] = True
@@ -524,6 +525,29 @@ def clause_holds_option(node):
     return False
 
 
+# A random set's numbered alternative ("Dialogue 3").
+NUMBERED_ALTERNATIVE = re.compile(r"\s*Dialog\w*\s*\d+\b", re.I)
+
+
+def leaves_random_set(group, option_nodes, option):
+    """Whether an unnumbered option after numbered random alternatives starts the menu that follows them.
+
+    The Varrock Museum archaeologists write `{{trandom}}`, "Dialogue 1" to "Dialogue 5", then the
+    player's replies as plain `{{topt}}` lines at the same bullet depth.
+    """
+    return (
+        group["type"] == "random"
+        and bool(option_nodes)
+        and all(
+            NUMBERED_ALTERNATIVE.match(str(node.get("text", "")))
+            for node in option_nodes
+        )
+        and not NUMBERED_ALTERNATIVE.match(str(option.get("text", "")))
+        # "If the rumour is for a moonlight antelope:" is one more alternative (Guild Hunter Wolf).
+        and not str(option.get("text", "")).rstrip().endswith(":")
+    )
+
+
 def group_options(nodes, random_options=False):
     """Group menu alternatives.
 
@@ -571,6 +595,8 @@ def group_options(nodes, random_options=False):
                 while i < len(nodes):
                     sibling = nodes[i]
                     if sibling["type"] == "option":
+                        if leaves_random_set(group, option_nodes, sibling):
+                            break
                         option_nodes.append(sibling)
                         i += 1
                         continue

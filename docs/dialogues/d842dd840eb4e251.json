@@ -1194,7 +1194,12 @@
                 "id": "q6TyCa"
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "type": "choice",
+        "options": [
           {
             "text": "Yes, but I don't think you can help",
             "steps": [

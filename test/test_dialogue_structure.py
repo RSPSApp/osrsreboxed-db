@@ -842,6 +842,57 @@ def test_random_alternative_does_not_absorb_its_gating_condition():
     assert condition["text"].startswith("If this dialogue is chosen while located")
 
 
+def test_menu_after_numbered_random_alternatives_is_its_own():
+    """The museum archaeologists' replies follow "Dialogue 1" to "Dialogue 5" at the same bullet depth."""
+    value = record(
+        "Thias Leacke",
+        """==Standard dialogue==
+* {{trandom}}
+* {{topt|Dialogue 1}}
+** '''Thias Leacke:''' Hello there!
+* {{topt|cond=After Song of the Elves:|Dialogue 2}}
+** '''Thias Leacke:''' Hi!
+* {{topt|If the rumour is for a moonlight antelope:}}
+** '''Thias Leacke:''' Fancy a challenge?
+* {{trandom}}
+* {{topt|Dialogue 1}}
+** '''Thias Leacke:''' Can I help?
+* {{topt|Dialoge 2}}
+** '''Thias Leacke:''' Are you lost?
+* {{topt|Yes, how can I help out?}}
+** '''Player:''' Yes, how can I help out?
+* {{topt|No, thanks.}}
+** '''Player:''' No, thanks.
+""",
+    )
+    steps = value["variants"]["standard-dialogue"]
+    assert [step["type"] for step in steps] == ["random", "random", "choice"]
+    assert [len(step["options"]) for step in steps] == [3, 2, 2]
+    assert [option["text"] for option in steps[2]["options"]] == [
+        "Yes, how can I help out?",
+        "No, thanks.",
+    ]
+
+
+def test_empty_option_condition_is_no_condition():
+    """Malignius Mortifer's `{{topt|cond=|If the player has completed Swan Song:|...}}`."""
+    value = record(
+        "Malignius Mortifer",
+        """==Standard dialogue==
+* {{tselect|Select an Option}}
+* {{topt|cond=|If the player has completed Swan Song:|Can I have some more bone seeds?}}
+** '''Player:''' Can I have some more bone seeds?
+* {{topt|cond=|Goodbye.}}
+** '''Player:''' Goodbye.
+""",
+    )
+    seeds, goodbye = value["variants"]["standard-dialogue"][0]["options"]
+    assert seeds["text"] == "Can I have some more bone seeds?"
+    assert seeds["condition"] == "If the player has completed Swan Song:"
+    assert goodbye["text"] == "Goodbye."
+    assert "condition" not in goodbye
+
+
 def test_condition_prose_stays_an_option_in_a_menu_or_random_set():
     """A real menu's "If you insist..." and a random set's outcomes keep their options."""
     value = record(
